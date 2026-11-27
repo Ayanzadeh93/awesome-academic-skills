@@ -1,61 +1,66 @@
 # Awesome Academic Skills
 
-**Curated AI agent skills for real academic research workflows.**
+AI agent skills for computer science conference work: talks, posters, rebuttals, related work, camera-ready files, and venue checklists.
 
-Skills that help with literature review, experimental design, paper writing, presentations, peer review, and conference workflows (CVPR, ECCV, IEEE, NeurIPS, etc.).
+This is not a dump of every existing skill. Where a 12-skill conference pack already exists, the checklist here links to it. New writing is reserved for workflows those packs do not cover, especially accessibility venues and shared talk and poster skills.
 
-These are practical, focused skills — not generic prompts. Each one is a self-contained `SKILL.md` that coding agents (Claude Code, Codex, Cursor, Gemini CLI, etc.) can load when relevant.
+The tree below is on the `draft` branch.
 
-## Why this repo
+## How the folders work
 
-Most large skill collections are either general-purpose or heavily focused on biology/chemistry. This one is aimed at computer science, AI/ML, computer vision, and related fields where researchers need help with:
+- `skills/shared/` is one skill for every venue.
+- `skills/<field>/<venue>/` is only what is specific to that conference.
+- A number in a checklist is a snapshot. The skill tells the agent to open the current call for papers and to follow the live page when they disagree.
 
-- Turning papers into clear conference talks and posters
-- Writing and revising manuscripts with accurate claims
-- Structuring literature reviews and related work
-- Preparing rebuttals and reviewer responses
-- Designing and documenting experiments
+## Shared
 
-## Categories
+| Skill | Use it for |
+|---|---|
+| [oral-talk](skills/shared/oral-talk/) | Timed oral or spotlight talk |
+| [poster](skills/shared/poster/) | Poster content and a 60-second tour |
+| [rebuttal](skills/shared/rebuttal/) | Author response, inside the venue limit |
+| [related-work](skills/shared/related-work/) | Related work that a reviewer of that venue will recognize |
+| [camera-ready](skills/shared/camera-ready/) | Accepted paper, final files and forms |
 
-| Category | Description | Status |
-|----------|-------------|--------|
-| [presentations](skills/presentations/) | Conference talks, oral presentations, posters | Starter skills added |
-| [writing](skills/writing/) | Paper writing, related work, abstracts, rebuttals | Coming |
-| [literature](skills/literature/) | Literature search, related work synthesis, paper reading | Coming |
-| [experiments](skills/experiments/) | Experiment design, ablations, result analysis | Coming |
-| [review](skills/review/) | Peer review, self-review, quality checks | Coming |
+## By field
 
-## Starter Skills
+| Field | Venue | Skill |
+|---|---|---|
+| Vision | CVPR | [checklist](skills/cv/cvpr/), [poster](skills/cv/cvpr/poster/) |
+| Vision | ICCV | [checklist](skills/cv/iccv/) |
+| Vision | ECCV | [checklist](skills/cv/eccv/) |
+| Vision | WACV | [checklist](skills/cv/wacv/) |
+| ML | NeurIPS | [checklist](skills/ml/neurips/) |
+| ML | ICML | [checklist](skills/ml/icml/) |
+| ML | ICLR | [checklist](skills/ml/iclr/) |
+| NLP | ACL | [checklist](skills/nlp/acl/) |
+| NLP | EMNLP | [checklist](skills/nlp/emnlp/) |
+| HCI | CHI | [checklist](skills/hci/chi/) |
+| HCI | UIST | [checklist](skills/hci/uist/) |
+| HCI | CSCW | [checklist](skills/hci/cscw/) |
+| Accessibility | ASSETS | [paper](skills/accessibility/assets/) |
+| Accessibility | W4A | [paper](skills/accessibility/w4a/) |
+| Accessibility | CHI accessibility | [paper](skills/accessibility/chi-accessibility/) |
 
-### Presentations
-- **[academic-slides](skills/presentations/academic-slides/)** — Structure a research talk (narrative arc, one idea per slide, claim-style titles, backup slides for Q&A).
-- **[cvpr-poster](skills/presentations/cvpr-poster/)** — Plan a conference poster with clear visual hierarchy and print constraints.
+## Earlier starters
+
+These remain in the repo. The shared skills above are the current versions.
+
+- [academic-slides](skills/presentations/academic-slides/)
+- [cvpr-poster](skills/presentations/cvpr-poster/)
+
+## Packs this repo does not copy
+
+- [brycewang-stanford/Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills) has depth packs for most of the conferences above.
+- [SimonZeng7108/ccf-conference-skills](https://github.com/SimonZeng7108/ccf-conference-skills) has one formatting skill and a LaTeX template for many CCF venues.
+- [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) and [jin-s13/ai-research-writing-skill](https://github.com/jin-s13/ai-research-writing-skill) cover ML paper writing across several venues in one skill.
+
+No ASSETS or W4A paper-writing pack was found in those catalogs. Those two skills are written here.
 
 ## How to use
 
-1. Clone or browse the skill folders.
-2. Copy the skill folder into your agent's skills directory (or point your agent at the `SKILL.md`).
-3. Ask for the task in natural language — the agent should pick up the skill when relevant.
-
-Most skills follow the standard Agent Skills format (`SKILL.md` with YAML frontmatter).
+Copy the skill folder into your agent's skills directory, or point the agent at the `SKILL.md`. Each file has YAML frontmatter (`name`, `description`) so an agent can tell when to load it.
 
 ## Contributing
 
-Contributions are welcome. Preferred skills:
-- Focused on a specific academic task
-- Honest about what they can and cannot do
-- Include clear workflow steps
-- Avoid overclaiming ("best", "perfect", "1000 skills", etc.)
-
-See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Related collections
-
-- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Large science-focused collection (~177 skills)
-- [EvoScientist/EvoSkills](https://github.com/EvoScientist/EvoSkills) — Research lifecycle skills including academic-slides
-- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) — Broad 1000+ skill index
-
----
-
-**Status**: Early collection. Starter skills and structure are in place. More skills will be added based on real research needs.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Add a conference folder only when the rule is actually different. Do not add a second copy of a shared talk or rebuttal skill under every venue.
