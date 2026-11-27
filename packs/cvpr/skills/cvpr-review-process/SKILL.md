@@ -1,61 +1,54 @@
 ---
 name: cvpr-review-process
-description: Read the reviews in the order that can change the decision. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when reading CVPR reviews before any rewrite. Separates a factual error, missing evidence, and a preference, and names what the author can still change. Does not draft the response.
 ---
 
-# CVPR: review process
+# CVPR review process
 
-## When to use
+Use this when the reviews arrive and before `cvpr-author-response`. Do not rewrite the paper in this step.
 
-The user is working on a CVPR paper. Task: Read the reviews in the order that can change the decision.
+CVPR decisions are not the average of the scores. An area chair reads the reviews, the discussion, and the response together. Confirm this year's score scale and decision labels on the current author or reviewer page: https://cvpr.thecvf.com/
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## How to read a review
 
-## Verify first
+Mark each comment as one of:
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+- Factual error. The reviewer misread a table, a split, or a claim.
+- Missing evidence. A comparison or a failure case that the claim needs.
+- Clarity. A sentence or figure that confused a careful reader.
+- Preference. They wanted a different paper. Answer only if it is cheap and does not start a new claim.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+Sort missing evidence that touches the abstract's claim above everything else. A low score with no reason does not get a new experiment.
 
-## Venue facts stored with this skill
+Confirm whether authors may post a response, revise the PDF, or both. Recent CVPR cycles used a separate one-page response and did not invite a new paper. Do not assume a PDF revision is allowed.
 
-These are snapshots or pointers, not a promise for the next cycle.
+If the year requires authors to review other papers, name who will do those reviews before you spend the week only on your own response. Read the current policy for what happens if a review is late. Do not invent a penalty.
 
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
+## What authors cannot do
 
-## What is different here
-
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Read for factual errors, missing evidence, and clarity, in that order. A score without a reason does not get a new experiment.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Treating the mean score as the decision | You answer the wrong comments | List the comments that can change an area chair's read |
+| New experiments that introduce a new claim | The response becomes a different paper | Run them only if they defend the existing claim, and only if they fit |
+| A response that argues tone | The page is gone | Delete it |
+| Identity, a grant number, or a public code URL added to convince a reviewer | Anonymity break during the discussion | Keep the response as anonymous as the paper |
+| Ignoring a reviewer who misunderstood a table | The error stands | Point at the cell |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR reviews] <count> reviews
+[Can change the decision] <comment ids>
+[Factual errors] <ids>
+[Missing evidence for the claim] <ids>
+[Leave unanswered] <ids and why>
+[PDF revision allowed] yes/no/unchecked
+[Next skill] cvpr-author-response
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Score scale and the meaning of oral, highlight, and poster.
+- Whether a discussion period exists and who can post in it.
+- Whether the response is a PDF, a text box, or both, and the limit.
+- The author-reviewer duty, if any, and the consequence of missing it.

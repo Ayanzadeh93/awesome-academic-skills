@@ -1,61 +1,49 @@
 ---
 name: cvpr-reproducibility
-description: Record what someone else needs in order to rerun the result. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when recording how a CVPR result was produced. Covers the split, metric, command, and seed behind the main number. Does not design the experiment.
 ---
 
-# CVPR: reproducibility
+# CVPR reproducibility
 
-## When to use
+Use this after `cvpr-experiments` has chosen the main result. The public code release, if the year requires one, belongs to `cvpr-artifact`.
 
-The user is working on a CVPR paper. Task: Record what someone else needs in order to rerun the result.
+## The recipe for the main number
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+Write one ledger row for the result the abstract quotes:
 
-## Verify first
+- Dataset name and the exact split file or list of ids.
+- Metric, including the evaluation script or the leaderboard definition.
+- The command, config, and commit that produced the number.
+- Seeds or run count. If you ran once, write once.
+- Hardware only if you measured it. Do not estimate it to look thorough.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+Mark anything not yet run as planned. A planned row cannot appear as a result.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+If the official split is ambiguous, say which files you held out. Do not rename a random subset as the standard test set.
 
-## Venue facts stored with this skill
+## Desk-reject and review risks
 
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
-
-## What is different here
-
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Separate what was run from what is planned. Mark planned work as planned.
-2. Record the code version, data split, metric, and the command that produced the main number. If a number has no run behind it, delete the number.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Abstract number has no ledger row | The result is not auditable | Add the row or remove the number |
+| Test set used to pick checkpoints | The comparison is inflated | Pick on validation and say so |
+| Command points at a private path or a named server | Identity leak, and nobody else can run it | Replace with a relative path before anything is uploaded |
+| Seed reported for a run you did not launch | Fabricated evidence | Report the runs that exist |
+| Code link in the review PDF | Anonymity and external-link risk | Keep code out of the review PDF unless the call allows an anonymous artifact |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR recipe] complete / gaps
+[Main number] <metric and value>
+[Split] <file or id list>
+[Command and commit] <or missing>
+[Runs] <count>
+[Planned rows that leaked into the paper] <list or none>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- What the current call requires in the paper versus in an artifact.
+- Whether a compute or resource form is mandatory, and which fields.
+- The benchmark's official split and metric for this year's data.

@@ -1,61 +1,48 @@
 ---
 name: cvpr-writing-style
-description: Write for how this venue's reviewers actually read. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when revising CVPR prose and figures for a two-pass reader. Covers the teaser, claim-style titles, self-contained captions, and claims that stay inside the table. Does not check the PDF page count.
 ---
 
-# CVPR: writing style
+# CVPR writing style
 
-## When to use
+Use this on the words and figures. Page count, anonymity, and the OpenReview form belong to `cvpr-submission`.
 
-The user is working on a CVPR paper. Task: Write for how this venue's reviewers actually read.
+A CVPR reviewer often looks at the teaser, the main table, and the captions before the method section. Write for that pass first.
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## What to put on the page
 
-## Verify first
+- The teaser states the claim without its caption. If the figure needs a paragraph, it is not a teaser.
+- Section titles are claims. "Method" and "Experiments" are labels, not titles.
+- Every caption names the comparison and the thing the reader should notice. A caption that only says "Qualitative results" is empty.
+- The abstract has the claim, the evidence, and one limit. It does not open with a history of the field.
+- A number in the prose matches a cell in a table. If it does not, delete the number.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+Figures share the page budget with the text. In the CVPR 2026 snapshot the cap is 8 pages including figures and tables, with references outside that cap. Plan the teaser, one method figure, and one result table before writing more sections. Confirm the cap on https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+## Desk-reject and review risks
 
-## Venue facts stored with this skill
+Writing itself is rarely a desk reject. These are the failures this skill is responsible for.
 
-These are snapshots or pointers, not a promise for the next cycle.
+| Finding | Result | Fix |
+|---|---|---|
+| Teaser is a network diagram with no visual result | The first pass learns nothing | Show the input, the output, and the difference |
+| Caption depends on a section the reviewer has not read | The figure is skipped | Repeat the comparison and the metric in the caption |
+| Prose claims a gain the table does not contain | Trust drops on the rest of the paper | Quote the cell or remove the sentence |
+| Related-work or method text written to fill the page | The comparison gets squeezed | Cut text before shrinking a figure |
 
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
-
-## What is different here
-
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Write the title as a claim. Cut the first paragraph if it could be pasted onto another paper.
-2. The teaser figure has to state the claim without the caption. Captions are self-contained. Claims stay inside what the table shows.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+Over-length and a modified style file are submission failures, not writing-style notes. Do not fix them by editing margins.
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR writing] ready / revise
+[Teaser claim] <what the figure shows without the caption>
+[Claims not in a table] <list or none>
+[Captions that only name the section] <list or none>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- The page cap and whether figures count toward it.
+- Any required section order or checklist the current kit adds to the paper.
+- The official style. Do not restyle captions to match another conference.

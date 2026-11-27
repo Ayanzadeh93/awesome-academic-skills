@@ -1,61 +1,55 @@
 ---
 name: cvpr-author-response
-description: Answer the reviews inside this venue's response format. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when writing the CVPR author response. Fits the points that can change the decision onto one page, with evidence in the page and no external links. Does not revise the paper unless the call allows it.
 ---
 
-# CVPR: author response
+# CVPR author response
 
-## When to use
+Use this after `cvpr-review-process` has ranked the comments. Do not use it to rewrite related work or to design a new project.
 
-The user is working on a CVPR paper. Task: Answer the reviews inside this venue's response format.
+CVPR 2026 snapshot: the response is a one-page PDF from the official template. Figures and references count. External links are not allowed. A longer file is not reviewed. Confirm this on the current response instructions before drafting. The submission guidelines are at https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## What goes on the page
 
-## Verify first
+Lead with the two or three comments that can change the decision. For each one, use four lines and then stop:
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+1. The comment, with the reviewer id.
+2. The evidence. A number, a cell, or a small table. A promise to run something later is not evidence.
+3. Where it already is in the paper, or a one-line label that it is new and why it answers this comment.
+4. The camera-ready edit you will actually make.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+New evidence has to defend a claim the paper already made. Do not add a contribution.
 
-## Venue facts stored with this skill
+Stay anonymous. No author names, grant numbers, personal sites, or shortened URLs. If a reviewer asked for code, follow the year's rule for how to share it. Do not paste a public repository link into the PDF unless the instructions say to.
 
-These are snapshots or pointers, not a promise for the next cycle.
+If the comment is a preference and the page is full, leave it out. Record that you left it out.
 
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
+## Desk-reject and "not reviewed" risks
 
-## What is different here
-
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Answer the points that can change the decision. Put the evidence in the response. Stay inside the live limit. Stay anonymous.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| More than one page, including figures and references | Not reviewed, in cycles that cap the response at one page | Cut to the comments that can change the decision |
+| Any external link | Blocker under the no-link rule | State the result in the page |
+| A new claim that was not in the submission | The response is a different paper | Delete it |
+| Identity in the response or in a new figure | Anonymity break | Rebuild the figure without names or logos |
+| A number with no run | Fabricated evidence | Use a number from `cvpr-reproducibility` or omit it |
+| The same paragraph pasted under three reviewer ids | The page is wasted | Answer once and name the ids |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR response] one page: yes/no
+[Answered] <reviewer ids and the comment>
+[Left out] <ids>
+[New numbers] <each one, and the run it came from>
+[Links] none
+[Camera-ready edits promised] <list>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- One page versus a text box, and whether references count.
+- The template file for that year.
+- The no-link rule and any exception for code a reviewer requested.
+- Whether the main PDF may change during the response window.
+- The deadline and the timezone.

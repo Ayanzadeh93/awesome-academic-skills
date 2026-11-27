@@ -12,20 +12,20 @@ Reviewers see the teaser and the comparison before they trust the method. If the
 
 | Skill | What it does |
 |---|---|
-| [cvpr-topic-selection](skills/cvpr-topic-selection/) | Decide whether this venue is the right place, or name a better one. |
-| [cvpr-workflow](skills/cvpr-workflow/) | Order the work from a frozen claim through submission, response, and the meeting. |
-| [cvpr-writing-style](skills/cvpr-writing-style/) | Write for how this venue's reviewers actually read. |
-| [cvpr-related-work](skills/cvpr-related-work/) | Place the paper against this venue and its sibling venues. |
-| [cvpr-experiments](skills/cvpr-experiments/) | Choose the evidence this venue expects for the claim. |
-| [cvpr-reproducibility](skills/cvpr-reproducibility/) | Record what someone else needs in order to rerun the result. |
-| [cvpr-supplementary](skills/cvpr-supplementary/) | Split the main paper from the file reviewers may skip. |
-| [cvpr-artifact](skills/cvpr-artifact/) | Prepare the anonymous review artifact and the public release. |
-| [cvpr-submission](skills/cvpr-submission/) | Audit the files against the live call before upload. |
-| [cvpr-review-process](skills/cvpr-review-process/) | Read the reviews in the order that can change the decision. |
-| [cvpr-author-response](skills/cvpr-author-response/) | Answer the reviews inside this venue's response format. |
-| [cvpr-camera-ready](skills/cvpr-camera-ready/) | Turn the accepted paper into the version of record. |
-| [cvpr-oral](skills/cvpr-oral/) | Cut the paper into this venue's talk slot. |
-| [cvpr-poster](skills/cvpr-poster/) | Lay out this venue's poster after the live board size is confirmed. |
+| [cvpr-topic-selection](skills/cvpr-topic-selection/) | Decide CVPR versus ICCV, ECCV, WACV, 3DV, or a learning venue. |
+| [cvpr-workflow](skills/cvpr-workflow/) | Order the campaign and hand off to the stage skill. |
+| [cvpr-writing-style](skills/cvpr-writing-style/) | Teaser, claim titles, and captions for a two-pass reader. |
+| [cvpr-related-work](skills/cvpr-related-work/) | This venue, ICCV and ECCV, the closest system, third-person self-cites. |
+| [cvpr-experiments](skills/cvpr-experiments/) | Matched comparison, one ablation, one failure case, cost. |
+| [cvpr-reproducibility](skills/cvpr-reproducibility/) | Split, metric, command, and seed for the main number. |
+| [cvpr-supplementary](skills/cvpr-supplementary/) | What must stay in the 8-page body versus the extra file. |
+| [cvpr-artifact](skills/cvpr-artifact/) | Anonymous review copy and the public release after acceptance. |
+| [cvpr-submission](skills/cvpr-submission/) | Page cap, unmodified style, anonymity sweep, OpenReview fields. |
+| [cvpr-review-process](skills/cvpr-review-process/) | Sort reviews before rewriting anything. |
+| [cvpr-author-response](skills/cvpr-author-response/) | One-page response, evidence on the page, no links. |
+| [cvpr-camera-ready](skills/cvpr-camera-ready/) | Names restored, promised edits only, publisher step. |
+| [cvpr-oral](skills/cvpr-oral/) | Slot length, one claim, one figure, one result. |
+| [cvpr-poster](skills/cvpr-poster/) | Confirmed board size, this year's logo, five blocks. |
 
 ## Install the whole pack
 

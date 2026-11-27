@@ -1,61 +1,47 @@
 ---
 name: cvpr-experiments
-description: Choose the evidence this venue expects for the claim. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when choosing CVPR evidence for one visual claim. Covers a matched comparison, a failure case, and what the method costs. Does not fill the OpenReview form.
 ---
 
-# CVPR: experiments
+# CVPR experiments
 
-## When to use
+Use this to decide which results go in the main paper. Reproducibility details belong to `cvpr-reproducibility`. Extra grids belong to `cvpr-supplementary`.
 
-The user is working on a CVPR paper. Task: Choose the evidence this venue expects for the claim.
+## The four questions the main paper must answer
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+1. Does it work on the visual task, against a baseline trained and measured the same way?
+2. Why did it work: one ablation or one control that removes the piece you claim matters?
+3. When does it fail: one figure a reviewer will find if you do not show it?
+4. What does it cost: the resolution, data, and compute the comparison actually used?
 
-## Verify first
+If a new run does not answer one of these, it does not go in the 8-page body.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+Match the baseline. Same split, same input resolution, same metric. A gain against a weaker setup is not a result. If you cannot match it, say what differed.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+A number in the paper needs a run behind it. Do not type a cell from memory.
 
-## Venue facts stored with this skill
+## Desk-reject and review risks
 
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
-
-## What is different here
-
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Match the evidence to the claim. A new experiment that does not change the claim does not go in the main text.
-2. Evidence is one comparison that matches the training data, the resolution, and the metric. Show a failure case. Do not tour every row.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Main claim depends on a table that is only in the supplement | Reviewers can miss the claim | Move that table into the body or narrow the claim |
+| Baseline uses different data or a different metric | The comparison does not support the sentence above it | Rematch or relabel the sentence |
+| No failure case | The paper reads as a demo | Add the case you already have, including a loss |
+| A gain with no seed, split, or run count where the method is stochastic | The number is not interpretable | Report the runs you have or delete the extra precision |
+| Claim of a new dataset with no stated split | The benchmark cannot be compared | Define train, validation, and test before submission |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR experiments] sufficient / missing
+[Matched comparison] <baseline, split, metric>
+[Ablation that tests the claim] <name or missing>
+[Failure case] <figure or missing>
+[Numbers with no run] <list or none>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Datasets the current call restricts or asks you to license.
+- Whether efficiency or compute reporting is mandatory that year. If a form exists, fill it from logs. Do not invent GPU-hours.
+- Metric definitions on the benchmark's own page, not from a memory of last year's table.

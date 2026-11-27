@@ -1,61 +1,46 @@
 ---
 name: cvpr-oral
-description: Cut the paper into this venue's talk slot. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when turning an accepted CVPR paper into an oral or highlight talk. Covers the slot length, one claim, one figure, and one result. Does not design the poster.
 ---
 
-# CVPR: oral
+# CVPR oral
 
-## When to use
+Use this after the session type is known. A poster uses `cvpr-poster`. The general slide structure in `skills/shared/oral-talk/` is the fallback if this file and that file disagree on storytelling. The slot length in the current CVPR presenter instructions wins.
 
-The user is working on a CVPR paper. Task: Cut the paper into this venue's talk slot.
+## The talk
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+Confirm the minutes. An oral and a highlight are not the same length. Plan about one content slide per minute after the title and the closing slide. A short highlight is a title, the teaser, one result, and a close.
 
-## Verify first
+The sentence the room should repeat is the paper's claim, not the architecture name.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+Show the teaser from `cvpr-writing-style`, then the one comparison from `cvpr-experiments`, then the failure case if the slot allows it. Do not tour the related-work section. Do not read captions aloud.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+Put likely questions in backup slides. Do not present them. If a question asks for a number, use the ledger from `cvpr-reproducibility`. Do not invent a run on stage.
 
-## Venue facts stored with this skill
+## What fails in the room
 
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
-
-## What is different here
-
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Use the shared oral-talk workflow: one claim, one method figure, one result, a limit, and a sentence the room can repeat. Fit the slot this venue assigned.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Slides past the slot | The result is never shown | Cut to teaser, one table, close |
+| Title slide is a paper-title dump with eight logos | The claim arrives late | Put the claim in the title |
+| Every ablation from the supplement | The talk is a PDF read-through | Keep the ablation that tests the claim |
+| A number that is not in the paper | The talk and the proceedings disagree | Use the camera-ready cell |
+| Demo video with no fallback frame | A failed HDMI cable ends the talk | Put the same frame on a slide |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR oral] <minutes> minutes, confirmed: yes/no
+[Claim sentence] <one line>
+[Slides] <count> including title and close
+[Shown] teaser, result, failure: yes/no for each
+[Backup questions] <three>
+[Numbers not in the camera-ready PDF] <list or none>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Oral versus highlight length, and whether the clock includes questions.
+- Slide format, aspect ratio, and the upload deadline.
+- Whether a recording release is required.
+- Logo and title-slide rules for that year.

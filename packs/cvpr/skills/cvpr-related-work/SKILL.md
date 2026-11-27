@@ -1,61 +1,53 @@
 ---
 name: cvpr-related-work
-description: Place the paper against this venue and its sibling venues. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when writing or auditing CVPR related work. Covers this venue, ICCV and ECCV, the closest system, and double-blind self-citation. Does not survey a whole field.
 ---
 
-# CVPR: related work
+# CVPR related work
 
-## When to use
+Use this only for the literature section and the citations it depends on. Do not rewrite the method or the experiments here.
 
-The user is working on a CVPR paper. Task: Place the paper against this venue and its sibling venues.
+## What to retrieve
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+Keep a paper only if you can finish the sentence "they do not do this." Search in this order:
 
-## Verify first
+1. CVPR papers from the last three years on the same visual task.
+2. ICCV and ECCV on that task. WACV if the contribution is an application.
+3. The method this paper extends, including the authors' own prior work.
+4. The closest competing system, even if it makes this paper look smaller.
+5. One foundational citation. Not a history chapter.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+A paper that only shares a keyword is not related work.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+## Double-blind citation
 
-## Venue facts stored with this skill
+While the copy is under review, cite the authors' own papers in the third person. "Our CVPR 2024 paper" identifies them. "Smith et al. showed" does not, if Smith et al. is accurate.
 
-These are snapshots or pointers, not a promise for the next cycle.
+An arXiv preprint is not a CVPR paper. If the text says "as shown at CVPR", check the venue field before leaving it.
 
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
+Verify every kept citation against the real title, authors, year, and venue. If you cannot, mark it unverified. Do not invent a BibTeX entry.
 
-## What is different here
+## Desk-reject and review risks
 
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Order paragraphs by the reviewer's question, not by year. Cite the authors' own papers in the third person while the copy is anonymous.
-2. Search this venue, then ICCV, ECCV, and WACV. Keep a paper only when you can say what it does not do.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| "Our previous work" or an identifying project URL | Anonymity failure. Can be a desk reject | Third person, and move the URL to camera-ready |
+| Closest competing paper missing | Reviewers assume you did not look | Add it and say what it does not do |
+| "We are the first" with no search note | The claim is unsupported | Name what was searched, or delete "first" |
+| A cited "CVPR" paper that is a workshop or an arXiv preprint | The shelf is wrong | Correct the venue or move the citation |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR related work] ready / gaps
+[Closest paper] <citation> — does not: <one clause>
+[Self-cites in third person] yes/no
+[Unverified citations] <list or none>
+[Identity phrases still in the section] <list or none>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- The current anonymity rule for self-citation and for arXiv.
+- Whether a supplementary file may contain a non-anonymous bibliography. Assume it may not until the call says otherwise.
+- The sibling meeting this year, ICCV or ECCV, so the shelf is the one reviewers just attended.

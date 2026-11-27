@@ -1,61 +1,49 @@
 ---
 name: cvpr-workflow
-description: Order the work from a frozen claim through submission, response, and the meeting. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when ordering a CVPR campaign from a frozen claim to submission, the one-page response, camera-ready, and the talk or poster. Does not write those artifacts.
 ---
 
-# CVPR: workflow
+# CVPR workflow
 
-## When to use
+Use this to sequence the work. Hand off to the stage skill instead of doing that stage here.
 
-The user is working on a CVPR paper. Task: Order the work from a frozen claim through submission, response, and the meeting.
+Dates move. Read the current dates page before putting a day on a calendar: https://cvpr.thecvf.com/
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## Order of work
 
-## Verify first
+1. Freeze one claim with `cvpr-topic-selection`. Stop new ideas after this.
+2. Lock the teaser figure and the one comparison with `cvpr-experiments` and `cvpr-writing-style`.
+3. Write related work with `cvpr-related-work` while the experiment list is still short.
+4. Split extra material with `cvpr-supplementary`. The main PDF has to stand alone.
+5. Run `cvpr-submission` in the last two weeks, not the last night.
+6. After reviews, run `cvpr-author-response`. Do not start a new paper.
+7. After acceptance, run `cvpr-camera-ready`, then `cvpr-oral` or `cvpr-poster` for the slot you were given.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+CVPR usually separates abstract registration, the paper PDF, and the supplementary file. Confirm which of those exist this year. A supplement deadline does not let you change the main PDF.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+## What slips
 
-## Venue facts stored with this skill
+| Finding | Result | Fix |
+|---|---|---|
+| Experiments still changing at the paper deadline | The PDF and the OpenReview abstract disagree | Freeze the claim and the main table one week earlier |
+| Supplement used to hold a result the claim needs | Reviewers can ignore it | Move that result into the 8-page body or narrow the claim |
+| Rebuttal week spent on a new idea | The response is over the one-page limit | Answer only the reviews that can change the decision |
+| Talk built from the paper PDF the night before | The slot expires mid-method | Use `cvpr-oral` or `cvpr-poster` as soon as the session type is known |
 
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
-
-## What is different here
-
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Freeze the claim before more experiments. Then related work, the evidence, the submission audit, the response, and the camera-ready. Do not start at the template.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+None of these is a style-file desk reject. Missing the paper deadline is. Confirm whether the deadline is described as unmovable before you tell the user it is.
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR workflow] <stage you are in>
+[Frozen claim] yes/no
+[Next skill] cvpr-<stage>
+[Deadline still unchecked] <name of the dates page item>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Whether abstract registration is a separate cutoff.
+- The paper deadline and the supplementary deadline, and whether the main PDF is frozen at the paper deadline.
+- The response window and whether it is a one-page PDF.
+- The camera-ready date and the session-type notification (oral, highlight, poster).

@@ -1,61 +1,54 @@
 ---
 name: cvpr-camera-ready
-description: Turn the accepted paper into the version of record. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use after a CVPR acceptance to produce the final PDF. Restores author names, applies only promised edits, and checks the publisher steps. Does not add a new contribution.
 ---
 
-# CVPR: camera ready
+# CVPR camera-ready
 
-## When to use
+Use this only after acceptance. The response belongs to `cvpr-author-response`. The talk and the poster are separate skills.
 
-The user is working on a CVPR paper. Task: Turn the accepted paper into the version of record.
+Read the current camera-ready instructions before changing the style file. Start from the kit: https://github.com/cvpr-org/author-kit
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## The version that will be published
 
-## Verify first
+1. Switch off the anonymous option. Put author names and affiliations back. Remove the placeholder footnote.
+2. Add acknowledgements and grant numbers only in this version.
+3. Apply the edits the response promised: a missing baseline, a clarified sentence, a fixed citation. Do not add a new method.
+4. The CVPR 2026 snapshot does not give an extra content page at camera-ready. Do not add one unless this year's instructions do.
+5. Replace anonymous code links with the public ones you are actually releasing. Match `cvpr-artifact`.
+6. Complete whatever copyright or open-access step the current instructions name. CVPR papers have been published through the CVF open-access site and IEEE Xplore. Confirm both still apply before you tell the user to upload twice.
+7. Diff the final PDF against the submitted PDF. List every change.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+Rebuild from an unmodified kit. Do not keep a margin edit that survived review.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+## Desk-reject and publication risks
 
-## Venue facts stored with this skill
+The paper is already accepted. These are the failures that get the files sent back or that publish the wrong version.
 
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
-
-## What is different here
-
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Restore names only after acceptance. Add a page only if this year's call gives one. Apply the edits the response promised. Do not add a new contribution.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Anonymous option still on, or a blank author block | The published PDF is wrong | Switch the kit option and recompile |
+| A section that was not in the submission and was not promised | The paper changed after review | Remove it |
+| Extra page added without permission in the current instructions | The upload fails or is returned | Cut back to the allowed length |
+| Style file still patched | The final PDF does not match the venue | Rebuild from a clean kit |
+| Public link promised in the response and missing here | The artifact claim is false | Add the link or delete the promise |
+| Copyright or publication form unsigned | The paper is not in the proceedings | Finish the form named in the instructions |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR camera-ready] ready / blocked
+[Names restored] yes/no
+[Extra page] not allowed / allowed and used
+[Promised edits in the PDF] <list with done or missing>
+[Publisher step still open] <form name or none>
+[Diff vs submission] <short list>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Whether camera-ready adds a page.
+- The deadline, the timezone, and the upload site.
+- Required copyright or consent forms.
+- Whether CVF open access and IEEE Xplore are both still required.
+- The rule for adding authors after acceptance.

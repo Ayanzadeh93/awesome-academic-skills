@@ -1,61 +1,56 @@
 ---
 name: cvpr-topic-selection
-description: Decide whether this venue is the right place, or name a better one. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when deciding whether a paper belongs at CVPR or should go to ICCV, ECCV, WACV, 3DV, NeurIPS, or a journal. Tests that the claim is about visual data or visual computation, not only an application setting.
 ---
 
-# CVPR: topic selection
+# CVPR topic selection
 
-## When to use
+Use this before a draft exists. Do not audit page limits, write the rebuttal, or lay out the poster here.
 
-The user is working on a CVPR paper. Task: Decide whether this venue is the right place, or name a better one.
+Open the current call for papers before treating the scope notes below as final: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## The claim test
 
-## Verify first
+Write the contribution in one sentence of the form "we change X so that a vision system can Y." If X is not an image, video, 3D observation, or the computation on one of those, CVPR is probably wrong.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+A strong CVPR claim still names the visual evidence: a dataset, a benchmark, or a qualitative failure the method removes.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+## Where it goes instead
 
-## Venue facts stored with this skill
+| The paper is mostly about | Send it to | Why CVPR is the wrong desk |
+|---|---|---|
+| A new vision method or benchmark | CVPR, or ICCV in an odd year, or ECCV in an even year | Stay. Do not split the same paper across two of these in one cycle. |
+| A known vision method in a new industry setting | WACV | The novelty is the setting. CVPR reviewers will call it incremental. |
+| Geometry or reconstruction as the whole claim | 3DV, then CVPR if the current 3DV call is a poor fit | Confirm 3DV's scope that year before moving. |
+| A learning theory or a general architecture with vision as one table | NeurIPS, ICML, or ICLR | The vision experiment is evidence, not the contribution. |
+| A medical, robotics, or graphics system that uses an off-the-shelf detector | The venue for that system | CVPR is not a detector leaderboard. |
 
-These are snapshots or pointers, not a promise for the next cycle.
+ICCV is not held every year. Do not invent an ICCV deadline in an even year. ECCV uses a single-column LNCS template, so a CVPR draft is not an ECCV draft.
 
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
+## Desk-reject and early-reject risks
 
-## What is different here
+This stage cannot desk-reject a PDF. These are the decisions that waste a cycle.
 
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Write the claim in one sentence. If a sibling venue (ICCV, ECCV, and WACV) would review it more fairly, say so and stop.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| No visual input and no visual output in the claim | Reviewers have no CVPR question to answer | Move venue or rewrite the claim |
+| "We apply X to domain Z" with Z doing all the work | Incremental for CVPR | WACV, or add a visual method claim you can defend |
+| Same paper planned for CVPR and another archival vision conference in the same review window | Administrative rejection if both are under review | Pick one. Confirm the current dual-submission rule |
+| Claim needs a user study as the main evidence | Out of scope for a vision method review | CHI or ASSETS if the claim is about people |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR topic] submit / move / split-the-claim
+[Claim] <one sentence>
+[Visual evidence] dataset, benchmark, or failure case
+[Better venue] <name or "CVPR">
+[Do not submit because] <one line, or "none">
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- The current CVPR subject areas and what they explicitly exclude.
+- Whether ICCV or ECCV is the sibling meeting this year.
+- WACV's application requirement, if the fallback is WACV.
+- The dual-submission window on the current author guidelines.

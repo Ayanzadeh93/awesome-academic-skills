@@ -1,61 +1,79 @@
 ---
 name: cvpr-submission
-description: Audit the files against the live call before upload. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when auditing a CVPR PDF in the last two weeks before upload. Checks the page cap, the unmodified style file, anonymity, OpenReview fields, and a text-layer sweep. Does not write the paper.
 ---
 
-# CVPR: submission
+# CVPR submission
 
-## When to use
+Run this on the built paper. Do not use it to choose the venue or to answer reviews.
 
-The user is working on a CVPR paper. Task: Audit the files against the live call before upload.
+Author guidelines: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
+Style file: https://github.com/cvpr-org/author-kit
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+CVPR 2026 snapshot: 8 pages including figures and tables. Cited references may use extra pages. Review is double-blind, on OpenReview. Confirm every item under Reverify before you treat the snapshot as this year's rule.
 
-## Verify first
+## Build from the kit
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+Build from a clean checkout of that year's author kit. Do not edit the class file, margins, or fonts to recover space. Over-length and misformatted papers are rejected without review when the call says so. Confirm that sentence on the current page before you tell the user their PDF will be desk-rejected.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+The OpenReview abstract field has to match the PDF abstract. Reviewers use it to bid. Draft subject areas, conflicts, and author order a day before the deadline. Author-order changes after the deadline are a chairs exception, not an edit.
 
-## Venue facts stored with this skill
+If this year's form includes a compute or resource section, fill it from the ledger in `cvpr-reproducibility`. Leave unknown fields blank or use the form's opt-out. Do not invent hardware numbers.
 
-These are snapshots or pointers, not a promise for the next cycle.
+## Mechanical sweep
 
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
+Run this from the paper directory. `paper.pdf` is the file you will upload. Hits are blockers except where the note says otherwise. Line numbers from `pdftotext` are extracted-text lines, not PDF page numbers.
 
-## What is different here
+```bash
+# Text layer. A handful of lines means the PDF is mostly images.
+pdftotext -q paper.pdf - | awk 'END { print NR " text-lines" }'
 
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
+# Links and identity phrases. Empty output is what you want.
+pdftotext -q paper.pdf - | grep -nEi \
+  'github\.com|gitlab\.com|huggingface\.co|drive\.google|dropbox\.com|tinyurl\.com|bit\.ly|acknowledg|our (prior|previous) (work|paper)' \
+  || true
 
-## Workflow
+# Author metadata only. Creator and Producer are the TeX engine, not a leak.
+pdfinfo paper.pdf | grep -E '^Author:' || true
 
-1. Compile with the official style. Count pages the way the call counts them. Search the PDF for author names and identifying URLs.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+# Margin edits in every tex source. A normal \vspace is not a hit.
+grep -RIn --include='*.tex' --include='*.sty' -E \
+  '\\(setlength|addtolength)\{ *\\(textheight|textwidth|columnsep|oddsidemargin)|\\enlargethispage' \
+  . || true
+```
+
+Also count pages in a viewer. `pdftotext` cannot see the 8-page cap. Check that any page after the cap contains only references.
+
+## Desk-reject table
+
+| Finding | Result | Fix |
+|---|---|---|
+| Body past 8 pages, if that cap still includes figures and tables | Rejected without review when the call says so | Cut figures or text. Do not change margins |
+| Class file or margins modified | Rejected without review when the call says so | Rebuild from a clean kit |
+| Author name in the PDF, the metadata `Author` field, or the supplement | Desk reject | Strip it and re-export |
+| Acknowledgements or an identifying grant number in the review copy | Desk reject | Move them to camera-ready |
+| External link that adds results or a project page | Policy violation. Treat as a blocker | Delete it. Put the content in the PDF or the supplement |
+| OpenReview abstract different from the PDF abstract | Reviewers bid on the wrong paper | Paste the PDF abstract into the form |
+| Coauthor without a complete OpenReview profile, if the year requires one | The paper can be blocked at abstract registration | Check every author before that cutoff |
+| A required form left empty | Incomplete submission | Fill it from logs or the official opt-out |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR submission] ready / blocked
+[Pages] <body count> of <cap> · references-only overflow: yes/no
+[Style file] unmodified / patched
+[Sweep] clean / <hits>
+[OpenReview abstract matches PDF] yes/no
+[Required form] not required / complete / missing
+[Fix queue] <ordered blockers>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Abstract registration, paper deadline, and supplementary deadline.
+- The page cap, and whether figures and tables count.
+- Anonymity rules for links, arXiv, and self-citation.
+- Required form fields, including any compute form.
+- Whether submitting authors must enroll as reviewers.
+- OpenReview profile requirements for every coauthor.

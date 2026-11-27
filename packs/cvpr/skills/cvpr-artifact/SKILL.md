@@ -1,61 +1,43 @@
 ---
 name: cvpr-artifact
-description: Prepare the anonymous review artifact and the public release. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when preparing a CVPR code or data artifact for review and for release after acceptance. Keeps the review copy anonymous and records the license. Does not audit the paper PDF.
 ---
 
-# CVPR: artifact
+# CVPR artifact
 
-## When to use
+Use this for code, data, and model files. The PDF sweep belongs to `cvpr-submission`. The ledger of the main number belongs to `cvpr-reproducibility`.
 
-The user is working on a CVPR paper. Task: Prepare the anonymous review artifact and the public release.
+## Two copies
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+Review copy. Anything a reviewer can open during review has to be anonymous. No author names in the README, the file headers, the commit history you ship, or the URL. If the call does not offer an anonymous hosting option, do not put a public URL in the paper. State in the paper what you will release, without a link, unless links are allowed that year.
 
-## Verify first
+Public copy. After acceptance, add the real URL, the license, and the instructions that match the camera-ready paper. Do not promise a release you cannot attach a license to.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+If the paper introduces data, write who can use it and what was removed. Do not release identities the collection did not clear.
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+## Desk-reject and review risks
 
-## Venue facts stored with this skill
-
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
-
-## What is different here
-
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. The review artifact stays anonymous. The public release can wait until camera-ready if the call requires that. Record the license.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Public GitHub, Drive, or project URL in the review PDF | Anonymity and extra-content risk | Remove the URL until camera-ready |
+| README in the review zip names the lab or the authors | The zip breaks anonymity | Delete names, then re-zip and re-read the README |
+| License missing on code you said would be released | The camera-ready promise is empty | Choose a license before you promise the release |
+| Data release includes people who were not asked | Do not ship it | Cut that data, even if the paper mentions it |
+| Artifact commit does not match the number in the paper | Reviewers cannot rerun the claim | Point at the commit in `cvpr-reproducibility` |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR artifact] review-copy / public-copy / not releasing
+[URL in the review PDF] yes/no
+[README identity sweep] clean / hits
+[License] <name or missing>
+[Matches the main number's commit] yes/no
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Whether code or data release is required, encouraged, or optional.
+- Whether anonymous supplementary hosting is provided.
+- The camera-ready date by which a promised link must work.
+- Dataset terms on the current author guidelines.

@@ -1,61 +1,51 @@
 ---
 name: cvpr-poster
-description: Lay out this venue's poster after the live board size is confirmed. Use for CVPR (Computer vision). Open the current call before treating any number in this skill as a rule.
+description: Use when laying out a CVPR poster. Confirms the board size and the year's logo, then places one claim, one method figure, and a 60-second tour. Does not build the oral slides.
 ---
 
-# CVPR: poster
+# CVPR poster
 
-## When to use
+Use this for a poster session. An oral uses `cvpr-oral`. Content structure may follow `skills/shared/poster/`, then return here for the board.
 
-The user is working on a CVPR paper. Task: Lay out this venue's poster after the live board size is confirmed.
+## The board
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+Open the current CVPR poster instructions before choosing a size or a logo. Recent CVPR poster calls specified a landscape board of 84 inches wide by 42 inches tall, about 213 cm by 107 cm. Use that size only after the live page confirms it. The official logo changes every year. Do not reuse last year's file.
 
-## Verify first
+Keep a margin so the print shop does not clip the title. Export a PDF at the board size, not a scaled A4 and not a screenshot of the slides.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+## What goes on it
 
-- Call: https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- Kit or companion page: https://github.com/cvpr-org/author-kit
+Five blocks, in reading order: the claim, the problem in one line, the method figure, the main result, and a way to follow up. The method figure is the largest object. The claim is readable from about two meters. Anything smaller is a caption, not the argument.
 
-## Venue facts stored with this skill
+One result, with the baseline named. Extra tables go behind a QR code only if the poster instructions allow a QR code. The QR target has to be the public paper or the released artifact, not a private drive.
 
-These are snapshots or pointers, not a promise for the next cycle.
+Prepare a 60-second spoken tour that follows the five blocks, then a 3-minute version. Numbers in the tour come from the camera-ready PDF.
 
-- Format: two-column CVF style, letter size. Do not edit the style file.
-- Length: CVPR 2026 snapshot: 8 pages of main text. References sit outside the limit. The same snapshot does not add a camera-ready content page.
-- Review: Double-blind. No names, acknowledgements, or identifying links in the review PDF.
-- Response: One-page PDF in the CVPR 2026 snapshot, figures and references included, no external links.
-- System: OpenReview
+## What fails at the printer
 
-## What is different here
-
-Reviewers see the teaser and the comparison before they trust the method. If the novelty is the application setting rather than the visual method, look at WACV.
-
-## Workflow
-
-1. Use the shared poster workflow: one claim, five blocks, a 60-second tour. Then apply this venue's board size.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Size copied from a different year or from another conference | The poster does not fit the board | Rebuild at the confirmed size |
+| The paper PDF placed on the board and scaled | Unreadable from the aisle | Use the five blocks |
+| Last year's logo, or a logo stretched out of proportion | The poster looks unofficial, and the call may require a specific file | Use the file from this year's page |
+| Claim set in a caption size | People walk past | Move the claim into the title band |
+| QR code to a private or anonymous URL | The follow-up fails, or it leaks a review link | Point at the public paper |
+| Colors that carry the only distinction in the result | The result disappears in grayscale | Add labels |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[CVPR poster] size confirmed: <dimensions and URL, or unverified>
+[Logo] this year's file: yes/no
+[Blocks] claim, problem, method, result, follow-up
+[60-second tour] <five sentences>
+[QR] none / public URL
+[Export page size] <matches the board: yes/no>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- https://cvpr.thecvf.com/Conferences/2026/AuthorGuidelines
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Board width, height, and orientation.
+- The official logo file and any required title format.
+- Whether QR codes are allowed.
+- The print deadline and the file format the printer asked for.
