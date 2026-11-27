@@ -1,61 +1,49 @@
 ---
 name: assets-review-process
-description: Read the reviews in the order that can change the decision. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when reading ASSETS reviews before any rewrite. Separates a factual error, a missing access study, and a preference. Does not draft the rebuttal.
 ---
 
-# ASSETS: review process
+# ASSETS review process
 
-## When to use
+Use this when the reviews arrive and before `assets-author-response`.
 
-The user is working on a ASSETS paper. Task: Read the reviews in the order that can change the decision.
+ASSETS 2026 snapshot: reviews go out and the rebuttal opens on 3 June 2026, and the rebuttal closes on 10 June 2026, Anywhere on Earth. Confirm the window. It is days, not a new study cycle. https://assets26.sigaccess.org/technical_papers.html
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## How to read a review
 
-## Verify first
+Mark each comment as:
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+- Factual. They misread who took part or which technology you used.
+- Missing evidence. The claim needs a person, a version number, or a failure case you do not have.
+- Clarity. A figure or a quote they could not follow.
+- Preference. They wanted a different community or a different system. Answer only if it is one sentence.
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+A comment that people should have been cured, or that a disability is the problem to be removed, is not missing evidence. Do not redesign the study around it. You may correct the frame if it changes what the paper claims.
 
-## Venue facts stored with this skill
+Sort missing evidence that touches the abstract above everything else.
 
-These are snapshots or pointers, not a promise for the next cycle.
+## Failure table
 
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
-
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. Read for factual errors, missing evidence, and clarity, in that order. A score without a reason does not get a new experiment.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Starting a new user study inside a one-week rebuttal | The study will not be real | Say what you already have |
+| Treating a preference as a required experiment | The response answers the wrong thing | Leave it, and say why |
+| Ignoring a reviewer who confused a scan with a user study | The error stands | Point at the method |
+| Adding names or a public demo URL to persuade a reviewer | Anonymity break | Keep the response as anonymous as the paper |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS reviews] <count>
+[Can change the decision] <ids>
+[Missing evidence] <ids>
+[Leave unanswered] <ids and why>
+[Rebuttal window confirmed] yes/no
+[Next skill] assets-author-response
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- The rebuttal open and close, and the timezone.
+- Whether a PDF revision is allowed or only a response.
+- How many words or pages the response may use.

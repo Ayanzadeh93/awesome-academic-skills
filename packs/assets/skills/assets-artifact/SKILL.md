@@ -1,61 +1,40 @@
 ---
 name: assets-artifact
-description: Prepare the anonymous review artifact and the public release. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when preparing an ASSETS code, data, or video artifact. Keeps the review copy anonymous and blocks a public release of participant data that was not cleared. Does not audit the PDF tags.
 ---
 
-# ASSETS: artifact
+# ASSETS artifact
 
-## When to use
+Use this for code, data, and videos. The PDF audit is `assets-submission`. Licenses are `skills/shared/datasets/`.
 
-The user is working on a ASSETS paper. Task: Prepare the anonymous review artifact and the public release.
+## Two copies
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+Review copy. No author names in the README, file headers, or the URL. If the call does not offer anonymous hosting, do not put a public URL in the paper.
 
-## Verify first
+Public copy. After acceptance, add the real URL and a license. Do not promise participant recordings, faces, or messages unless `study-ethics` says those people agreed to that release.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+A derivative of someone else's data cannot be more open than the source license allows.
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+## Failure table
 
-## Venue facts stored with this skill
-
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
-
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. The review artifact stays anonymous. The public release can wait until camera-ready if the call requires that. Record the license.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Public GitHub URL in the review PDF | Anonymity break | Remove it until camera-ready |
+| README names the lab | The zip identifies the authors | Delete the names and re-zip |
+| Release includes people who were not asked | Do not ship it | Cut those files even if the paper mentions them |
+| "We will release the data" with no license | The promise is empty | Name the license or delete the sentence |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS artifact] review-copy / public-copy / not releasing
+[URL in the review PDF] yes/no
+[People in the files] cleared / not released / none
+[License] <name or missing>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Whether anonymous supplementary hosting exists.
+- The camera-ready date by which a promised link must work.
+- Institutional rules on human data.

@@ -1,61 +1,47 @@
 ---
 name: assets-experiments
-description: Choose the evidence this venue expects for the claim. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when choosing ASSETS evidence for one access claim. Covers who took part, which assistive technology and version, the task, and what failed. Does not treat an automated scan as a user study.
 ---
 
-# ASSETS: experiments
+# ASSETS experiments
 
-## When to use
+Use this to decide what evidence goes in the paper. Consent and pay belong to `study-ethics`. Extra figures belong to `assets-supplementary`.
 
-The user is working on a ASSETS paper. Task: Choose the evidence this venue expects for the claim.
+## The evidence the claim needs
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+1. Who took part, in the same terms as the claim. If they did not, say the users were imagined.
+2. The assistive technology, including the version and the settings that mattered. "A screen reader" is not a method.
+3. The task, timed or counted the way you will report it.
+4. What failed, including a failure the authors would rather hide.
+5. An automated audit only if the claim is about the audit. A WCAG scan is not a study with people.
 
-## Verify first
+Do not invent quotes, counts, or a completion rate. A number needs a session behind it.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+A technical contribution still needs a person using it, or an explicit statement that no one has used it yet.
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+## Failure table
 
-## Venue facts stored with this skill
-
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
-
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. Match the evidence to the claim. A new experiment that does not change the claim does not go in the main text.
-2. Evidence is who was involved, which assistive technology and version, the task, and what failed. Do not invent quotes or participant counts. An automated scan does not become a user study.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| The claim says "blind users" and the study used sighted people wearing a blindfold | The evidence does not match | Relabel the claim or redo the study. A blindfold is not blindness |
+| Assistive technology unnamed | The result cannot be compared | Name the product and the version |
+| Only a scanner or a model score | There is no access finding | Add a person, or narrow the claim to the tool |
+| No failure case | The paper reads as a demo | Include the case you already saw |
+| Counts that are not in the notes | Fabricated evidence | Delete them |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS evidence] sufficient / missing
+[Who] <group and count, or imagined>
+[Technology] <name and version or missing>
+[Task] <one line>
+[Failure] <one line or missing>
+[Scan presented as a user study] yes/no
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- What the current call says a technical paper must include.
+- The assistive technology's own version string. Do not guess it.
+- `study-ethics` if a person took part.

@@ -1,61 +1,41 @@
 ---
 name: assets-oral
-description: Cut the paper into this venue's talk slot. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when turning an accepted ASSETS paper into a talk. Covers the slot, one access claim, and a presentation the audience can follow if they cannot see the slides. Does not design the poster.
 ---
 
-# ASSETS: oral
+# ASSETS oral
 
-## When to use
+Use this after the session type is known. A poster uses `assets-poster`.
 
-The user is working on a ASSETS paper. Task: Cut the paper into this venue's talk slot.
+Confirm the minutes on the current presenter page. Plan about one content slide per minute after the title. The sentence the room should repeat is the access claim, not the system name.
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+Show the barrier, the people, the one result, and the failure if the slot allows it. Do not tour related work. Numbers come from the camera-ready paper.
 
-## Verify first
+The talk has to be followable without seeing the slides. Read the claim. Do not say "as you can see" unless you also say what is there. Caption any video. Do not play participant audio that was not cleared for a room.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+Questions go on backup slides. Do not invent a session on stage.
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+## Failure table
 
-## Venue facts stored with this skill
-
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
-
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. Use the shared oral-talk workflow: one claim, one method figure, one result, a limit, and a sentence the room can repeat. Fit the slot this venue assigned.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Slides past the slot | The result is never shown | Cut to barrier, people, one result |
+| "As you can see" with no spoken description | Part of the room misses the result | Say the finding aloud |
+| A number that is not in the paper | The talk and the proceedings disagree | Use the camera-ready cell |
+| Uncleared audio in a demo | Do not play it | Use a captioned frame |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS oral] <minutes> confirmed: yes/no
+[Claim spoken] <one line>
+[Slides] <count>
+[Described without the screen] yes/no
+[Video] none / captioned / blocked
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Slot length, and whether questions are inside the clock.
+- Slide format and the upload deadline.
+- Caption and audio-description rules for that year.

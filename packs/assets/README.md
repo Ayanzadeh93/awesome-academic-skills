@@ -6,26 +6,26 @@ This pack does not copy the upstream journal-and-conference packs. Those packs a
 
 ## What is different about ASSETS
 
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
+Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person. An inaccessible PDF is a desk reject under the ASSETS 2026 technical-paper page.
 
 ## Skills
 
 | Skill | What it does |
 |---|---|
-| [assets-topic-selection](skills/assets-topic-selection/) | Decide whether this venue is the right place, or name a better one. |
-| [assets-workflow](skills/assets-workflow/) | Order the work from a frozen claim through submission, response, and the meeting. |
-| [assets-writing-style](skills/assets-writing-style/) | Write for how this venue's reviewers actually read. |
-| [assets-related-work](skills/assets-related-work/) | Place the paper against this venue and its sibling venues. |
-| [assets-experiments](skills/assets-experiments/) | Choose the evidence this venue expects for the claim. |
-| [assets-reproducibility](skills/assets-reproducibility/) | Record what someone else needs in order to rerun the result. |
-| [assets-supplementary](skills/assets-supplementary/) | Split the main paper from the file reviewers may skip. |
-| [assets-artifact](skills/assets-artifact/) | Prepare the anonymous review artifact and the public release. |
-| [assets-submission](skills/assets-submission/) | Audit the files against the live call before upload. |
-| [assets-review-process](skills/assets-review-process/) | Read the reviews in the order that can change the decision. |
-| [assets-author-response](skills/assets-author-response/) | Answer the reviews inside this venue's response format. |
-| [assets-camera-ready](skills/assets-camera-ready/) | Turn the accepted paper into the version of record. |
-| [assets-oral](skills/assets-oral/) | Cut the paper into this venue's talk slot. |
-| [assets-poster](skills/assets-poster/) | Lay out this venue's poster after the live board size is confirmed. |
+| [assets-topic-selection](skills/assets-topic-selection/) | ASSETS versus CHI, W4A, or TACCESS. |
+| [assets-workflow](skills/assets-workflow/) | Order the campaign, including the ethics check and the accessible PDF. |
+| [assets-writing-style](skills/assets-writing-style/) | Barrier on the first page. No cure language. |
+| [assets-related-work](skills/assets-related-work/) | ASSETS, TACCESS, CHI, W4A. Third person, real bibliography. |
+| [assets-experiments](skills/assets-experiments/) | Who took part, which assistive technology, what failed. |
+| [assets-reproducibility](skills/assets-reproducibility/) | Protocol, version, and what will not be released. |
+| [assets-supplementary](skills/assets-supplementary/) | Anonymous, accessible supplement and video. |
+| [assets-artifact](skills/assets-artifact/) | Review copy anonymous. No uncleared participant data. |
+| [assets-submission](skills/assets-submission/) | Manuscript template, anonymity, accessible PDF. |
+| [assets-review-process](skills/assets-review-process/) | Sort reviews before the short rebuttal window. |
+| [assets-author-response](skills/assets-author-response/) | Rebuttal from evidence already in hand. |
+| [assets-camera-ready](skills/assets-camera-ready/) | Names, ORCID, and a PDF that is still accessible after TAPS. |
+| [assets-oral](skills/assets-oral/) | Talk that can be followed without seeing the slides. |
+| [assets-poster](skills/assets-poster/) | Confirmed board size and a spoken 60-second tour. |
 
 ## Install the whole pack
 

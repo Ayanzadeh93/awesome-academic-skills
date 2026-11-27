@@ -1,61 +1,47 @@
 ---
 name: assets-camera-ready
-description: Turn the accepted paper into the version of record. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use after an ASSETS acceptance to produce the archived PDF. Restores author names, keeps the accessible file, and adds only the edits the rebuttal promised. Does not add a new study.
 ---
 
-# ASSETS: camera ready
+# ASSETS camera-ready
 
-## When to use
+Use this only after acceptance. Talks and posters are separate skills.
 
-The user is working on a ASSETS paper. Task: Turn the accepted paper into the version of record.
+The review file was a single-column anonymous manuscript. The archived version follows the current ACM production path. Confirm whether this year uses TAPS and the `sigconf` option. Do not assume the review layout is the published layout. https://authors.acm.org/proceedings/production-information/taps-production-workflow
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## The version that will be published
 
-## Verify first
+1. Remove the anonymous option. Restore names and affiliations.
+2. Add acknowledgements and the ethics-board detail you removed for review, if the camera-ready instructions allow them.
+3. Apply the rebuttal edits you promised. Do not add a study.
+4. Keep the PDF accessible. Acceptance does not cancel the access requirement. Recheck tags, headings, alt text, and reading order after the template change. A two-column conversion often breaks reading order.
+5. Each author needs an ORCID if the current call still requires one. The 2026 call does.
+6. At least one author registers as the in-person presenter if that year's call still requires it.
+7. Replace anonymous artifact links with the public ones `assets-artifact` cleared.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+## Failure table
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
-
-## Venue facts stored with this skill
-
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
-
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. Restore names only after acceptance. Add a page only if this year's call gives one. Apply the edits the response promised. Do not add a new contribution.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Anonymous option still on | The published PDF has no authors | Switch the class option and recompile |
+| Reading order broken by the two-column conversion | The archived paper fails the access bar | Retag it after TAPS |
+| A new study that was not in the submission or the rebuttal | The paper changed after review | Remove it |
+| ORCID missing | The library can block the upload | Each author adds one |
+| Promised data link that includes uncleared recordings | Do not publish it | Point at what `datasets` allows, or delete the promise |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS camera-ready] ready / blocked
+[Names restored] yes/no
+[Accessible after the template change] checked pass / fail / not checked
+[ORCID] all authors / missing
+[Promised edits] <done or missing>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- The production template and the TAPS deadline.
+- Whether the accessibility desk-reject still applies to the final PDF.
+- Registration and presentation requirements.
+- The rights form.

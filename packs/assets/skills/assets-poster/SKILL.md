@@ -1,61 +1,43 @@
 ---
 name: assets-poster
-description: Lay out this venue's poster after the live board size is confirmed. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when laying out an ASSETS poster. Confirms the board size, then places one access claim, the people, and a 60-second tour that can be spoken. Does not build the talk.
 ---
 
-# ASSETS: poster
+# ASSETS poster
 
-## When to use
+Use this for a poster or demo. Confirm you are on the poster track. A technical paper uses `assets-oral` if it was accepted as a talk.
 
-The user is working on a ASSETS paper. Task: Lay out this venue's poster after the live board size is confirmed.
+Open the current poster instructions before choosing a size or a logo. Do not reuse another conference's board. Recent CVPR boards are not ASSETS boards.
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## What goes on it
 
-## Verify first
+Five blocks: the claim, who it is for, the barrier, the result, and a way to follow up. The claim is readable from about two meters. Anything smaller is a caption.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+The poster is a visual. The tour is spoken. Prepare 60 seconds that do not depend on the listener reading the board, then a 3-minute version. Do not point at a QR code as the only way to get the paper. Say the title.
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+A QR code, if the instructions allow one, goes to the public paper, not to a private drive and not to uncleared recordings.
 
-## Venue facts stored with this skill
+## Failure table
 
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
-
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. Use the shared poster workflow: one claim, five blocks, a 60-second tour. Then apply this venue's board size.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Size copied from another conference | It does not fit the board | Rebuild at the confirmed size |
+| The paper PDF scaled onto the board | Unreadable | Use the five blocks |
+| Claim that people were cured | The poster repeats a frame the paper should not use | Use the camera-ready claim |
+| QR code to a private or review URL | The follow-up fails or leaks the review | Point at the public paper |
+| No spoken tour | The poster only works for people who can read it up close | Write the 60 seconds |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS poster] size confirmed: <dimensions and URL, or unverified>
+[Blocks] claim, people, barrier, result, follow-up
+[60-second tour] <five sentences that stand without the board>
+[QR] none / public paper
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Board size, orientation, and logo.
+- Whether posters are archived, and the word limit if they are.
+- The print deadline.

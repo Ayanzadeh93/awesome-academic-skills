@@ -1,61 +1,72 @@
 ---
 name: assets-submission
-description: Audit the files against the live call before upload. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when auditing an ASSETS technical paper before upload. Checks the single-column manuscript template, anonymity, third-person self-citation, word count, and whether the PDF is accessible. An inaccessible PDF is a desk reject. Does not write the rebuttal.
 ---
 
-# ASSETS: submission
+# ASSETS submission
 
-## When to use
+Run this on the built paper. Venue choice is `assets-topic-selection`. Studies with people also need `study-ethics` before this audit.
 
-The user is working on a ASSETS paper. Task: Audit the files against the live call before upload.
+- Technical papers: https://assets26.sigaccess.org/technical_papers.html
+- Call: https://assets26.sigaccess.org/call_for_papers.html
+- ACM template: https://authors.acm.org/proceedings/production-information/preparing-your-article-with-latex
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## Format
 
-## Verify first
+ASSETS 2026 technical papers use a single-column ACM manuscript template, Word or LaTeX. For an anonymous LaTeX submission the class line used in recent ASSETS years is:
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+```latex
+\documentclass[manuscript,review,anonymous]{acmart}
+```
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+Confirm that line on the current template page. Do not submit the two-column `sigconf` layout for review. Do not edit margins.
 
-## Venue facts stored with this skill
+Most accepted technical papers in the 2026 snapshot are 7,500 to 10,000 words. Short papers are 4,000 to 5,000. References do not count. Confirm whether this year turned that guidance into a hard limit. Deadline in that snapshot: 22 April 2026, 23:59 Anywhere on Earth.
 
-These are snapshots or pointers, not a promise for the next cycle.
+## Anonymity
 
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
+Remove names, affiliations, and contact details from the paper, the supplement, and the video. Cite prior work in the third person, and leave the bibliography entries intact. Acknowledgements of people and grants wait. An IRB protocol number or a university name can identify you. Say that review happened, without the identifier, until camera-ready.
 
-## What is different here
+## The PDF has to be accessible
 
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
+The 2026 technical-paper page says paper submissions that are not accessible will be desk-rejected. Check, and do not claim a pass you did not run:
 
-## Workflow
+- The PDF is tagged. A file that is only a picture of text fails.
+- Headings are headings, in order.
+- Figures have alternative text that states the finding, not "figure 1."
+- The reading order matches the visual order.
+- Tables are tables, not images of tables.
 
-1. Compile with the official style. Count pages the way the call counts them. Search the PDF for author names and identifying URLs.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+Questions about making the file accessible go to the year's accessibility chairs, not to a guess. The 2026 address published on the page is access-assets26@acm.org. Confirm it.
+
+## Desk-reject table
+
+| Finding | Result | Fix |
+|---|---|---|
+| PDF is not accessible | Desk reject under the 2026 page | Tag it, add alt text, fix the reading order |
+| Two-column review PDF, or a modified template | Rejected without review when the call says so | Rebuild as `manuscript` |
+| Names, a lab logo, or an identifying video | Anonymity failure | Strip them from the paper and the supplement |
+| "Our previous paper" | Anonymity failure | Third person. Keep the real citation |
+| Bibliography replaced with Anonymous | Reviewers cannot see the prior work | Restore the references |
+| Human study with no ethics statement | Reviewers cannot judge the study. Some venues desk-reject this | Run `study-ethics` and write the true statement |
+| Word count far outside the posted guidance, if this year enforces it | Out of scope for the track | Cut, or move to the short track |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS submission] ready / blocked
+[Template] manuscript anonymous / wrong
+[Words] <count> excluding references / not counted
+[Anonymity] clean / hits
+[PDF accessible] checked pass / checked fail / not checked
+[Study ethics] not a human study / complete / missing
+[Fix queue] <ordered blockers>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- The deadline, timezone, and word-count rule.
+- The document-class options.
+- The accessibility requirement and the chairs' address.
+- Whether experience reports are anonymous. Do not use this technical-paper checklist for that track until you have read it.
+- ORCID. Accepted papers in the 2026 call need one.

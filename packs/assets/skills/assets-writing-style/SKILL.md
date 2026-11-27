@@ -1,61 +1,45 @@
 ---
 name: assets-writing-style
-description: Write for how this venue's reviewers actually read. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when revising ASSETS prose. Puts the access barrier on the first page, names a specific group of people, and refuses cure language. Does not check PDF accessibility tags.
 ---
 
-# ASSETS: writing style
+# ASSETS writing style
 
-## When to use
+Use this on the words. The accessible-PDF audit belongs to `assets-submission`.
 
-The user is working on a ASSETS paper. Task: Write for how this venue's reviewers actually read.
+## What the first page has to do
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+Name the access barrier and who hits it. A reader who stops after the introduction should know both.
 
-## Verify first
+Use specific language. "Screen reader users who rely on NVDA 2024" is a claim. "The disabled" is not. Do not describe the work as curing, fixing, or inspiring people.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+The contribution type belongs in the introduction: a system, a study, a method, or a social finding. A technical paper still starts from the barrier, not from the model architecture.
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+Quotes come from notes you have. Do not invent a participant.
 
-## Venue facts stored with this skill
+ASSETS 2026 says most accepted technical papers are 7,500 to 10,000 words, and short papers 4,000 to 5,000. References do not count. Those are lengths of accepted papers, not a hard cap copied from a vision conference. Confirm the current call. https://assets26.sigaccess.org/technical_papers.html
 
-These are snapshots or pointers, not a promise for the next cycle.
+## Failure table
 
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
-
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. Write the title as a claim. Cut the first paragraph if it could be pasted onto another paper.
-2. Name a specific group of people, not a generic phrase. Do not describe the work as a cure. Put the access barrier on the first page.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| The barrier appears only in the discussion | Reviewers do not know what the paper is | Move it to the first page |
+| Cure, suffering, or inspiration as the frame | The paper is about the authors' feelings | Rewrite around what people could or could not do |
+| A quote with no source in the notes | Fabricated evidence | Delete it |
+| Related work that only cites vision or NLP papers | The access literature is missing | Use `assets-related-work` |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS writing] ready / revise
+[Barrier on page one] <one line or missing>
+[People named] <terms used>
+[Cure or inspiration language] <list or none>
+[Unsupported quotes] <list or none>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- The current word-count guidance for full and short papers.
+- Any required section the year's template adds.
+- Person-first or identity-first language the community in the paper actually uses. Do not impose a style they reject.

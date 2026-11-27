@@ -1,61 +1,52 @@
 ---
 name: assets-topic-selection
-description: Decide whether this venue is the right place, or name a better one. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when deciding whether a paper belongs at ASSETS or should go to CHI accessibility, W4A, or TACCESS. Tests that the claim is about computing for people with disabilities or older adults, and that disabled people are part of the evidence or the absence is stated.
 ---
 
-# ASSETS: topic selection
+# ASSETS topic selection
 
-## When to use
+Use this before a draft exists. Do not audit the PDF or write the rebuttal here.
 
-The user is working on a ASSETS paper. Task: Decide whether this venue is the right place, or name a better one.
+Call: https://assets26.sigaccess.org/call_for_papers.html
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+ASSETS is the SIGACCESS conference on computing for people with disabilities and older adults. A contribution can be a system, a study, a method, or a social argument. It can be primarily technical. It still has to name who it is for.
 
-## Verify first
+## The claim test
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+Write one sentence: "this changes X for Y." Y is a specific group of people, not "users" and not "the disabled." If Y is missing, it is not an ASSETS paper yet.
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+If disabled people were not involved, the paper can still be submitted only if it says they were not involved. Do not imply a community result from a simulation or from people pretending.
 
-## Venue facts stored with this skill
+## Where it goes instead
 
-These are snapshots or pointers, not a promise for the next cycle.
+| The paper is mostly about | Send it to | Why ASSETS is the wrong desk |
+|---|---|---|
+| Accessibility at a general HCI venue, with a broader audience than SIGACCESS | CHI, accessibility subcommittee | CHI is larger and not only disability research. Use `chi-access` if you stay at CHI. |
+| A web audit, WCAG criteria, or an authoring tool for the web | W4A | The claim is the web, not a general access system. |
+| A long archival study that will not fit a conference cycle | TACCESS | TACCESS is the journal. |
+| A vision or NLP benchmark that mentions disability in the introduction | CVPR, ACL, or a rewrite that makes access the claim | A dataset of people is not an access contribution by itself. |
+| A cure, a diagnosis, or a medical outcome | A clinical venue | ASSETS does not review treatments. |
 
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
+## Failure table
 
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. Write the claim in one sentence. If a sibling venue (CHI accessibility, W4A, and TACCESS) would review it more fairly, say so and stop.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| No named group of people in the claim | Reviewers have no ASSETS question | Name who it is for, or move venues |
+| "We speak for the community" from a proxy study | The claim is larger than the evidence | Narrow the claim. Use `study-ethics` |
+| The same paper planned for ASSETS and CHI in one review window | Dual submission if both are under review | Pick one. Confirm both calls |
+| A demo with no argument | Posters exist for work in progress | Read the poster track before using the technical-paper track |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS topic] submit / move
+[Claim] <one sentence with the people named>
+[Involvement] participants / imagined users, stated as such
+[Better venue] ASSETS or <other>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- The current tracks: technical papers, short papers, posters, experience reports.
+- Whether experience reports are anonymous. Older ASSETS templates were not anonymous for that track.
+- CHI and W4A deadlines if the fallback is one of those.

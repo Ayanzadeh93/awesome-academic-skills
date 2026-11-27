@@ -1,61 +1,49 @@
 ---
 name: assets-reproducibility
-description: Record what someone else needs in order to rerun the result. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when recording how an ASSETS study or system result was produced. Covers the protocol, the assistive-technology version, and what cannot be released. Does not design the study.
 ---
 
-# ASSETS: reproducibility
+# ASSETS reproducibility
 
-## When to use
+Use this after `assets-experiments` has chosen the evidence. The public data release belongs to `assets-artifact` and `skills/shared/datasets/`.
 
-The user is working on a ASSETS paper. Task: Record what someone else needs in order to rerun the result.
+## What to record
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+One row for the result the abstract quotes:
 
-## Verify first
+- Who took part, and the recruitment sentence you can actually support.
+- Consent and compensation, in the words `study-ethics` already checked.
+- Assistive technology, version, and settings.
+- The task script.
+- The command or analysis that produced the number, if there is a number.
+- What you will not release, and why. Participant audio is not a default public artifact.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+Mark anything not yet done as planned. A planned session cannot appear as a result.
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+Do not promise the community's data to make the paper look open.
 
-## Venue facts stored with this skill
+## Failure table
 
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
-
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. Separate what was run from what is planned. Mark planned work as planned.
-2. Record the protocol, materials, consent, and compensation. Do not promise data the participants did not agree to release.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Abstract number with no session behind it | The result is not auditable | Add the row or remove the number |
+| Protocol names the university in the review PDF | Identity leak | Generalize until camera-ready |
+| "Data available upon request" for recordings people did not agree to share | Do not ship them | Say they are not released |
+| Screen-reader version missing | Nobody can rerun the task | Write the version you used |
+| Planned interviews written as completed | Fabricated evidence | Mark them planned or delete them |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS recipe] complete / gaps
+[Result] <what the abstract claims>
+[Sessions] <count>
+[Technology version] <or missing>
+[Not released] <list and why>
+[Planned work written as done] <list or none>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- What the call allows in an anonymous supplement.
+- Institutional rules on storing human data. This skill is not those rules.

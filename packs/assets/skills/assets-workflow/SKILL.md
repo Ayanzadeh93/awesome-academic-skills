@@ -1,61 +1,48 @@
 ---
 name: assets-workflow
-description: Order the work from a frozen claim through submission, response, and the meeting. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when ordering an ASSETS technical-paper campaign from a frozen claim through the anonymous PDF, the rebuttal week, and the talk. Does not write those artifacts.
 ---
 
-# ASSETS: workflow
+# ASSETS workflow
 
-## When to use
+Use this to sequence the work. Hand off to the stage skill.
 
-The user is working on a ASSETS paper. Task: Order the work from a frozen claim through submission, response, and the meeting.
+ASSETS 2026 snapshot, Anywhere on Earth: mentor requests by 11 March 2026, technical papers due 22 April 2026, reviews and the rebuttal window 3 June to 10 June 2026. Confirm on https://assets26.sigaccess.org/technical_papers.html
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## Order of work
 
-## Verify first
+1. Freeze the claim with `assets-topic-selection`. Name the people.
+2. If people take part, finish `study-ethics` before more interviews. Do not collect data you cannot describe.
+3. Lock the access barrier and the evidence with `assets-experiments` and `assets-writing-style`.
+4. Write related work with `assets-related-work`.
+5. Make the PDF accessible while you write, not the night before. An inaccessible PDF is a desk reject.
+6. Run `assets-submission` in the last two weeks.
+7. After reviews, run `assets-author-response` inside the posted rebuttal window.
+8. After acceptance, run `assets-camera-ready`, then `assets-oral` or `assets-poster`.
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+The mentor program is optional. A mentor is not a coauthor unless they meet the authorship rule.
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+## What slips
 
-## Venue facts stored with this skill
-
-These are snapshots or pointers, not a promise for the next cycle.
-
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
-
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. Freeze the claim before more experiments. Then related work, the evidence, the submission audit, the response, and the camera-ready. Do not start at the template.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Ethics statement written after the study | You cannot undo the consent | Stop and use `study-ethics` |
+| PDF tagged the night before the deadline | Accessibility failures become a desk reject | Check headings and alt text a week earlier |
+| Rebuttal week used to start a new study | The window is days, not a cycle | Answer only the reviews that can change the decision |
+| ORCID left until camera-ready | Accepted papers need one | Each author gets an ORCID before acceptance |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS workflow] <stage>
+[People named] yes/no
+[Ethics] done / not a human study / missing
+[PDF accessibility checked] yes/no
+[Next skill] assets-<stage>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Technical-paper, rebuttal, and camera-ready dates.
+- Whether a mentor track exists.
+- The poster and experience-report deadlines. They are not the technical-paper deadline.

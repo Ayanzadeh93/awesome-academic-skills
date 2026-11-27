@@ -1,61 +1,50 @@
 ---
 name: assets-author-response
-description: Answer the reviews inside this venue's response format. Use for ASSETS (Accessibility). Open the current call before treating any number in this skill as a rule.
+description: Use when writing the ASSETS rebuttal inside the posted window. Answers the points that can change the decision with evidence already in hand. Does not start a new study or add a cure claim.
 ---
 
-# ASSETS: author response
+# ASSETS author response
 
-## When to use
+Use this after `assets-review-process` has ranked the comments.
 
-The user is working on a ASSETS paper. Task: Answer the reviews inside this venue's response format.
+The 2026 snapshot opens the rebuttal on 3 June and closes it on 10 June, Anywhere on Earth. The page does not state a word cap in the summary used here. Confirm the cap before you draft. https://assets26.sigaccess.org/technical_papers.html
 
-Use the other skills in this pack for the other stages. Shared talk and poster structure, if you need the general version, lives in `skills/shared/oral-talk/` and `skills/shared/poster/`.
+## What goes in the response
 
-## Verify first
+For each comment that can change the decision, four lines:
 
-Open the current call. If it disagrees with this skill, follow the live page and say this skill is stale.
+1. The reviewer and the comment.
+2. The evidence you already have: a count, a version, a quote from the notes.
+3. Where it is in the paper, or that it is a clarification and not a new study.
+4. The camera-ready edit you will make.
 
-- Call: https://www.sigaccess.org/
-- Kit or companion page: https://assets26.sigaccess.org/
+A promise to recruit more people later is not evidence. Do not add a contribution. Do not adopt a reviewer's cure framing.
 
-## Venue facts stored with this skill
+Stay anonymous. No lab name, grant number, or public URL.
 
-These are snapshots or pointers, not a promise for the next cycle.
+If the comment is a preference and the response is full, leave it out and record that.
 
-- Format: The ACM template required by that year's call. Not a vision-conference template.
-- Length: No page limit is stored. No ASSETS writing pack was found in the catalogs checked. Open the current call.
-- Review: Keep the review copy anonymous if the call requires it, including demo videos.
-- Response: Read the current ASSETS response rule. Do not assume a CVPR one-page PDF.
-- System: The current ASSETS submission system, on the ACM template
+## Failure table
 
-## What is different here
-
-Name who the work is for in specific terms. State how disabled people were involved. If they were only imagined users, say that. Do not frame the work as curing a person.
-
-## Workflow
-
-1. Answer the points that can change the decision. Put the evidence in the response. Stay inside the live limit. Stay anonymous.
-2. Apply the venue facts above. Do not import a rule from a sibling conference unless this call says the rule is shared.
-3. Write the output the user can hand to a co-author. Mark every unchecked fact as unverified.
-4. Stop. Do not expand into a different stage of the paper.
+| Finding | Result | Fix |
+|---|---|---|
+| Over the posted length | The response may be unread | Cut to the decision-changing points |
+| A new participant count you have not run | Fabricated evidence | Use `assets-reproducibility` or omit it |
+| Identity in a new figure | Anonymity break | Rebuild it |
+| Agreeing to reframe the work as a cure | The paper changes its claim | Decline in one sentence |
 
 ## Output
 
-- The decision or the draft this skill was asked for.
-- The URL that was checked.
-- The items left unverified.
+```text
+[ASSETS rebuttal] within the posted limit: yes/no/limit unchecked
+[Answered] <ids>
+[Left out] <ids>
+[New numbers] <each one, and the session it came from>
+[Camera-ready edits] <list>
+```
 
-## Do not
+## Reverify each cycle
 
-- Invent page limits, scores, quotes, or results.
-- Edit the official style file to win back space.
-- Copy another venue's rebuttal format into this one.
-- Claim this pack replaces the longer upstream pack. It is a conference-side checklist. The upstream pack is linked below.
-
-## Sources
-
-Rewritten for this repository. Upstream packs were used to see which stages a venue skill should cover. Their text was not copied.
-
-- https://github.com/makeabilitylab/accessibility-literature-survey
-- https://www.sigaccess.org/
-- https://github.com/SimonZeng7108/ccf-conference-skills
+- Open, close, timezone, and length.
+- Whether figures are allowed.
+- Whether the paper PDF may change during the rebuttal.
