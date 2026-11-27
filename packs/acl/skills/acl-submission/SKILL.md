@@ -5,6 +5,8 @@ description: Audit the files against the live call before upload. Use for ACL (N
 
 # ACL: submission
 
+ACL main-conference review goes through ACL Rolling Review. Run [arr-submission](../../../arr/skills/arr-submission/SKILL.md) for the upload gates. Use this skill for ACL-specific checks after that, and for the later commitment step.
+
 ## When to use
 
 The user is working on a ACL paper. Task: Audit the files against the live call before upload.

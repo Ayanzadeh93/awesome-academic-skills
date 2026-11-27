@@ -23,6 +23,10 @@ The shorter checklists under `skills/` are the previous draft. The packs are the
 | [rebuttal](skills/shared/rebuttal/) | Author response, inside the venue limit |
 | [related-work](skills/shared/related-work/) | Related work that a reviewer of that venue will recognize |
 | [camera-ready](skills/shared/camera-ready/) | Accepted paper, final files and forms |
+| [literature](skills/shared/literature/) | Search and read papers without inventing citations |
+| [peer-review](skills/shared/peer-review/) | Review someone else's submission |
+| [study-ethics](skills/shared/study-ethics/) | Consent, compensation, and anonymity for studies with people |
+| [datasets](skills/shared/datasets/) | Licenses, splits, and what the paper may promise to release |
 
 ## By field
 

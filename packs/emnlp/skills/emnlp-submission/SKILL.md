@@ -5,6 +5,8 @@ description: Audit the files against the live call before upload. Use for EMNLP 
 
 # EMNLP: submission
 
+EMNLP commitment is not the upload. Run [arr-submission](../../../arr/skills/arr-submission/SKILL.md) for the ARR format, Limitations, and checklist gates. Use this skill for the EMNLP commitment.
+
 ## When to use
 
 The user is working on a EMNLP paper. Task: Audit the files against the live call before upload.

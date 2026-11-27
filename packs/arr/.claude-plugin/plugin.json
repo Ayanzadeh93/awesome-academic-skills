@@ -1,0 +1,6 @@
+{
+  "name": "arr-submission-skills",
+  "version": "0.1.0",
+  "description": "ACL Rolling Review upload skill for papers later committed to ACL, EMNLP, NAACL, or EACL.",
+  "skills": ["./skills/arr-submission"]
+}

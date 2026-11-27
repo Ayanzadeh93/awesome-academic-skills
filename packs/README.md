@@ -25,3 +25,17 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Accessibility | ASSETS | [packs/assets](assets/) | 14 |
 | Web accessibility | W4A | [packs/w4a](w4a/) | 14 |
 | Accessibility at CHI | CHI accessibility | [packs/chi-access](chi-access/) | 14 |
+| Natural language processing | NAACL | [packs/naacl](naacl/) | 14 |
+| Natural language processing | EACL | [packs/eacl](eacl/) | 14 |
+| Human-computer interaction | DIS | [packs/dis](dis/) | 14 |
+| Human-computer interaction | IUI | [packs/iui](iui/) | 14 |
+| Ubiquitous computing | IMWUT | [packs/imwut](imwut/) | 14 |
+| Accessible computing | TACCESS | [packs/taccess](taccess/) | 14 |
+| Computer vision | 3DV | [packs/3dv](3dv/) | 14 |
+| Computer vision | BMVC | [packs/bmvc](bmvc/) | 14 |
+| Medical imaging | MICCAI | [packs/miccai](miccai/) | 14 |
+| Robot learning | CoRL | [packs/corl](corl/) | 14 |
+| Robotics | ICRA | [packs/icra](icra/) | 14 |
+| NLP review process | ARR | [packs/arr](arr/) | 1 |
+
+ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.
