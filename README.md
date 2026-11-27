@@ -1,10 +1,12 @@
 # Awesome Academic Skills
 
-AI agent skills for computer science conference work: talks, posters, rebuttals, related work, camera-ready files, and venue checklists.
+AI agent skills for computer science conferences. The current layout is a **pack per venue**. Each pack has 14 skills. Each skill has `SKILL.md`, `README.md`, and `references/sources.md`, plus install steps for Claude Code, Codex, and Antigravity.
 
-This is not a dump of every existing skill. Where a 12-skill conference pack already exists, the checklist here links to it. New writing is reserved for workflows those packs do not cover, especially accessibility venues and shared talk and poster skills.
+This shape follows venue packs such as [Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills): a pack README, one folder per stage, and a plugin manifest. The text is written here. Their skill files are not copied.
 
-The tree below is on the `draft` branch.
+Start at [packs/README.md](packs/README.md) and [INSTALL.md](INSTALL.md).
+
+The shorter checklists under `skills/` are the previous draft. The packs are the version to extend.
 
 ## How the folders work
 
