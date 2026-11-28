@@ -1,5 +1,7 @@
 # DAC skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as automation of hardware or electronic-system design: synthesis, verification, physical design, or a design method. A microarchitecture result belongs at ISCA, MICRO, or HPCA. A verification theory paper with no design flow belongs at CAV if that is the better fit.
 
 Call: https://www.dac.com/

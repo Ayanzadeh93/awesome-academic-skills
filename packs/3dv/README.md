@@ -1,5 +1,7 @@
 # 3DV skills
 
+CORE 2026 rank: not A*, A, or B. See [by rank](../by-rank/) for why. The rank is not a submission rule.
+
 The claim is about 3D: reconstruction, geometry, or 3D perception. A 2D detection paper belongs at CVPR, ICCV, or ECCV.
 
 Call: https://3dv.org/

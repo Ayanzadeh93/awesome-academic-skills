@@ -1,5 +1,7 @@
 # SODA skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a discrete-algorithms result. A machine-learning empirical paper belongs at an ML venue. SODA proceedings have used SIAM format. Confirm the current call. No page cap is stored.
 
 Call: https://www.siam.org/

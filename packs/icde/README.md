@@ -1,5 +1,7 @@
 # ICDE skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a data-engineering result: a system, a query method, or a study of data at scale. A machine-learning paper that uses a table as one benchmark belongs at an ML venue.
 
 Call: https://www.computer.org/

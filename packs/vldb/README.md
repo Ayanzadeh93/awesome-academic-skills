@@ -1,5 +1,7 @@
 # VLDB skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a database result, and pick the PVLDB category before you format. Regular research and experiment-analysis-benchmark papers are 12 pages excluding references. Scalable data science papers are 8. Vision papers are 6. A paper that is really a SIGMOD submission should not also be in review at PVLDB.
 
 Call: https://vldb.org/pvldb/volumes/19/submission

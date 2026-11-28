@@ -1,5 +1,7 @@
 # PODS skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a database-theory result. SIGMOD is the systems track at the same meeting and has a stored 12-page cap. Do not apply that cap to PODS until the PODS call says so.
 
 Call: https://2027.sigmod.org/

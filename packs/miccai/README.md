@@ -1,5 +1,7 @@
 # MICCAI skills
 
+CORE 2026 rank: `A`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 The data are medical or surgical images, or the claim is about a clinical procedure. A natural-image benchmark is not a MICCAI contribution by itself. Do not invent clinical outcomes.
 
 Call: https://conferences.miccai.org/2026/en/PAPER-SUBMISSION-GUIDELINES.html

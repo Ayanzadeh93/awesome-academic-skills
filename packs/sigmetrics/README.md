@@ -1,5 +1,7 @@
 # SIGMETRICS skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a performance-evaluation result: a measurement, a queueing model, or a methodology. A systems paper that reports one speedup belongs at the systems venue if the model is not the claim.
 
 Call: https://www.sigmetrics.org/

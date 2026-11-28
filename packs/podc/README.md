@@ -1,5 +1,7 @@
 # PODC skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a distributed-computing theory result: a model, an algorithm, or a lower bound. A systems paper that builds a service belongs at SOSP or OSDI.
 
 Call: https://www.podc.org/

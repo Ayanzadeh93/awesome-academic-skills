@@ -1,5 +1,7 @@
 # EC skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a claim that connects computation and economics: incentives, auctions, mechanism design, or a proved property of an algorithm. An empirical ML paper with no economic question belongs at an ML venue. A pure complexity paper belongs at STOC or FOCS.
 
 Call: https://ec26.sigecom.org/call-for-contributions-acm/papers/

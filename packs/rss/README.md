@@ -1,5 +1,7 @@
 # RSS skills
 
+CORE 2026 rank: not A*, A, or B. See [by rank](../by-rank/) for why. The rank is not a submission rule.
+
 RSS skills for a falsifiable robotics result. The standing author page sets no page cap. The template stays unmodified, fonts are embedded, and there are no page numbers.
 
 Call: https://roboticsconference.org/information/authorinfo

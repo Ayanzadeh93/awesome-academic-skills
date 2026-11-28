@@ -1,5 +1,7 @@
 # SOSP skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as an operating-systems result. OSDI's stored cap is 12 pages plus references for the 2027 call. Do not copy it onto SOSP. Open the SOSP call.
 
 Call: https://sigops.org/

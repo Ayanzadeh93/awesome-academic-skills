@@ -1,5 +1,7 @@
 # SIGGRAPH skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 The contribution is an image, a geometry method, a simulation, or a fabrication result that a graphics reviewer can see. A detection benchmark belongs at a vision conference. A hidden script in the PDF is rejected without review under the 2026 page. Confirm that rule.
 
 Call: https://s2026.siggraph.org/program/technical-papers/

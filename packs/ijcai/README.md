@@ -1,5 +1,7 @@
 # IJCAI skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as an AI result for the main track. The camera-ready table on proceedings.ijcai.org, for the cycle that page describes, allows 7 content pages plus 2 pages that contain only acknowledgements, ethical impact, ethics, contributions, or references, with up to 2 extra pages sold. That is a camera-ready table. The submission cap is not stored, because the 2026 call URL we opened was not the live call. Do not treat 7 as the submission cap until the call says so.
 
 Call: https://proceedings.ijcai.org/info

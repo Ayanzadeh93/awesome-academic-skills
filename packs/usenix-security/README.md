@@ -1,5 +1,7 @@
 # USENIX Security skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a security result with an adversary. Open the current USENIX Security call for the page cap. OSDI's 12-page rule is a different USENIX conference. Do not reuse it.
 
 Call: https://www.usenix.org/

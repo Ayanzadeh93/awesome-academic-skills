@@ -1,5 +1,7 @@
 # INFOCOM skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a computer-communications result: a network system, a measurement, or a protocol. A wireless-MAC paper with no network claim may belong at MobiCom or MobiHoc. Confirm the year page.
 
 Call: https://www.ieee-infocom.org/

@@ -1,5 +1,7 @@
 # ICALP skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a theoretical computer science result, and pick Track A or Track B before you write. The two tracks have different submission sites. A paper about a system belongs at a systems venue.
 
 Call: https://icalppodcspaa2026.cs.rhul.ac.uk/icalp-cfp

@@ -1,5 +1,7 @@
 # FOCS skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a result in theoretical computer science, aimed at a broad theory audience. A learning-theory paper whose only question is learnability belongs at COLT. A cryptography paper belongs at CRYPTO or Eurocrypt if that is the whole claim.
 
 Call: https://sanjeevkhanna.org/FOCS2026_CFP.html

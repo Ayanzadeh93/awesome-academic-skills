@@ -1,5 +1,7 @@
 # ARR
 
+Not a conference rank. ARR is the ACL Rolling Review process. Browse [by rank](../by-rank/).
+
 ACL, EMNLP, NAACL, and EACL review through ACL Rolling Review. This pack is that process. The conference packs are the venues.
 
 | Skill | What it does |

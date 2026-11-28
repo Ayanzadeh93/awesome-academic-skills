@@ -1,5 +1,7 @@
 # HRI skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a human-robot interaction result: a study, a system, a design, or a method about people and robots. A robot-learning paper with no human question belongs at CoRL or ICRA. A general HCI study with no robot belongs at CHI.
 
 Call: https://humanrobotinteraction.org/2026/full-papers/

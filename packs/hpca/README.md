@@ -1,5 +1,7 @@
 # HPCA skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a computer-architecture result: a structure, a method, or a measurement of a machine. A design-automation flow belongs at DAC. A cross-layer language and OS result may belong at ASPLOS if the architecture is not the claim.
 
 Call: https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference

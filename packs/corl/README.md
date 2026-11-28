@@ -1,5 +1,7 @@
 # CoRL skills
 
+CORE 2026 rank: unranked. Browse [by rank](../by-rank/). The rank is not a submission rule.
+
 The claim connects a learning method to a robot or a control problem. A vision-only paper or a pure theory paper is a weak fit.
 
 Call: https://sites.google.com/corl.org/corl2026/contributions/instruction-for-authors

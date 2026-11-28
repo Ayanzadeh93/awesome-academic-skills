@@ -1,5 +1,7 @@
 # IEEE VIS skills
 
+CORE 2026 rank: `A`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 IEEE VIS full-paper skills. The 2026 cap is 9 content pages plus 2 pages for references, links, figure credits, and acknowledgements. Double-blind is recommended. Single-blind is allowed.
 
 Call: https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines

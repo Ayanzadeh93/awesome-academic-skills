@@ -1,5 +1,7 @@
 # SIGCOMM skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a computer-networks result. A wireless-device paper may belong at MobiCom. A security paper about a protocol belongs at a security venue if the attack is the whole claim.
 
 Call: https://www.sigcomm.org/

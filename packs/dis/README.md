@@ -1,5 +1,7 @@
 # DIS skills
 
+CORE 2026 rank: `A`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 The contribution is a design: a process, a study of practice, or a made thing. A benchmark paper is the wrong venue.
 
 Call: https://dis.acm.org/

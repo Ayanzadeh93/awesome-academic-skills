@@ -1,5 +1,7 @@
 # CAV skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as computer-aided verification of hardware or software. Pick the category before you write: regular paper, short tool paper, short application paper, or industrial report. They do not share a length or an anonymity rule.
 
 Call: http://conferences.i-cav.org/2026/cfp/
