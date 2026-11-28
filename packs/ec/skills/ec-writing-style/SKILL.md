@@ -1,37 +1,45 @@
 ---
 name: ec-writing-style
-description: Use when revising sentences for a EC reviewer. Puts the claim on the first page. Does not count pages.
+description: Use when revising sentences for a EC reviewer. Puts the claim on the first page. Does not count pages or strip the author block.
 ---
 
-# EC: writing style
+# EC writing style
 
-Lead with the claim this venue reviews. The claim connects computation and economics: incentives, auctions, mechanism design, or a proved economic property of an algorithm. An empirical ML paper with no economic question belongs at an ML venue. Abstracts were due 2 February 2026 and full papers 9 February 2026. Confirm the year.
+Use this on prose. The page count belongs to `ec-submission`. Anonymity belongs there too.
 
-Do not open with a history of the field. A number in the prose needs a table, a theorem, or a stated source. The page count belongs to `ec-submission`.
+Lead with the economic question and the result. The title page is not the introduction. Do not spend it on a table of contents unless you need one.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What the first page has to do
 
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
+A reviewer who stops at the first page should know the claim, the reason it is a EC paper, and the result that supports it.
 
-## Failure table
+1. Sentence one is the claim, not the history of the field.
+2. Sentence two says why this venue's reviewer is the right reader.
+3. The result is a theorem, a table, or a named failure. It is not "we show improvements."
+4. Cut any sentence that would still be true if you submitted the paper somewhere else unchanged.
+
+Write the contribution as a claim that connects computation and economics: incentives, auctions, mechanism design, or a proved property of an algorithm. An empirical ML paper with no economic question belongs at an ML venue. A pure complexity paper belongs at STOC or FOCS.
+
+A number in the prose needs a table, a theorem, or a stated source. Do not type it from memory.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from WINE | The paper is in the wrong format | Rebuild from the call above |
-| A claim EC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The first page does not state the claim | Reviewers bid on the wrong paper | Move the claim up |
+| The introduction is a survey | The contribution is invisible | Cut it to the one gap this paper fills |
+| A number with no source in the paper | The sentence is not checkable | Point at the table, the theorem, or delete it |
+| Another venue's stock opening left in | The paper looks rerouted | Rewrite the opening for this claim |
 
 ## Output
 
 ```text
-[EC writing-style] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[EC writing] yes/no
+[Sentences with an unsourced number] <list or none>
+[Cut] <what you removed>
 ```
 
 ## Reverify each cycle
 
-- EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
-- EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
-- EC has workshops and posters in some years. Confirm the track. The 18-page rule is for the papers track.
+- Whether this year's template fixes the abstract length.
+- Whether a title-page rule changes what the first page may contain.

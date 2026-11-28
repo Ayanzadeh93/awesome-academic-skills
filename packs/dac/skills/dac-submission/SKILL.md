@@ -3,41 +3,69 @@ name: dac-submission
 description: Use when auditing a DAC PDF before upload. Checks the live call, the template, and anonymity. Does not write the paper.
 ---
 
-# DAC: submission
+# DAC submission
 
-The claim is about automating the design of hardware or electronic systems: synthesis, verification, physical design, or a design method. A microarchitecture result belongs at ISCA, MICRO, or HPCA.
+Run this on the built paper. Do not use it to choose the venue or to answer reviews.
 
-Format: The DAC template for that year. Do not submit an ISCA or ICCAD template unless DAC names it.
+Author instructions: https://www.dac.com/
+Template: https://www.dac.com/
 
-Length: No page limit is stored. Open the current DAC author guidelines before counting pages.
+No DAC page limit is stored. Open the current author guidelines before you count pages. Do not reuse an ICCAD or DATE cap.
 
-Anonymity: Follow the current DAC double-blind rule. Remove names from the review PDF if the call requires it.
+## Build from the kit
 
-Count pages in a viewer. A text extraction cannot see the cap.
+Use the template named on this year's DAC page. Do not submit an ISCA or ICCAD template unless DAC names it. Do not edit the class file.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What this call adds
 
-- https://www.dac.com/
-- https://www.dac.com/
+The main PDF has to contain the design result: the benchmark, the metric, and the baseline flow. A slide-only designer track is not this skill. No response length is stored.
 
-## Failure table
+## Anonymity
+
+Follow the current DAC anonymity rule. Remove names, affiliations, and identifying tool URLs from the review PDF if the call requires it.
+
+## Mechanical sweep
+
+Run this from the paper directory. `paper.pdf` is the file you will upload. Hits are blockers except where a note says otherwise. Line numbers from `pdftotext` are extracted-text lines, not PDF page numbers. Count pages in a viewer. A text extraction cannot see the page cap.
+
+```bash
+pdftotext -q paper.pdf - | awk 'END { print NR " text-lines" }'
+pdftotext -q paper.pdf - | grep -nEi \
+  'github\.com|gitlab\.com|huggingface\.co|drive\.google|dropbox\.com|acknowledg|our (prior|previous) (work|paper)' \
+  || true
+pdfinfo paper.pdf | grep -E '^Author:' || true
+grep -RIn --include='*.tex' --include='*.sty' -E \
+  '\\(setlength|addtolength)\{ *\\(textheight|textwidth|columnsep|oddsidemargin)|\\enlargethispage' \
+  . || true
+```
+
+On a track that is not anonymous, an author name in the PDF is required, not a hit. Read `dac-topic-selection` for the category before you treat a name as a leak.
+
+## Desk-reject table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICCAD | The paper is in the wrong format | Rebuild from the call above |
-| A claim DAC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Over the current page cap, or the wrong track's cap | Rejected without review when the call says so | Cut. Do not change margins |
+| Template or margins modified | Rejected without review when the call says so | Rebuild from a clean kit |
+| Identity in an anonymous review PDF, the Author metadata, or a supplement | Anonymity failure | Strip it and re-export |
+| A required checklist, statement, or submission number missing | Incomplete submission | Add the item this year's form names |
+| Abstract changed substantially after the abstract deadline, where the call forbids it | Rejection without review when the call says so | Restore the submitted abstract |
 
 ## Output
 
 ```text
-[DAC submission] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[DAC submission] yes/no
+[Pages] <count> against <the cap you opened>
+[Style file] unmodified / patched
+[Sweep] clean / hits
+[Required extra] checklist, statement, number, or none
+[Fix queue] <ordered blockers>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current DAC author guidelines before counting pages.
-- Read the current DAC response rule. Do not import a conference rebuttal from another hardware venue.
-- DAC has a designer and poster track in many years. Confirm this year's track before you choose a board.
+- The page cap for the track you are actually submitting to.
+- Whether references, appendices, and ethical statements count.
+- Anonymity rules for links and self-citation.
+- A separate checklist, data-availability statement, or submission-number step.
+- Author-addition and submission-count limits.

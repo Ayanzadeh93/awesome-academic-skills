@@ -3,41 +3,69 @@ name: ec-submission
 description: Use when auditing a EC PDF before upload. Checks the live call, the template, and anonymity. Does not write the paper.
 ---
 
-# EC: submission
+# EC submission
 
-The claim connects computation and economics: incentives, auctions, mechanism design, or a proved economic property of an algorithm. An empirical ML paper with no economic question belongs at an ML venue. Abstracts were due 2 February 2026 and full papers 9 February 2026. Confirm the year.
+Run this on the built paper. Do not use it to choose the venue or to answer reviews.
 
-Format: The EC format linked from that call. Add the submission number on the title page after the first upload, then revise.
+Author instructions: https://ec26.sigecom.org/call-for-contributions-acm/papers/
+Template: https://ec26.sigecom.org/call-for-contributions-acm/papers/
 
-Length: EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
+EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it. EC 2026 is a snapshot. Confirm the next year's call.
 
-Anonymity: Follow the EC anonymity rule on the current call. The title page in the 2026 instructions carries a submission number, not author names, unless the call says otherwise.
+## Build from the kit
 
-Count pages in a viewer. A text extraction cannot see the cap.
+Use the format linked from the current EC call. Submit once to learn the submission number, put that number on the title page, and revise. Do not put author names on that title page if the call's title page is the one described above.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What this call adds
 
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
+The 2026 call asked for abstracts by 2 February and full papers by 9 February, with decisions on 18 May. Those dates are a snapshot. The appendix will not appear in the published paper. A proof the claim needs has to be in the 18 pages, or you must accept that reviewers may skip it.
 
-## Failure table
+## Anonymity
+
+The 2026 title page carries a submission number, not author names. Follow the current anonymity rule. Do not add affiliations to the title page to be helpful.
+
+## Mechanical sweep
+
+Run this from the paper directory. `paper.pdf` is the file you will upload. Hits are blockers except where a note says otherwise. Line numbers from `pdftotext` are extracted-text lines, not PDF page numbers. Count pages in a viewer. A text extraction cannot see the page cap.
+
+```bash
+pdftotext -q paper.pdf - | awk 'END { print NR " text-lines" }'
+pdftotext -q paper.pdf - | grep -nEi \
+  'github\.com|gitlab\.com|huggingface\.co|drive\.google|dropbox\.com|acknowledg|our (prior|previous) (work|paper)' \
+  || true
+pdfinfo paper.pdf | grep -E '^Author:' || true
+grep -RIn --include='*.tex' --include='*.sty' -E \
+  '\\(setlength|addtolength)\{ *\\(textheight|textwidth|columnsep|oddsidemargin)|\\enlargethispage' \
+  . || true
+```
+
+On a track that is not anonymous, an author name in the PDF is required, not a hit. Read `ec-topic-selection` for the category before you treat a name as a leak.
+
+## Desk-reject table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from WINE | The paper is in the wrong format | Rebuild from the call above |
-| A claim EC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Over the current page cap, or the wrong track's cap | Rejected without review when the call says so | Cut. Do not change margins |
+| Template or margins modified | Rejected without review when the call says so | Rebuild from a clean kit |
+| Identity in an anonymous review PDF, the Author metadata, or a supplement | Anonymity failure | Strip it and re-export |
+| A required checklist, statement, or submission number missing | Incomplete submission | Add the item this year's form names |
+| Abstract changed substantially after the abstract deadline, where the call forbids it | Rejection without review when the call says so | Restore the submitted abstract |
 
 ## Output
 
 ```text
-[EC submission] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[EC submission] yes/no
+[Pages] <count> against <the cap you opened>
+[Style file] unmodified / patched
+[Sweep] clean / hits
+[Required extra] checklist, statement, number, or none
+[Fix queue] <ordered blockers>
 ```
 
 ## Reverify each cycle
 
-- EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
-- EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
-- EC has workshops and posters in some years. Confirm the track. The 18-page rule is for the papers track.
+- The page cap for the track you are actually submitting to.
+- Whether references, appendices, and ethical statements count.
+- Anonymity rules for links and self-citation.
+- A separate checklist, data-availability statement, or submission-number step.
+- Author-addition and submission-count limits.

@@ -1,37 +1,49 @@
 ---
 name: aaai-workflow
-description: Use when ordering a AAAI paper from a frozen claim to the upload. Does not write the sections.
+description: Use when ordering a AAAI paper from a frozen claim to the upload, any response the call offers, and camera-ready. Does not write those files.
 ---
 
-# AAAI: workflow
+# AAAI workflow
 
-Freeze the claim with `aaai-topic-selection`. Then the evidence, related work, the submission audit, the response, and camera-ready.
+Use this to sequence the work. Hand off to the stage skill. Do not audit the PDF here.
 
-An AI claim: a method, a result, or a system that an AAAI reviewer can judge. AAAI-27 limits an author to 10 technical-track submissions combined, excluding the AI Alignment and AI for Social Impact tracks. Authors may not be added after submission. A reproducibility checklist from the kit is uploaded separately.
+AAAI-27 separates the abstract deadline from the paper deadline. A large abstract edit can be rejected without review. The checklist is a second file.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Dates move. Read the current call before you put a day on a calendar: https://aaai.org/conference/aaai/aaai-27/submission-instructions/
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+## Order of work
 
-## Failure table
+1. Freeze one claim with `aaai-topic-selection`.
+2. Lock the evidence with `aaai-experiments` and the first page with `aaai-writing-style`.
+3. Write related work with `aaai-related-work` while the evidence list is still short.
+4. Split extra material with `aaai-supplementary`. The main file has to stand alone.
+5. Run `aaai-submission` while you can still rebuild the PDF. Not the last hour.
+6. After reviews, run `aaai-author-response` only if this year has a response. Do not start a new paper.
+7. After acceptance, run `aaai-camera-ready`, then `aaai-oral` or `aaai-poster` for the slot you were given.
+
+## What slips
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Evidence still changing at the deadline | The PDF and the abstract disagree | Freeze the claim and the main result earlier |
+| The result the claim needs is only in an appendix reviewers may skip | The paper does not contain the claim | Move it or narrow the claim |
+| Response week spent on a new idea | The response is a different paper | Answer only the comments that can change the decision |
+| Talk built from the PDF the night before | The slot expires mid-argument | Use the oral or poster skill when the session type is known |
+
+Missing the deadline is the failure that matters. Confirm whether this year's deadline is described as unmovable before you tell the user it is.
 
 ## Output
 
 ```text
-[AAAI workflow] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI workflow] <name>
+[Frozen claim] yes/no
+[Next skill] aaai-<stage>
+[Unchecked] <the dates item you have not opened>
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- Abstract deadline versus paper deadline, if both exist.
+- Whether a checklist, a data-availability statement, or a submission number is a separate step.
+- The response window, and whether a response exists at all.
+- Camera-ready date and how the session type is announced.

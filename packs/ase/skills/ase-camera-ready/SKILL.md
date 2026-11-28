@@ -3,35 +3,47 @@ name: ase-camera-ready
 description: Use after acceptance at ASE to restore names and apply only the edits the response promised. Does not add a result.
 ---
 
-# ASE: camera ready
+# ASE camera-ready
 
-Add a page only if this year's instructions give one. Rebuild from an unmodified template. Restore names.
+Use this only after acceptance. The response belongs to `ase-author-response`. The talk and the poster are separate skills.
 
-Stored note: ASE 2026 instructions page: camera-ready research papers are 11 pages excluding references, plus 2 pages for the data availability statement and references. The same page does not state the submission cap in the excerpt used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
+Research camera-ready may use the 11-plus-2 length in the 2026 snapshot, including the data-availability statement outside the 11. Restore names. Do not grow into a 12th content page. The statement should reference a DOI for public material.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Start from the current instructions: https://conf.researchr.org/track/ase-2026/ase-2026-submission-instructions-and-policies
 
-- https://conf.researchr.org/track/ase-2026/ase-2026-submission-instructions-and-policies
-- https://www.acm.org/publications/proceedings-template
+## The version that will be published
 
-## Failure table
+1. Restore author names and affiliations if the review copy removed them.
+2. Add acknowledgements and grant numbers only in this version.
+3. Apply the edits the response promised. Do not add a method, a theorem, or an attack.
+4. Add a page only if this year's instructions give one.
+5. Replace anonymous links with the public ones you are actually releasing.
+6. Complete the copyright or open-access step the instructions name. No form name is invented here.
+7. Diff the final PDF against the submitted PDF. List every change.
+
+Rebuild from an unmodified template.
+
+## Desk-reject and publication risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICSE | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASE does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Anonymous option still on | The published PDF has no authors | Switch the ACM option |
+| Data-availability statement still describes an anonymous link | The statement is stale | Replace it with the public DOI or say what is withheld |
+| NIER paper compiled with the research page limit | Wrong length | Use the NIER cap |
 
 ## Output
 
 ```text
-[ASE camera-ready] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASE camera-ready] yes/no
+[Names restored] yes/no
+[Extra page] not allowed / allowed and used / unknown
+[Promised edits] <done or missing>
+[Publisher step still open] <form or none>
 ```
 
 ## Reverify each cycle
 
-- ASE 2026 instructions page: camera-ready research papers are 11 pages excluding references, plus 2 pages for the data availability statement and references. The same page does not state the submission cap in the excerpt used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
-- Read the current ASE response rule. Do not import an ICSE or CVPR rebuttal.
-- Confirm whether this year has a poster. NIER and tools tracks have different lengths.
+- Whether camera-ready adds pages, and for which track.
+- The deadline, the timezone, and the upload site.
+- The required copyright or consent form.
+- The rule for adding authors after acceptance.

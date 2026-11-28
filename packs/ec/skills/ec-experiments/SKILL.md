@@ -1,37 +1,42 @@
 ---
 name: ec-experiments
-description: Use when choosing evidence for one EC claim. Does not fill the submission form.
+description: Use when choosing the evidence for one EC claim. Does not fill the submission form or write the response.
 ---
 
-# EC: experiments
+# EC experiments
 
-The claim connects computation and economics: incentives, auctions, mechanism design, or a proved economic property of an algorithm. An empirical ML paper with no economic question belongs at an ML venue. Abstracts were due 2 February 2026 and full papers 9 February 2026. Confirm the year.
+Use this to decide what goes in the main paper. Reproduction details belong to `ec-reproducibility`. Extra proofs and grids belong to `ec-supplementary`.
 
-One baseline or one prior theorem that answers the same question. A number or a proof step needs a source. Do not type a result from memory.
+Evidence is the mechanism, the incentive property, and the proof or the theorem in the 18 pages. An experiment is support. A welfare number needs a stated model and a run if it is computational. The appendix may hold a long proof. It is not published.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stored length, so you know what "main paper" means: EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it. EC 2026 is a snapshot. Confirm the next year's call.
 
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
+## What the main file has to contain
 
-## Failure table
+1. The result named in the claim, not a pointer to an appendix.
+2. The comparison, the theorem, or the attack the reviewer needs in order to believe that result.
+3. One place the result fails, or one assumption the result needs. Hide neither.
+4. Nothing that does not serve that claim. A second project does not fit the page cap.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from WINE | The paper is in the wrong format | Rebuild from the call above |
-| A claim EC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The theorem is only in the review appendix | Reviewers may skip it, and it will not be published | State it in the 18 pages |
+| An ML leaderboard with no economic model | Wrong claim | Move or add the economic question |
+| Title page contains author names | The 2026 format does not ask for them there | Use the submission number |
+| Body past 18 pages excluding the title page and bibliography | Over the stored cap | Cut |
 
 ## Output
 
 ```text
-[EC experiments] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[EC experiments] yes/no
+[Evidence in the main pages] <theorem, table, or missing>
+[What a skipped appendix would lose] <one line>
+[Numbers with no source] <list or none>
 ```
 
 ## Reverify each cycle
 
-- EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
-- EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
-- EC has workshops and posters in some years. Confirm the track. The 18-page rule is for the papers track.
+- Whether the current call requires a checklist, a data-availability statement, or a specific baseline.
+- Metric or theorem definitions from the source you cite, not from memory.

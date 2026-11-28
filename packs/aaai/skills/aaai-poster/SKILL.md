@@ -3,35 +3,39 @@ name: aaai-poster
 description: Use when AAAI assigns a poster. Confirms the board before choosing a size. Does not build the talk.
 ---
 
-# AAAI: poster
+# AAAI poster
 
-Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+Use this only if the program gives you a poster. Do not use it for the talk.
 
-If it is a poster: claim, problem, method, result, follow-up. Do not paste the paper PDF onto a board.
+No AAAI poster size is stored. Confirm the session type. A talk and a poster are different files.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## If the program gives you a poster
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+Stop if it does not. Do not invent a board.
 
-## Failure table
+1. Read the board size. Portrait and landscape are different files.
+2. Five blocks: claim, problem, method or theorem, result, follow-up.
+3. The result is the one in the camera-ready paper. Not a new number.
+4. A QR code, if you use one, points at a page you will leave up. No author URL was allowed in the review PDF just because the poster is public.
+
+## Risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| No board size on the current page | You will print the wrong file | Wait for the instructions |
+| The paper's pages tiled onto the board | Unreadable | Rewrite as five blocks |
+| A result that is not in the camera-ready paper | You are presenting work that was not accepted | Remove it |
 
 ## Output
 
 ```text
-[AAAI poster] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI poster] yes/no
+[Board size] <size or not posted>
+[Blocks] claim, problem, method, result, follow-up
+[Not in the paper] none
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- Whether this year has a poster for your track.
+- The board size and the orientation.

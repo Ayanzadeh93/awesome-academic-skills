@@ -3,35 +3,39 @@ name: ase-poster
 description: Use when ASE assigns a poster. Confirms the board before choosing a size. Does not build the talk.
 ---
 
-# ASE: poster
+# ASE poster
 
-Confirm whether this year has a poster. NIER and tools tracks have different lengths.
+Use this only if the program gives you a poster. Do not use it for the talk.
 
-If it is a poster: claim, problem, method, result, follow-up. Do not paste the paper PDF onto a board.
+No poster size is stored. Confirm the session. Tools tracks are not posters unless the program says so.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## If the program gives you a poster
 
-- https://conf.researchr.org/track/ase-2026/ase-2026-submission-instructions-and-policies
-- https://www.acm.org/publications/proceedings-template
+Stop if it does not. Do not invent a board.
 
-## Failure table
+1. Read the board size. Portrait and landscape are different files.
+2. Five blocks: claim, problem, method or theorem, result, follow-up.
+3. The result is the one in the camera-ready paper. Not a new number.
+4. A QR code, if you use one, points at a page you will leave up. No author URL was allowed in the review PDF just because the poster is public.
+
+## Risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICSE | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASE does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| No board size on the current page | You will print the wrong file | Wait for the instructions |
+| The paper's pages tiled onto the board | Unreadable | Rewrite as five blocks |
+| A result that is not in the camera-ready paper | You are presenting work that was not accepted | Remove it |
 
 ## Output
 
 ```text
-[ASE poster] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASE poster] yes/no
+[Board size] <size or not posted>
+[Blocks] claim, problem, method, result, follow-up
+[Not in the paper] none
 ```
 
 ## Reverify each cycle
 
-- ASE 2026 instructions page: camera-ready research papers are 11 pages excluding references, plus 2 pages for the data availability statement and references. The same page does not state the submission cap in the excerpt used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
-- Read the current ASE response rule. Do not import an ICSE or CVPR rebuttal.
-- Confirm whether this year has a poster. NIER and tools tracks have different lengths.
+- Whether this year has a poster for your track.
+- The board size and the orientation.

@@ -1,37 +1,42 @@
 ---
 name: asplos-supplementary
-description: Use when splitting a ASPLOS paper from an appendix reviewers may skip. The main file has to carry the claim.
+description: Use when splitting a ASPLOS paper from material reviewers may skip. The main file has to carry the claim. Does not raise the page cap.
 ---
 
-# ASPLOS: supplementary
+# ASPLOS supplementary material
 
-The main file has to defend the claim if the extra file is never opened.
+Use this to decide what leaves the main file. Do not use it to hide a weak result.
 
-Stored length note: ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
+The appendix is outside the 11 pages and is optional for the reviewer. The body has to carry the claim.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stored rule: ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text on US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside it. The paper must stand alone. Accepted papers and major revisions may use 2 more pages. ASPLOS 2027 has its own call. Confirm the year.
 
-- https://www.asplos-conference.org/asplos2026/cfp/
-- https://www.asplos-conference.org/asplos2026/cfp/
+## How to split
 
-## Failure table
+1. List every theorem, table, and attack in the draft.
+2. Mark the ones the claim sentence needs. Those stay in the main file.
+3. Mark the ones a reviewer can skip. Those may move, if the call allows an appendix.
+4. If the call says the appendix is not published, treat it as review-only. Do not leave the only proof there.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ISCA | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASPLOS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The claim's theorem, attack, or table exists only in the extra file | Reviewers can miss the contribution | Move it into the main file or narrow the claim |
+| The extra file is used to dodge the page cap | Over length in substance | Cut the main file honestly |
+| An appendix the call says is not published, holding the only proof | The published paper will not contain it | Move the needed argument before camera-ready |
+| A link that adds results the PDF does not contain | The paper is not self-contained | Put the result in the PDF or delete the claim |
 
 ## Output
 
 ```text
-[ASPLOS supplementary] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASPLOS supplementary] yes/no
+[Moved into the main file] <list>
+[Left in the extra file] <list>
 ```
 
 ## Reverify each cycle
 
-- ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
-- ASPLOS 2026 used a revise process. A revision may use the longer camera-ready length. Read the current call before treating that as this year's rule.
-- ASPLOS 2026 posted separate poster instructions. Open those. Do not reuse another conference's board.
+- Whether appendices count toward the page limit this year.
+- Whether reviewers are told they may skip them.
+- Whether the appendix is published.

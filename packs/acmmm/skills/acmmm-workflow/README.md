@@ -1,6 +1,6 @@
 # acmmm-workflow
 
-Use when ordering a ACM Multimedia paper from a frozen claim to the upload. Does not write the sections.
+Use when ordering a ACM Multimedia paper from a frozen claim to the upload, any response the call offers, and camera-ready. Does not write those files.
 
 | Agent | Path |
 |---|---|

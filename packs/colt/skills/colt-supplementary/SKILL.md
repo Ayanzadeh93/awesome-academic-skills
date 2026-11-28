@@ -1,37 +1,42 @@
 ---
 name: colt-supplementary
-description: Use when splitting a COLT paper from an appendix reviewers may skip. The main file has to carry the claim.
+description: Use when splitting a COLT paper from material reviewers may skip. The main file has to carry the claim. Does not raise the page cap.
 ---
 
-# COLT: supplementary
+# COLT supplementary material
 
-The main file has to defend the claim if the extra file is never opened.
+Use this to decide what leaves the main file. Do not use it to hide a weak result.
 
-Stored length note: COLT 2026 call: the main body is limited to 12 PMLR-formatted pages, excluding references. References and appendices have no page limit. Proofs required for the claims must be in the submission. Reviewers judge the main body first, so the main 12 pages have to carry the argument.
+The appendix is for proofs. The 12 pages still have to convince a reviewer who skips it.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stored rule: COLT 2026 call: the main body is limited to 12 PMLR-formatted pages, excluding references. References and appendices have no page limit. Proofs required to substantiate the results must be in the submission. Reviewers judge the main paper first, so the 12 pages have to carry the argument. Confirm the year. COLT 2026 dates are a snapshot.
 
-- https://learningtheory.org/colt2026/cfp.html
-- https://learningtheory.org/colt2026/cfp.html
+## How to split
 
-## Failure table
+1. List every theorem, table, and attack in the draft.
+2. Mark the ones the claim sentence needs. Those stay in the main file.
+3. Mark the ones a reviewer can skip. Those may move, if the call allows an appendix.
+4. If the call says the appendix is not published, treat it as review-only. Do not leave the only proof there.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from NeurIPS | The paper is in the wrong format | Rebuild from the call above |
-| A claim COLT does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The claim's theorem, attack, or table exists only in the extra file | Reviewers can miss the contribution | Move it into the main file or narrow the claim |
+| The extra file is used to dodge the page cap | Over length in substance | Cut the main file honestly |
+| An appendix the call says is not published, holding the only proof | The published paper will not contain it | Move the needed argument before camera-ready |
+| A link that adds results the PDF does not contain | The paper is not self-contained | Put the result in the PDF or delete the claim |
 
 ## Output
 
 ```text
-[COLT supplementary] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[COLT supplementary] yes/no
+[Moved into the main file] <list>
+[Left in the extra file] <list>
 ```
 
 ## Reverify each cycle
 
-- COLT 2026 call: the main body is limited to 12 PMLR-formatted pages, excluding references. References and appendices have no page limit. Proofs required for the claims must be in the submission. Reviewers judge the main body first, so the main 12 pages have to carry the argument.
-- No response length is stored. Read the current COLT instructions. Do not import a conference rebuttal from ICML.
-- COLT is a talk conference. Do not prepare a poster unless the program assigns one.
+- Whether appendices count toward the page limit this year.
+- Whether reviewers are told they may skip them.
+- Whether the appendix is published.

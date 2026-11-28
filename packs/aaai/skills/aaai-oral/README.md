@@ -1,6 +1,6 @@
 # aaai-oral
 
-Use when cutting an accepted AAAI paper into the assigned talk. Confirms the minutes before building slides.
+Use when cutting an accepted AAAI paper into the assigned talk. Confirms the minutes before building slides. Does not design a poster.
 
 | Agent | Path |
 |---|---|

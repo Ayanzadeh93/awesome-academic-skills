@@ -3,35 +3,40 @@ name: ccs-review-process
 description: Use when reading CCS reviews before any rewrite. Separates a factual error from a preference. Does not draft the response.
 ---
 
-# CCS: review process
+# CCS review process
 
-Separate a factual error, missing evidence, and a preference. A score without a reason does not get a new experiment.
+Use this on the reviews you received. The response belongs to `ccs-author-response`.
 
-Read the current CCS rebuttal instructions. Do not import a USENIX Security or CVPR rule.
+Separate a broken threat model from a request for one more baseline. The first can reject the paper. The second is a comment.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## How to read a comment
 
-- https://www.sigsac.org/
-- https://www.acm.org/publications/proceedings-template
+Put each comment in one of three bins:
 
-## Failure table
+1. A factual error. The reviewer is wrong about a theorem, a number, or a citation. You can answer it with a pointer.
+2. Missing evidence. The claim needs a proof step, a baseline, or a threat model that is not in the main file.
+3. A preference. The reviewer wanted a different paper. You do not start that paper in the response.
+
+No CCS response length is stored. Read the current rebuttal instructions. Stay anonymous. Do not add a new attack.
+
+## Desk-reject and process risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IEEE S&P | The paper is in the wrong format | Rebuild from the call above |
-| A claim CCS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| You answer a preference with a new contribution | The response is a different paper | Leave the preference out |
+| You prepare a response for a stage that already rejected the paper | Wasted work, and it will not be read | Read the decision you actually received |
+| A factual error you could have pointed at in the PDF | The reviewer may stay wrong | Cite the section |
 
 ## Output
 
 ```text
-[CCS review-process] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CCS reviews] <ids>
+[Missing evidence] <ids>
+[Preference] <ids>
+[Response exists this year] yes/no/unknown
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current ACM CCS call before counting pages.
-- Read the current CCS rebuttal instructions. Do not import a USENIX Security or CVPR rule.
-- Confirm the CCS poster or demo instructions. No board size is stored.
+- Whether this year has a response, a revision, or neither.
+- Early-reject stages, if the venue reviews in two rounds.

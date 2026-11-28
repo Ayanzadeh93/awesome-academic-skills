@@ -1,37 +1,43 @@
 ---
 name: acmmm-oral
-description: Use when cutting an accepted ACM Multimedia paper into the assigned talk. Confirms the minutes before building slides.
+description: Use when cutting an accepted ACM Multimedia paper into the assigned talk. Confirms the minutes before building slides. Does not design a poster.
 ---
 
-# ACM Multimedia: oral
+# ACM Multimedia oral
 
-Confirm the minutes. One claim, one figure or theorem, one result. Numbers come from the accepted paper.
+Use this after the session type is known. A poster, if you have one, belongs to `acmmm-poster`.
 
-Demo and video papers on the 2026 page are 2 pages. Do not print a poster unless that track assigned one.
+Confirm the minutes and whether the slot is a talk, a demo, or a video. A 2-page demo does not become an 8-page talk.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## The talk
 
-- https://2026.acmmm.org/site/author-instructions.html
-- https://www.acm.org/publications/proceedings-template
+Confirm the minutes on the current program before you open a slide tool. Do not borrow a slot length from another conference.
 
-## Failure table
+1. The claim, in the words of the camera-ready abstract.
+2. The one reason the result is not obvious.
+3. The one theorem, table, or attack from the paper.
+4. The limit: the assumption, the benchmark, or the adversary you did not handle.
+
+A result that lived only in a review appendix does not go on a slide unless camera-ready put it in the paper.
+
+## Risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from CVPR | The paper is in the wrong format | Rebuild from the call above |
-| A claim ACM Multimedia does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Slides written before you know the minutes | The talk does not fit the slot | Check the program |
+| A theorem or a number that is not in the camera-ready PDF | You are presenting a different paper | Delete the slide |
+| The appendix presented as if every reviewer read it | The talk depends on material the paper does not contain | Use only the main result |
 
 ## Output
 
 ```text
-[ACM Multimedia oral] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ACM Multimedia oral] <number or unknown>
+[Claim slide] yes/no
+[Result on the slide] <the one from the paper>
+[Slides that are not in the paper] none
 ```
 
 ## Reverify each cycle
 
-- ACM Multimedia 2026 main technical track: up to 8 pages plus 2 pages for references, in the traditional ACM double-column template. Dataset papers on that site are 6 pages plus 2 for references. Other tracks differ. Confirm the track.
-- The 2026 dataset-track page listed a rebuttal. Main-track response rules are on that track's call. Do not assume they match.
-- Demo and video papers on the 2026 page are 2 pages. Do not print a poster unless that track assigned one.
+- The assigned minutes and whether questions are inside them.
+- Slide template or aspect ratio, if the conference names one.

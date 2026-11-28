@@ -1,37 +1,42 @@
 ---
 name: colt-related-work
-description: Use when writing COLT related work. Keeps NeurIPS, ICML, and STOC and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
+description: Use when writing COLT related work. Keeps the closest papers and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
 ---
 
-# COLT: related work
+# COLT related work
 
-Search COLT, then NeurIPS, ICML, and STOC. Keep a paper only if you can say what it does not do.
+Use this for the related-work section. Do not use it to pick the venue or to hide an author name in the PDF metadata.
 
-While the copy is anonymous, cite the authors' own papers in the third person. Do not replace the bibliography with Anonymous unless the call says to. Use the shared literature skill for the reading list.
+Search COLT, then STOC, NeurIPS, and ICML for the bound you improve. Say what the prior bound assumes that you do not, or the reverse. Third person for your own papers while anonymous.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What to keep
 
-- https://learningtheory.org/colt2026/cfp.html
-- https://learningtheory.org/colt2026/cfp.html
+1. Search this venue first, then the siblings named above.
+2. Keep a paper only if you can finish "they do not do X, and this paper does."
+3. Cite the authors' own papers in the third person while the review copy is anonymous.
+4. Do not replace the bibliography with the word Anonymous unless the current call says to.
 
-## Failure table
+Use the shared literature skill for the reading list. This skill decides what stays in a COLT paper.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from NeurIPS | The paper is in the wrong format | Rebuild from the call above |
-| A claim COLT does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Our prior work, or a grant number, in the review copy | Identity leak if the call is anonymous | Rewrite in the third person and move the grant to camera-ready |
+| The closest paper is missing | Reviewers will name it | Add it and say what it does not do |
+| A bibliography anonymized by hand when the call does not ask for that | Broken citations | Restore the real citations |
+| Related work longer than the result | The paper is a survey | Cut to the papers that bound the claim |
 
 ## Output
 
 ```text
-[COLT related-work] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[COLT related work] <citation>
+[Gap sentence] <they do not X>
+[Self-cites in third person] yes/no
+[Removed] <count>
 ```
 
 ## Reverify each cycle
 
-- COLT 2026 call: the main body is limited to 12 PMLR-formatted pages, excluding references. References and appendices have no page limit. Proofs required for the claims must be in the submission. Reviewers judge the main body first, so the main 12 pages have to carry the argument.
-- No response length is stored. Read the current COLT instructions. Do not import a conference rebuttal from ICML.
-- COLT is a talk conference. Do not prepare a poster unless the program assigns one.
+- Whether this year's call wants a specific section title or a comparison table.
+- The self-citation rule on the current anonymity page.

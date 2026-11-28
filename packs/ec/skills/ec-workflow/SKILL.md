@@ -1,37 +1,49 @@
 ---
 name: ec-workflow
-description: Use when ordering a EC paper from a frozen claim to the upload. Does not write the sections.
+description: Use when ordering a EC paper from a frozen claim to the upload, any response the call offers, and camera-ready. Does not write those files.
 ---
 
-# EC: workflow
+# EC workflow
 
-Freeze the claim with `ec-topic-selection`. Then the evidence, related work, the submission audit, the response, and camera-ready.
+Use this to sequence the work. Hand off to the stage skill. Do not audit the PDF here.
 
-The claim connects computation and economics: incentives, auctions, mechanism design, or a proved economic property of an algorithm. An empirical ML paper with no economic question belongs at an ML venue. Abstracts were due 2 February 2026 and full papers 9 February 2026. Confirm the year.
+EC 2026 required an abstract before the full paper, then a revised upload that adds the submission number to the title page. Confirm both steps still exist.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Dates move. Read the current call before you put a day on a calendar: https://ec26.sigecom.org/call-for-contributions-acm/papers/
 
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
+## Order of work
 
-## Failure table
+1. Freeze one claim with `ec-topic-selection`.
+2. Lock the evidence with `ec-experiments` and the first page with `ec-writing-style`.
+3. Write related work with `ec-related-work` while the evidence list is still short.
+4. Split extra material with `ec-supplementary`. The main file has to stand alone.
+5. Run `ec-submission` while you can still rebuild the PDF. Not the last hour.
+6. After reviews, run `ec-author-response` only if this year has a response. Do not start a new paper.
+7. After acceptance, run `ec-camera-ready`, then `ec-oral` or `ec-poster` for the slot you were given.
+
+## What slips
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from WINE | The paper is in the wrong format | Rebuild from the call above |
-| A claim EC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Evidence still changing at the deadline | The PDF and the abstract disagree | Freeze the claim and the main result earlier |
+| The result the claim needs is only in an appendix reviewers may skip | The paper does not contain the claim | Move it or narrow the claim |
+| Response week spent on a new idea | The response is a different paper | Answer only the comments that can change the decision |
+| Talk built from the PDF the night before | The slot expires mid-argument | Use the oral or poster skill when the session type is known |
+
+Missing the deadline is the failure that matters. Confirm whether this year's deadline is described as unmovable before you tell the user it is.
 
 ## Output
 
 ```text
-[EC workflow] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[EC workflow] <name>
+[Frozen claim] yes/no
+[Next skill] ec-<stage>
+[Unchecked] <the dates item you have not opened>
 ```
 
 ## Reverify each cycle
 
-- EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
-- EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
-- EC has workshops and posters in some years. Confirm the track. The 18-page rule is for the papers track.
+- Abstract deadline versus paper deadline, if both exist.
+- Whether a checklist, a data-availability statement, or a submission number is a separate step.
+- The response window, and whether a response exists at all.
+- Camera-ready date and how the session type is announced.

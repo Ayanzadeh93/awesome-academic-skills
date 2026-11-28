@@ -3,35 +3,47 @@ name: ccs-camera-ready
 description: Use after acceptance at CCS to restore names and apply only the edits the response promised. Does not add a result.
 ---
 
-# CCS: camera ready
+# CCS camera-ready
 
-Add a page only if this year's instructions give one. Rebuild from an unmodified template. Restore names.
+Use this only after acceptance. The response belongs to `ccs-author-response`. The talk and the poster are separate skills.
 
-Stored note: No page limit is stored. Open the current ACM CCS call before counting pages.
+Restore names if the review copy was anonymous. Add acknowledgements only now. Do not add pages the current instructions do not give. Replace anonymous artifact links with the public ones you will keep up. No copyright-form name is stored. Use the form the instructions name.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Start from the current instructions: https://www.sigsac.org/
 
-- https://www.sigsac.org/
-- https://www.acm.org/publications/proceedings-template
+## The version that will be published
 
-## Failure table
+1. Restore author names and affiliations if the review copy removed them.
+2. Add acknowledgements and grant numbers only in this version.
+3. Apply the edits the response promised. Do not add a method, a theorem, or an attack.
+4. Add a page only if this year's instructions give one.
+5. Replace anonymous links with the public ones you are actually releasing.
+6. Complete the copyright or open-access step the instructions name. No form name is invented here.
+7. Diff the final PDF against the submitted PDF. List every change.
+
+Rebuild from an unmodified template.
+
+## Desk-reject and publication risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IEEE S&P | The paper is in the wrong format | Rebuild from the call above |
-| A claim CCS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Anonymous option still on | The published PDF is wrong | Restore names |
+| An exploit URL that was not in the reviewed paper | The paper changed | Remove it unless the response promised it |
+| Template swapped for a USENIX template at camera-ready | Wrong proceedings format | Rebuild with the CCS template |
 
 ## Output
 
 ```text
-[CCS camera-ready] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CCS camera-ready] yes/no
+[Names restored] yes/no
+[Extra page] not allowed / allowed and used / unknown
+[Promised edits] <done or missing>
+[Publisher step still open] <form or none>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current ACM CCS call before counting pages.
-- Read the current CCS rebuttal instructions. Do not import a USENIX Security or CVPR rule.
-- Confirm the CCS poster or demo instructions. No board size is stored.
+- Whether camera-ready adds pages, and for which track.
+- The deadline, the timezone, and the upload site.
+- The required copyright or consent form.
+- The rule for adding authors after acceptance.

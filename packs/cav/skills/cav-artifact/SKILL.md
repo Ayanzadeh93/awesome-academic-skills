@@ -3,33 +3,36 @@ name: cav-artifact
 description: Use when preparing a CAV review artifact and a later public release. Keeps identifying URLs out of an anonymous review PDF.
 ---
 
-# CAV: artifact
+# CAV artifact
 
-No public author URL in the review copy unless the call allows it. Name a license before the paper promises a release. Use the shared datasets skill if the artifact contains data.
+Use this for code, data, or a proof package. The claim still has to live in the paper.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Artifact evaluation is after acceptance and is not required. Do not promise a public tool in an anonymous regular paper unless the call allows the link. At camera-ready, link only what you will release.
 
-- http://conferences.i-cav.org/2026/cfp/
-- http://conferences.i-cav.org/2026/cfp/
+## Before you upload either version
 
-## Failure table
+1. Review copy: no author name in a URL, a filename, or a README inside the archive, if the paper is anonymous.
+2. Write the license or write that there is no release. Do not leave this for camera-ready day.
+3. Check that the paper's result still holds if the reviewer never opens the archive.
+4. Camera-ready: replace the anonymous pointer with the public one, or delete the sentence.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from TACAS | The paper is in the wrong format | Rebuild from the call above |
-| A claim CAV does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A named repository in an anonymous review PDF | Identity leak | Remove it until camera-ready, unless the call allows it |
+| The paper promises a release you will not make | The artifact claim is false | Delete the promise or name the license and the date |
+| The result exists only in the artifact | Reviewers who skip it cannot check the claim | Put the result in the main file |
 
 ## Output
 
 ```text
-[CAV artifact] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CAV artifact] link / no link
+[License] <name or not set>
+[Camera-ready URL] <url or withheld>
 ```
 
 ## Reverify each cycle
 
-- CAV 2026 call: regular papers 18 pages maximum, LNCS, anonymized. The limit excludes references and appendices. Short tool papers, short application papers, and industrial reports are 10 pages maximum. Tool papers and industrial reports are not anonymized. Reviewers need not read the appendix. Camera-ready regular papers may go to 20 pages, excluding bibliography and the data-availability statement.
-- CAV 2026 listed an author response from 30 March to 2 April 2026. Confirm the year. It is not a CVPR one-page PDF.
-- No poster size is stored. Confirm the session type.
+- Whether this year has artifact evaluation, and whether it is required.
+- The rule for links in the review PDF.

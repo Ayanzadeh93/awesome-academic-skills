@@ -1,37 +1,42 @@
 ---
 name: crypto-related-work
-description: Use when writing CRYPTO related work. Keeps Eurocrypt, CCS, and TCC and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
+description: Use when writing CRYPTO related work. Keeps the closest papers and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
 ---
 
-# CRYPTO: related work
+# CRYPTO related work
 
-Search CRYPTO, then Eurocrypt, CCS, and TCC. Keep a paper only if you can say what it does not do.
+Use this for the related-work section. Do not use it to pick the venue or to hide an author name in the PDF metadata.
 
-While the copy is anonymous, cite the authors' own papers in the third person. Do not replace the bibliography with Anonymous unless the call says to. Use the shared literature skill for the reading list.
+Search CRYPTO and Eurocrypt, then TCC if the claim is about the model. Say which assumption you remove or which bound you improve. Third person for your own papers while the copy is anonymous.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What to keep
 
-- https://crypto.iacr.org/
-- https://crypto.iacr.org/
+1. Search this venue first, then the siblings named above.
+2. Keep a paper only if you can finish "they do not do X, and this paper does."
+3. Cite the authors' own papers in the third person while the review copy is anonymous.
+4. Do not replace the bibliography with the word Anonymous unless the current call says to.
 
-## Failure table
+Use the shared literature skill for the reading list. This skill decides what stays in a CRYPTO paper.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from Eurocrypt | The paper is in the wrong format | Rebuild from the call above |
-| A claim CRYPTO does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Our prior work, or a grant number, in the review copy | Identity leak if the call is anonymous | Rewrite in the third person and move the grant to camera-ready |
+| The closest paper is missing | Reviewers will name it | Add it and say what it does not do |
+| A bibliography anonymized by hand when the call does not ask for that | Broken citations | Restore the real citations |
+| Related work longer than the result | The paper is a survey | Cut to the papers that bound the claim |
 
 ## Output
 
 ```text
-[CRYPTO related-work] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CRYPTO related work] <citation>
+[Gap sentence] <they do not X>
+[Self-cites in third person] yes/no
+[Removed] <count>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current IACR CRYPTO call. Do not reuse a CCS or Eurocrypt cap from another year.
-- Read the current CRYPTO rebuttal or revision rule. Do not assume there is one.
-- CRYPTO is not a poster conference unless the year's program says otherwise.
+- Whether this year's call wants a specific section title or a comparison table.
+- The self-citation rule on the current anonymity page.

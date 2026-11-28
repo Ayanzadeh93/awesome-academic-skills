@@ -3,35 +3,47 @@ name: colt-camera-ready
 description: Use after acceptance at COLT to restore names and apply only the edits the response promised. Does not add a result.
 ---
 
-# COLT: camera ready
+# COLT camera-ready
 
-Add a page only if this year's instructions give one. Rebuild from an unmodified template. Restore names.
+Use this only after acceptance. The response belongs to `colt-author-response`. The talk and the poster are separate skills.
 
-Stored note: COLT 2026 call: the main body is limited to 12 PMLR-formatted pages, excluding references. References and appendices have no page limit. Proofs required for the claims must be in the submission. Reviewers judge the main body first, so the main 12 pages have to carry the argument.
+Keep the PMLR format unless you opt out. The opt-out is a 1-page extended abstract pointing at an open archival version of the paper that was reviewed. Do not use the opt-out to publish a different theorem. Restore names if the review copy was anonymous. No extra page is stored for camera-ready.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Start from the current instructions: https://learningtheory.org/colt2026/cfp.html
 
-- https://learningtheory.org/colt2026/cfp.html
-- https://learningtheory.org/colt2026/cfp.html
+## The version that will be published
 
-## Failure table
+1. Restore author names and affiliations if the review copy removed them.
+2. Add acknowledgements and grant numbers only in this version.
+3. Apply the edits the response promised. Do not add a method, a theorem, or an attack.
+4. Add a page only if this year's instructions give one.
+5. Replace anonymous links with the public ones you are actually releasing.
+6. Complete the copyright or open-access step the instructions name. No form name is invented here.
+7. Diff the final PDF against the submitted PDF. List every change.
+
+Rebuild from an unmodified template.
+
+## Desk-reject and publication risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from NeurIPS | The paper is in the wrong format | Rebuild from the call above |
-| A claim COLT does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Opt-out abstract describes a theorem you did not submit | The proceedings entry is wrong | Point at the reviewed paper |
+| Main body grown past 12 pages | Over the stored cap | Cut, unless the current instructions add pages |
+| Anonymous title block left on | The published PDF is wrong | Restore names |
 
 ## Output
 
 ```text
-[COLT camera-ready] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[COLT camera-ready] yes/no
+[Names restored] yes/no
+[Extra page] not allowed / allowed and used / unknown
+[Promised edits] <done or missing>
+[Publisher step still open] <form or none>
 ```
 
 ## Reverify each cycle
 
-- COLT 2026 call: the main body is limited to 12 PMLR-formatted pages, excluding references. References and appendices have no page limit. Proofs required for the claims must be in the submission. Reviewers judge the main body first, so the main 12 pages have to carry the argument.
-- No response length is stored. Read the current COLT instructions. Do not import a conference rebuttal from ICML.
-- COLT is a talk conference. Do not prepare a poster unless the program assigns one.
+- Whether camera-ready adds pages, and for which track.
+- The deadline, the timezone, and the upload site.
+- The required copyright or consent form.
+- The rule for adding authors after acceptance.

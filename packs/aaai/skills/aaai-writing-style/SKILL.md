@@ -1,37 +1,45 @@
 ---
 name: aaai-writing-style
-description: Use when revising sentences for a AAAI reviewer. Puts the claim on the first page. Does not count pages.
+description: Use when revising sentences for a AAAI reviewer. Puts the claim on the first page. Does not count pages or strip the author block.
 ---
 
-# AAAI: writing style
+# AAAI writing style
 
-Lead with the claim this venue reviews. An AI claim: a method, a result, or a system that an AAAI reviewer can judge. AAAI-27 limits an author to 10 technical-track submissions combined, excluding the AI Alignment and AI for Social Impact tracks. Authors may not be added after submission. A reproducibility checklist from the kit is uploaded separately.
+Use this on prose. The page count belongs to `aaai-submission`. Anonymity belongs there too.
 
-Do not open with a history of the field. A number in the prose needs a table, a theorem, or a stated source. The page count belongs to `aaai-submission`.
+Lead with the claim. Do not open with a history of AI. A number needs a table or a stated source. Ethical statements, if you include them, count inside the 7 pages.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What the first page has to do
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+A reviewer who stops at the first page should know the claim, the reason it is a AAAI paper, and the result that supports it.
 
-## Failure table
+1. Sentence one is the claim, not the history of the field.
+2. Sentence two says why this venue's reviewer is the right reader.
+3. The result is a theorem, a table, or a named failure. It is not "we show improvements."
+4. Cut any sentence that would still be true if you submitted the paper somewhere else unchanged.
+
+Write the contribution as one sentence a general AI reviewer can judge: a method, a result, or a system. A vision-only detector with no broader AI question belongs at CVPR. A learning-theory proof with no algorithmic claim belongs at COLT.
+
+A number in the prose needs a table, a theorem, or a stated source. Do not type it from memory.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The first page does not state the claim | Reviewers bid on the wrong paper | Move the claim up |
+| The introduction is a survey | The contribution is invisible | Cut it to the one gap this paper fills |
+| A number with no source in the paper | The sentence is not checkable | Point at the table, the theorem, or delete it |
+| Another venue's stock opening left in | The paper looks rerouted | Rewrite the opening for this claim |
 
 ## Output
 
 ```text
-[AAAI writing-style] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI writing] yes/no
+[Sentences with an unsourced number] <list or none>
+[Cut] <what you removed>
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- Whether this year's template fixes the abstract length.
+- Whether a title-page rule changes what the first page may contain.

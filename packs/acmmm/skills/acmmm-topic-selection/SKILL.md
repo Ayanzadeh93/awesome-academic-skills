@@ -1,39 +1,49 @@
 ---
 name: acmmm-topic-selection
-description: Use when deciding whether a paper belongs at ACM Multimedia rather than CVPR, SIGGRAPH, and ICME. Tests the claim against what ACM Multimedia reviews. Does not audit the PDF.
+description: Use when deciding whether a paper belongs at ACM Multimedia rather than CVPR, SIGGRAPH, or ICME. Tests the claim against what ACM Multimedia reviews. Does not audit the PDF or write a response.
 ---
 
-# ACM Multimedia: topic selection
+# ACM Multimedia topic selection
 
-Use this before a draft exists. The PDF audit is `acmmm-submission`.
+Use this before a draft exists. Do not audit page limits, write a response, or lay out a poster here.
 
-The claim is about multimedia: image, video, audio, or a multimodal system, not a vision-only detection paper that belongs at CVPR. Out-of-scope papers may be desk-rejected. Tracks do not transfer. A dataset paper needs the dataset link available for review.
+Open the current call before treating the notes below as final: https://2026.acmmm.org/site/author-instructions.html
 
-If the claim fails, name the other venue and stop.
+## The claim test
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Write the contribution as a multimedia claim: image, video, audio, or a multimodal system, and name the track. A vision-only detection paper belongs at CVPR. A dataset paper is a different track and is not transferred.
 
-- https://2026.acmmm.org/site/author-instructions.html
-- https://www.acm.org/publications/proceedings-template
-
-## Failure table
+## Where it goes instead
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from CVPR | The paper is in the wrong format | Rebuild from the call above |
-| A claim ACM Multimedia does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The novelty is a vision backbone and multimedia is one dataset | CVPR or ICCV | ACM MM reviewers will call it out of scope |
+| The paper introduces a dataset and nothing else | The dataset track, not the main track | The 2026 page says papers are not transferred between those tracks |
+| The paper is a 2-page demonstration | Demo and video track | That track is 2 pages, not 8 |
+| This is the 11th submission by the same author on a track that caps authors at 10 | Drop it | The dataset-track page desk-rejects submissions past 10, in submission-id order |
+
+## Desk-reject and early-reject risks
+
+This stage cannot reject a PDF. These are the decisions that waste a cycle.
+
+| Finding | Result | Fix |
+|---|---|---|
+| The novelty is a vision backbone and multimedia is one dataset | Reviewers have no ACM Multimedia question | ACM MM reviewers will call it out of scope |
+| The same paper is planned for two archival venues in one window | Administrative rejection if the call forbids it | Pick one. Read the current dual-submission rule |
+| The claim needs a page budget this skill does not store | You will format the wrong file | Open the call, then use `acmmm-submission` |
 
 ## Output
 
 ```text
-[ACM Multimedia topic-selection] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ACM Multimedia topic] submit / move / rewrite
+[Claim] <one sentence>
+[Better venue] <name or ACM Multimedia>
+[Do not submit because] <one line or none>
 ```
 
 ## Reverify each cycle
 
-- ACM Multimedia 2026 main technical track: up to 8 pages plus 2 pages for references, in the traditional ACM double-column template. Dataset papers on that site are 6 pages plus 2 for references. Other tracks differ. Confirm the track.
-- The 2026 dataset-track page listed a rebuttal. Main-track response rules are on that track's call. Do not assume they match.
-- Demo and video papers on the 2026 page are 2 pages. Do not print a poster unless that track assigned one.
+- The current subject areas and what they exclude.
+- Whether CVPR, SIGGRAPH, or ICME is the better desk for this claim.
+- The dual-submission rule on the current call.
+- The track or category list, if this venue has more than one.

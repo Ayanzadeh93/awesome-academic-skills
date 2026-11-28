@@ -1,37 +1,45 @@
 ---
 name: cav-writing-style
-description: Use when revising sentences for a CAV reviewer. Puts the claim on the first page. Does not count pages.
+description: Use when revising sentences for a CAV reviewer. Puts the claim on the first page. Does not count pages or strip the author block.
 ---
 
-# CAV: writing style
+# CAV writing style
 
-Lead with the claim this venue reviews. The claim is computer-aided verification of hardware or software. A tool paper is a different track and is not anonymized. Artifact evaluation is invited after acceptance and is not required.
+Use this on prose. The page count belongs to `cav-submission`. Anonymity belongs there too.
 
-Do not open with a history of the field. A number in the prose needs a table, a theorem, or a stated source. The page count belongs to `cav-submission`.
+State the category in the way the call asks. A regular paper leads with the verification result. A tool paper leads with what the tool does. Do not write one introduction for both.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What the first page has to do
 
-- http://conferences.i-cav.org/2026/cfp/
-- http://conferences.i-cav.org/2026/cfp/
+A reviewer who stops at the first page should know the claim, the reason it is a CAV paper, and the result that supports it.
 
-## Failure table
+1. Sentence one is the claim, not the history of the field.
+2. Sentence two says why this venue's reviewer is the right reader.
+3. The result is a theorem, a table, or a named failure. It is not "we show improvements."
+4. Cut any sentence that would still be true if you submitted the paper somewhere else unchanged.
+
+Write the contribution as computer-aided verification of hardware or software. Pick the category before you write: regular paper, short tool paper, short application paper, or industrial report. They do not share a length or an anonymity rule.
+
+A number in the prose needs a table, a theorem, or a stated source. Do not type it from memory.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from TACAS | The paper is in the wrong format | Rebuild from the call above |
-| A claim CAV does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The first page does not state the claim | Reviewers bid on the wrong paper | Move the claim up |
+| The introduction is a survey | The contribution is invisible | Cut it to the one gap this paper fills |
+| A number with no source in the paper | The sentence is not checkable | Point at the table, the theorem, or delete it |
+| Another venue's stock opening left in | The paper looks rerouted | Rewrite the opening for this claim |
 
 ## Output
 
 ```text
-[CAV writing-style] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CAV writing] yes/no
+[Sentences with an unsourced number] <list or none>
+[Cut] <what you removed>
 ```
 
 ## Reverify each cycle
 
-- CAV 2026 call: regular papers 18 pages maximum, LNCS, anonymized. The limit excludes references and appendices. Short tool papers, short application papers, and industrial reports are 10 pages maximum. Tool papers and industrial reports are not anonymized. Reviewers need not read the appendix. Camera-ready regular papers may go to 20 pages, excluding bibliography and the data-availability statement.
-- CAV 2026 listed an author response from 30 March to 2 April 2026. Confirm the year. It is not a CVPR one-page PDF.
-- No poster size is stored. Confirm the session type.
+- Whether this year's template fixes the abstract length.
+- Whether a title-page rule changes what the first page may contain.

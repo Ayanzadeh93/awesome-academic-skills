@@ -1,37 +1,42 @@
 ---
 name: dac-related-work
-description: Use when writing DAC related work. Keeps ICCAD, DATE, and ISCA and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
+description: Use when writing DAC related work. Keeps the closest papers and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
 ---
 
-# DAC: related work
+# DAC related work
 
-Search DAC, then ICCAD, DATE, and ISCA. Keep a paper only if you can say what it does not do.
+Use this for the related-work section. Do not use it to pick the venue or to hide an author name in the PDF metadata.
 
-While the copy is anonymous, cite the authors' own papers in the third person. Do not replace the bibliography with Anonymous unless the call says to. Use the shared literature skill for the reading list.
+Search DAC, ICCAD, and DATE. Third person for your own papers while anonymous. Name the flow you actually compare with.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What to keep
 
-- https://www.dac.com/
-- https://www.dac.com/
+1. Search this venue first, then the siblings named above.
+2. Keep a paper only if you can finish "they do not do X, and this paper does."
+3. Cite the authors' own papers in the third person while the review copy is anonymous.
+4. Do not replace the bibliography with the word Anonymous unless the current call says to.
 
-## Failure table
+Use the shared literature skill for the reading list. This skill decides what stays in a DAC paper.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICCAD | The paper is in the wrong format | Rebuild from the call above |
-| A claim DAC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Our prior work, or a grant number, in the review copy | Identity leak if the call is anonymous | Rewrite in the third person and move the grant to camera-ready |
+| The closest paper is missing | Reviewers will name it | Add it and say what it does not do |
+| A bibliography anonymized by hand when the call does not ask for that | Broken citations | Restore the real citations |
+| Related work longer than the result | The paper is a survey | Cut to the papers that bound the claim |
 
 ## Output
 
 ```text
-[DAC related-work] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[DAC related work] <citation>
+[Gap sentence] <they do not X>
+[Self-cites in third person] yes/no
+[Removed] <count>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current DAC author guidelines before counting pages.
-- Read the current DAC response rule. Do not import a conference rebuttal from another hardware venue.
-- DAC has a designer and poster track in many years. Confirm this year's track before you choose a board.
+- Whether this year's call wants a specific section title or a comparison table.
+- The self-citation rule on the current anonymity page.

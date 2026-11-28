@@ -1,37 +1,43 @@
 ---
 name: ccs-author-response
-description: Use when CCS has opened an author response or revision. Stays inside the posted limit and does not add a new claim.
+description: Use when CCS has opened an author response or a revision. Stays inside the posted limit and does not add a new claim.
 ---
 
-# CCS: author response
+# CCS author response
 
-Read the current CCS rebuttal instructions. Do not import a USENIX Security or CVPR rule.
+Use this after `ccs-review-process` has ranked the comments. Do not use it to design a new paper.
 
-Put the evidence you already have in the response. Stay anonymous if the paper was. Do not add a contribution the submitted paper did not make.
+No CCS response length is stored. Read the current rebuttal instructions. Stay anonymous. Do not add a new attack.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Instructions: https://www.sigsac.org/
 
-- https://www.sigsac.org/
-- https://www.acm.org/publications/proceedings-template
+## What goes in
 
-## Failure table
+Lead with the comments that can change the decision. For each one: the reviewer, the evidence you already have, where it is in the paper, and the camera-ready edit you will actually make. A promise to run something later is not evidence.
+
+Stay inside the posted length. If no length is posted, do not invent one. Stay anonymous when the paper was anonymous.
+
+## Desk-reject and "not reviewed" risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IEEE S&P | The paper is in the wrong format | Rebuild from the call above |
-| A claim CCS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A new vulnerability disclosed in the response | That is a different paper and may be unsafe to publish early | Do not add it |
+| Public exploit link | Identity leak and a disclosure problem | Follow the year's rule |
+| Response longer than the posted cap | Not reviewed, if a cap exists | Cut to the comments that can change the decision |
+| A number with no run or no proof | Unsupported evidence | Use the ledger in `ccs-reproducibility` or omit it |
 
 ## Output
 
 ```text
-[CCS author-response] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CCS response] yes/no/no limit posted
+[Answered] <ids>
+[Left out] <ids>
+[New claims] none
+[Camera-ready edits promised] <list>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current ACM CCS call before counting pages.
-- Read the current CCS rebuttal instructions. Do not import a USENIX Security or CVPR rule.
-- Confirm the CCS poster or demo instructions. No board size is stored.
+- Whether a response exists, and its deadline and timezone.
+- The length, the template, and whether links are forbidden.
+- Whether the main PDF may change during the window.

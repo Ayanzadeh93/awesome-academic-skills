@@ -1,6 +1,6 @@
 # aaai-supplementary
 
-Use when splitting a AAAI paper from an appendix reviewers may skip. The main file has to carry the claim.
+Use when splitting a AAAI paper from material reviewers may skip. The main file has to carry the claim. Does not raise the page cap.
 
 | Agent | Path |
 |---|---|

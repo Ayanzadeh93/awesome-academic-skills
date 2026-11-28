@@ -1,6 +1,6 @@
 # dac-experiments
 
-Use when choosing evidence for one DAC claim. Does not fill the submission form.
+Use when choosing the evidence for one DAC claim. Does not fill the submission form or write the response.
 
 | Agent | Path |
 |---|---|

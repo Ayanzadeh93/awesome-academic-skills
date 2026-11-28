@@ -1,39 +1,48 @@
 ---
 name: ec-topic-selection
-description: Use when deciding whether a paper belongs at EC rather than WINE, COLT, and AAAI. Tests the claim against what EC reviews. Does not audit the PDF.
+description: Use when deciding whether a paper belongs at EC rather than WINE, COLT, or AAAI. Tests the claim against what EC reviews. Does not audit the PDF or write a response.
 ---
 
-# EC: topic selection
+# EC topic selection
 
-Use this before a draft exists. The PDF audit is `ec-submission`.
+Use this before a draft exists. Do not audit page limits, write a response, or lay out a poster here.
 
-The claim connects computation and economics: incentives, auctions, mechanism design, or a proved economic property of an algorithm. An empirical ML paper with no economic question belongs at an ML venue. Abstracts were due 2 February 2026 and full papers 9 February 2026. Confirm the year.
+Open the current call before treating the notes below as final: https://ec26.sigecom.org/call-for-contributions-acm/papers/
 
-If the claim fails, name the other venue and stop.
+## The claim test
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Write the contribution as a claim that connects computation and economics: incentives, auctions, mechanism design, or a proved property of an algorithm. An empirical ML paper with no economic question belongs at an ML venue. A pure complexity paper belongs at STOC or FOCS.
 
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
-
-## Failure table
+## Where it goes instead
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from WINE | The paper is in the wrong format | Rebuild from the call above |
-| A claim EC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The paper is a learning bound with no strategic agent | COLT | The economic question is missing |
+| The paper is an empirical marketplace study with no model | A venue that reviews that study | EC's papers track expects the model or the proved property |
+| You are writing a workshop abstract | The workshop's own call | The 18-page rule is for the papers track |
+
+## Desk-reject and early-reject risks
+
+This stage cannot reject a PDF. These are the decisions that waste a cycle.
+
+| Finding | Result | Fix |
+|---|---|---|
+| The paper is a learning bound with no strategic agent | Reviewers have no EC question | The economic question is missing |
+| The same paper is planned for two archival venues in one window | Administrative rejection if the call forbids it | Pick one. Read the current dual-submission rule |
+| The claim needs a page budget this skill does not store | You will format the wrong file | Open the call, then use `ec-submission` |
 
 ## Output
 
 ```text
-[EC topic-selection] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[EC topic] submit / move / rewrite
+[Claim] <one sentence>
+[Better venue] <name or EC>
+[Do not submit because] <one line or none>
 ```
 
 ## Reverify each cycle
 
-- EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
-- EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
-- EC has workshops and posters in some years. Confirm the track. The 18-page rule is for the papers track.
+- The current subject areas and what they exclude.
+- Whether WINE, COLT, or AAAI is the better desk for this claim.
+- The dual-submission rule on the current call.
+- The track or category list, if this venue has more than one.

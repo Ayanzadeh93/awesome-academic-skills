@@ -3,41 +3,69 @@ name: ase-submission
 description: Use when auditing a ASE PDF before upload. Checks the live call, the template, and anonymity. Does not write the paper.
 ---
 
-# ASE: submission
+# ASE submission
 
-The claim is about automating software engineering: analysis, design, testing, or maintenance of software. A data-availability statement is required. For the submission version of the research track, that statement had to sit inside the page limit. For camera-ready, it does not.
+Run this on the built paper. Do not use it to choose the venue or to answer reviews.
 
-Format: ACM Primary Article Template, sigconf. The review copy uses the anonymous option when the track requires it.
+Author instructions: https://conf.researchr.org/track/ase-2026/ase-2026-submission-instructions-and-policies
+Template: https://www.acm.org/publications/proceedings-template
 
-Length: ASE 2026 instructions page: camera-ready research papers are 11 pages excluding references, plus 2 pages for the data availability statement and references. The same page does not state the submission cap in the excerpt used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
+ASE 2026 instructions page, camera-ready research papers: 11 pages excluding references, plus 2 pages for the data-availability statement and references. That page does not state the submission cap in the text used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
 
-Anonymity: Use the anonymous ACM option if the track's template line includes anonymous. Remove names, grants, and repository URLs that identify the authors.
+## Build from the kit
 
-Count pages in a viewer. A text extraction cannot see the cap.
+Use the ACM Primary Article Template, sigconf. Use the anonymous option when the track requires it. Do not edit the class file. A data-availability statement is required.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What this call adds
 
-- https://conf.researchr.org/track/ase-2026/ase-2026-submission-instructions-and-policies
-- https://www.acm.org/publications/proceedings-template
+The 2026 FAQ says the data-availability statement does not count toward the camera-ready page limit, and that for the submission version of the research track it had to sit inside the page limit. Put it after the conclusions in the review copy if that rule still applies. Point public materials at a DOI when you can. NIER camera-ready is 4 pages plus 2. Tools and datasets are a different length. Do not mix tracks.
 
-## Failure table
+## Anonymity
+
+Use the anonymous ACM option if the track says so. Remove names, grant numbers, and repository URLs that identify the authors. The data-availability statement must not name the authors.
+
+## Mechanical sweep
+
+Run this from the paper directory. `paper.pdf` is the file you will upload. Hits are blockers except where a note says otherwise. Line numbers from `pdftotext` are extracted-text lines, not PDF page numbers. Count pages in a viewer. A text extraction cannot see the page cap.
+
+```bash
+pdftotext -q paper.pdf - | awk 'END { print NR " text-lines" }'
+pdftotext -q paper.pdf - | grep -nEi \
+  'github\.com|gitlab\.com|huggingface\.co|drive\.google|dropbox\.com|acknowledg|our (prior|previous) (work|paper)' \
+  || true
+pdfinfo paper.pdf | grep -E '^Author:' || true
+grep -RIn --include='*.tex' --include='*.sty' -E \
+  '\\(setlength|addtolength)\{ *\\(textheight|textwidth|columnsep|oddsidemargin)|\\enlargethispage' \
+  . || true
+```
+
+On a track that is not anonymous, an author name in the PDF is required, not a hit. Read `ase-topic-selection` for the category before you treat a name as a leak.
+
+## Desk-reject table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICSE | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASE does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Over the current page cap, or the wrong track's cap | Rejected without review when the call says so | Cut. Do not change margins |
+| Template or margins modified | Rejected without review when the call says so | Rebuild from a clean kit |
+| Identity in an anonymous review PDF, the Author metadata, or a supplement | Anonymity failure | Strip it and re-export |
+| A required checklist, statement, or submission number missing | Incomplete submission | Add the item this year's form names |
+| Abstract changed substantially after the abstract deadline, where the call forbids it | Rejection without review when the call says so | Restore the submitted abstract |
 
 ## Output
 
 ```text
-[ASE submission] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASE submission] yes/no
+[Pages] <count> against <the cap you opened>
+[Style file] unmodified / patched
+[Sweep] clean / hits
+[Required extra] checklist, statement, number, or none
+[Fix queue] <ordered blockers>
 ```
 
 ## Reverify each cycle
 
-- ASE 2026 instructions page: camera-ready research papers are 11 pages excluding references, plus 2 pages for the data availability statement and references. The same page does not state the submission cap in the excerpt used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
-- Read the current ASE response rule. Do not import an ICSE or CVPR rebuttal.
-- Confirm whether this year has a poster. NIER and tools tracks have different lengths.
+- The page cap for the track you are actually submitting to.
+- Whether references, appendices, and ethical statements count.
+- Anonymity rules for links and self-citation.
+- A separate checklist, data-availability statement, or submission-number step.
+- Author-addition and submission-count limits.

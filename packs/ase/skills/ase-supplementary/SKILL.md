@@ -1,37 +1,42 @@
 ---
 name: ase-supplementary
-description: Use when splitting a ASE paper from an appendix reviewers may skip. The main file has to carry the claim.
+description: Use when splitting a ASE paper from material reviewers may skip. The main file has to carry the claim. Does not raise the page cap.
 ---
 
-# ASE: supplementary
+# ASE supplementary material
 
-The main file has to defend the claim if the extra file is never opened.
+Use this to decide what leaves the main file. Do not use it to hide a weak result.
 
-Stored length note: ASE 2026 instructions page: camera-ready research papers are 11 pages excluding references, plus 2 pages for the data availability statement and references. The same page does not state the submission cap in the excerpt used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
+The review PDF has to contain the data-availability statement when the submission rule requires it inside the cap. An appendix reviewers can skip is not a substitute.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stored rule: ASE 2026 instructions page, camera-ready research papers: 11 pages excluding references, plus 2 pages for the data-availability statement and references. That page does not state the submission cap in the text used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
 
-- https://conf.researchr.org/track/ase-2026/ase-2026-submission-instructions-and-policies
-- https://www.acm.org/publications/proceedings-template
+## How to split
 
-## Failure table
+1. List every theorem, table, and attack in the draft.
+2. Mark the ones the claim sentence needs. Those stay in the main file.
+3. Mark the ones a reviewer can skip. Those may move, if the call allows an appendix.
+4. If the call says the appendix is not published, treat it as review-only. Do not leave the only proof there.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICSE | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASE does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The claim's theorem, attack, or table exists only in the extra file | Reviewers can miss the contribution | Move it into the main file or narrow the claim |
+| The extra file is used to dodge the page cap | Over length in substance | Cut the main file honestly |
+| An appendix the call says is not published, holding the only proof | The published paper will not contain it | Move the needed argument before camera-ready |
+| A link that adds results the PDF does not contain | The paper is not self-contained | Put the result in the PDF or delete the claim |
 
 ## Output
 
 ```text
-[ASE supplementary] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASE supplementary] yes/no
+[Moved into the main file] <list>
+[Left in the extra file] <list>
 ```
 
 ## Reverify each cycle
 
-- ASE 2026 instructions page: camera-ready research papers are 11 pages excluding references, plus 2 pages for the data availability statement and references. The same page does not state the submission cap in the excerpt used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
-- Read the current ASE response rule. Do not import an ICSE or CVPR rebuttal.
-- Confirm whether this year has a poster. NIER and tools tracks have different lengths.
+- Whether appendices count toward the page limit this year.
+- Whether reviewers are told they may skip them.
+- Whether the appendix is published.

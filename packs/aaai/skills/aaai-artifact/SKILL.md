@@ -3,33 +3,36 @@ name: aaai-artifact
 description: Use when preparing a AAAI review artifact and a later public release. Keeps identifying URLs out of an anonymous review PDF.
 ---
 
-# AAAI: artifact
+# AAAI artifact
 
-No public author URL in the review copy unless the call allows it. Name a license before the paper promises a release. Use the shared datasets skill if the artifact contains data.
+Use this for code, data, or a proof package. The claim still has to live in the paper.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Keep repository URLs out of the review PDF. The checklist describes how to reproduce the work. A license is required before the camera-ready paper promises a public release.
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+## Before you upload either version
 
-## Failure table
+1. Review copy: no author name in a URL, a filename, or a README inside the archive, if the paper is anonymous.
+2. Write the license or write that there is no release. Do not leave this for camera-ready day.
+3. Check that the paper's result still holds if the reviewer never opens the archive.
+4. Camera-ready: replace the anonymous pointer with the public one, or delete the sentence.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A named repository in an anonymous review PDF | Identity leak | Remove it until camera-ready, unless the call allows it |
+| The paper promises a release you will not make | The artifact claim is false | Delete the promise or name the license and the date |
+| The result exists only in the artifact | Reviewers who skip it cannot check the claim | Put the result in the main file |
 
 ## Output
 
 ```text
-[AAAI artifact] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI artifact] link / no link
+[License] <name or not set>
+[Camera-ready URL] <url or withheld>
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- Whether this year has artifact evaluation, and whether it is required.
+- The rule for links in the review PDF.

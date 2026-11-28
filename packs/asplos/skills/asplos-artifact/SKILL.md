@@ -3,33 +3,36 @@ name: asplos-artifact
 description: Use when preparing a ASPLOS review artifact and a later public release. Keeps identifying URLs out of an anonymous review PDF.
 ---
 
-# ASPLOS: artifact
+# ASPLOS artifact
 
-No public author URL in the review copy unless the call allows it. Name a license before the paper promises a release. Use the shared datasets skill if the artifact contains data.
+Use this for code, data, or a proof package. The claim still has to live in the paper.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+An artifact outside the PDF does not count as the paper. Keep identifying URLs out of the anonymous review copy. At camera-ready, link only what you will leave up.
 
-- https://www.asplos-conference.org/asplos2026/cfp/
-- https://www.asplos-conference.org/asplos2026/cfp/
+## Before you upload either version
 
-## Failure table
+1. Review copy: no author name in a URL, a filename, or a README inside the archive, if the paper is anonymous.
+2. Write the license or write that there is no release. Do not leave this for camera-ready day.
+3. Check that the paper's result still holds if the reviewer never opens the archive.
+4. Camera-ready: replace the anonymous pointer with the public one, or delete the sentence.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ISCA | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASPLOS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A named repository in an anonymous review PDF | Identity leak | Remove it until camera-ready, unless the call allows it |
+| The paper promises a release you will not make | The artifact claim is false | Delete the promise or name the license and the date |
+| The result exists only in the artifact | Reviewers who skip it cannot check the claim | Put the result in the main file |
 
 ## Output
 
 ```text
-[ASPLOS artifact] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASPLOS artifact] link / no link
+[License] <name or not set>
+[Camera-ready URL] <url or withheld>
 ```
 
 ## Reverify each cycle
 
-- ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
-- ASPLOS 2026 used a revise process. A revision may use the longer camera-ready length. Read the current call before treating that as this year's rule.
-- ASPLOS 2026 posted separate poster instructions. Open those. Do not reuse another conference's board.
+- Whether this year has artifact evaluation, and whether it is required.
+- The rule for links in the review PDF.

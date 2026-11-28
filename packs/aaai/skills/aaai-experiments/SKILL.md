@@ -1,37 +1,42 @@
 ---
 name: aaai-experiments
-description: Use when choosing evidence for one AAAI claim. Does not fill the submission form.
+description: Use when choosing the evidence for one AAAI claim. Does not fill the submission form or write the response.
 ---
 
-# AAAI: experiments
+# AAAI experiments
 
-An AI claim: a method, a result, or a system that an AAAI reviewer can judge. AAAI-27 limits an author to 10 technical-track submissions combined, excluding the AI Alignment and AI for Social Impact tracks. Authors may not be added after submission. A reproducibility checklist from the kit is uploaded separately.
+Use this to decide what goes in the main paper. Reproduction details belong to `aaai-reproducibility`. Extra proofs and grids belong to `aaai-supplementary`.
 
-One baseline or one prior theorem that answers the same question. A number or a proof step needs a source. Do not type a result from memory.
+AAAI evidence is the comparison that tests the AI claim: the same split, the same metric, and a baseline that answers the same question. One ablation for the piece you claim matters. One failure the reviewer will look for. A number needs a run. The checklist, not the prose, is where the reproduction steps go.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stored length, so you know what "main paper" means: AAAI-27 snapshot: the main PDF may have up to 9 pages. Pages 8 and 9 are only for references, so the content cap is 7 pages, including figures, tables, and any ethical statement. US Letter, two columns, the AAAI author kit. Confirm this on the current instructions before you count.
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+## What the main file has to contain
 
-## Failure table
+1. The result named in the claim, not a pointer to an appendix.
+2. The comparison, the theorem, or the attack the reviewer needs in order to believe that result.
+3. One place the result fails, or one assumption the result needs. Hide neither.
+4. Nothing that does not serve that claim. A second project does not fit the page cap.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The result the claim needs is only in the checklist or an appendix | Reviewers can miss it | Move that result into the 7 content pages or narrow the claim |
+| Baseline uses a different split or metric | The comparison does not support the sentence | Rematch or relabel |
+| Ethical statement used as a way to add an eighth content page | Over length | The statement counts inside the 7 |
+| A cell typed from memory | The checklist and the paper disagree | Use a logged run or delete the number |
 
 ## Output
 
 ```text
-[AAAI experiments] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI experiments] yes/no
+[Evidence in the main pages] <theorem, table, or missing>
+[What a skipped appendix would lose] <one line>
+[Numbers with no source] <list or none>
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- Whether the current call requires a checklist, a data-availability statement, or a specific baseline.
+- Metric or theorem definitions from the source you cite, not from memory.

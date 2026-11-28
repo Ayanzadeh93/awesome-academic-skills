@@ -1,6 +1,6 @@
 # asplos-related-work
 
-Use when writing ASPLOS related work. Keeps ISCA, OSDI, and PLDI and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
+Use when writing ASPLOS related work. Keeps the closest papers and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
 
 | Agent | Path |
 |---|---|

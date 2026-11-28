@@ -1,37 +1,49 @@
 ---
 name: acmmm-workflow
-description: Use when ordering a ACM Multimedia paper from a frozen claim to the upload. Does not write the sections.
+description: Use when ordering a ACM Multimedia paper from a frozen claim to the upload, any response the call offers, and camera-ready. Does not write those files.
 ---
 
-# ACM Multimedia: workflow
+# ACM Multimedia workflow
 
-Freeze the claim with `acmmm-topic-selection`. Then the evidence, related work, the submission audit, the response, and camera-ready.
+Use this to sequence the work. Hand off to the stage skill. Do not audit the PDF here.
 
-The claim is about multimedia: image, video, audio, or a multimodal system, not a vision-only detection paper that belongs at CVPR. Out-of-scope papers may be desk-rejected. Tracks do not transfer. A dataset paper needs the dataset link available for review.
+Deadlines differ by track. The dataset track is a separate OpenReview site in the 2026 instructions. A paper is not moved for you.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Dates move. Read the current call before you put a day on a calendar: https://2026.acmmm.org/site/author-instructions.html
 
-- https://2026.acmmm.org/site/author-instructions.html
-- https://www.acm.org/publications/proceedings-template
+## Order of work
 
-## Failure table
+1. Freeze one claim with `acmmm-topic-selection`.
+2. Lock the evidence with `acmmm-experiments` and the first page with `acmmm-writing-style`.
+3. Write related work with `acmmm-related-work` while the evidence list is still short.
+4. Split extra material with `acmmm-supplementary`. The main file has to stand alone.
+5. Run `acmmm-submission` while you can still rebuild the PDF. Not the last hour.
+6. After reviews, run `acmmm-author-response` only if this year has a response. Do not start a new paper.
+7. After acceptance, run `acmmm-camera-ready`, then `acmmm-oral` or `acmmm-poster` for the slot you were given.
+
+## What slips
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from CVPR | The paper is in the wrong format | Rebuild from the call above |
-| A claim ACM Multimedia does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Evidence still changing at the deadline | The PDF and the abstract disagree | Freeze the claim and the main result earlier |
+| The result the claim needs is only in an appendix reviewers may skip | The paper does not contain the claim | Move it or narrow the claim |
+| Response week spent on a new idea | The response is a different paper | Answer only the comments that can change the decision |
+| Talk built from the PDF the night before | The slot expires mid-argument | Use the oral or poster skill when the session type is known |
+
+Missing the deadline is the failure that matters. Confirm whether this year's deadline is described as unmovable before you tell the user it is.
 
 ## Output
 
 ```text
-[ACM Multimedia workflow] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ACM Multimedia workflow] <name>
+[Frozen claim] yes/no
+[Next skill] acmmm-<stage>
+[Unchecked] <the dates item you have not opened>
 ```
 
 ## Reverify each cycle
 
-- ACM Multimedia 2026 main technical track: up to 8 pages plus 2 pages for references, in the traditional ACM double-column template. Dataset papers on that site are 6 pages plus 2 for references. Other tracks differ. Confirm the track.
-- The 2026 dataset-track page listed a rebuttal. Main-track response rules are on that track's call. Do not assume they match.
-- Demo and video papers on the 2026 page are 2 pages. Do not print a poster unless that track assigned one.
+- Abstract deadline versus paper deadline, if both exist.
+- Whether a checklist, a data-availability statement, or a submission number is a separate step.
+- The response window, and whether a response exists at all.
+- Camera-ready date and how the session type is announced.

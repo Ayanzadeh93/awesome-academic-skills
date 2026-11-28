@@ -3,41 +3,69 @@ name: acmmm-submission
 description: Use when auditing a ACM Multimedia PDF before upload. Checks the live call, the template, and anonymity. Does not write the paper.
 ---
 
-# ACM Multimedia: submission
+# ACM Multimedia submission
 
-The claim is about multimedia: image, video, audio, or a multimodal system, not a vision-only detection paper that belongs at CVPR. Out-of-scope papers may be desk-rejected. Tracks do not transfer. A dataset paper needs the dataset link available for review.
+Run this on the built paper. Do not use it to choose the venue or to answer reviews.
 
-Format: ACM article template, double column. LaTeX uses the sigconf author-draft sample. Add concepts and keywords.
+Author instructions: https://2026.acmmm.org/site/author-instructions.html
+Template: https://www.acm.org/publications/proceedings-template
 
-Length: ACM Multimedia 2026 main technical track: up to 8 pages plus 2 pages for references, in the traditional ACM double-column template. Dataset papers on that site are 6 pages plus 2 for references. Other tracks differ. Confirm the track.
+ACM Multimedia 2026 snapshot, main technical track: up to 8 pages plus 2 pages for references, ACM double column. Dataset papers are 6 pages plus 2 for references. Demo and video papers are 2 pages. Confirm the track. Do not apply the main-track cap to a dataset paper.
 
-Anonymity: Follow the anonymity rule on the track page you are submitting to. Do not leave author names in a track that requires an anonymous PDF.
+## Build from the kit
 
-Count pages in a viewer. A text extraction cannot see the cap.
+Use the ACM article template in the traditional double-column format. LaTeX uses the sigconf author-draft sample. Add concepts and keywords. Do not change the class file to recover space.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What this call adds
 
-- https://2026.acmmm.org/site/author-instructions.html
-- https://www.acm.org/publications/proceedings-template
+A dataset paper must include a link to the dataset for review. Supplementary material for that track goes on the dataset website, not as extra PDF pages. The 2026 dataset page said not to submit more than six content pages. Out-of-scope papers may be desk-rejected.
 
-## Failure table
+## Anonymity
+
+Follow the anonymity rule on the track you chose. Do not leave author names in a track that requires an anonymous PDF. Do not assume every track uses the same rule.
+
+## Mechanical sweep
+
+Run this from the paper directory. `paper.pdf` is the file you will upload. Hits are blockers except where a note says otherwise. Line numbers from `pdftotext` are extracted-text lines, not PDF page numbers. Count pages in a viewer. A text extraction cannot see the page cap.
+
+```bash
+pdftotext -q paper.pdf - | awk 'END { print NR " text-lines" }'
+pdftotext -q paper.pdf - | grep -nEi \
+  'github\.com|gitlab\.com|huggingface\.co|drive\.google|dropbox\.com|acknowledg|our (prior|previous) (work|paper)' \
+  || true
+pdfinfo paper.pdf | grep -E '^Author:' || true
+grep -RIn --include='*.tex' --include='*.sty' -E \
+  '\\(setlength|addtolength)\{ *\\(textheight|textwidth|columnsep|oddsidemargin)|\\enlargethispage' \
+  . || true
+```
+
+On a track that is not anonymous, an author name in the PDF is required, not a hit. Read `acmmm-topic-selection` for the category before you treat a name as a leak.
+
+## Desk-reject table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from CVPR | The paper is in the wrong format | Rebuild from the call above |
-| A claim ACM Multimedia does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Over the current page cap, or the wrong track's cap | Rejected without review when the call says so | Cut. Do not change margins |
+| Template or margins modified | Rejected without review when the call says so | Rebuild from a clean kit |
+| Identity in an anonymous review PDF, the Author metadata, or a supplement | Anonymity failure | Strip it and re-export |
+| A required checklist, statement, or submission number missing | Incomplete submission | Add the item this year's form names |
+| Abstract changed substantially after the abstract deadline, where the call forbids it | Rejection without review when the call says so | Restore the submitted abstract |
 
 ## Output
 
 ```text
-[ACM Multimedia submission] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ACM Multimedia submission] yes/no
+[Pages] <count> against <the cap you opened>
+[Style file] unmodified / patched
+[Sweep] clean / hits
+[Required extra] checklist, statement, number, or none
+[Fix queue] <ordered blockers>
 ```
 
 ## Reverify each cycle
 
-- ACM Multimedia 2026 main technical track: up to 8 pages plus 2 pages for references, in the traditional ACM double-column template. Dataset papers on that site are 6 pages plus 2 for references. Other tracks differ. Confirm the track.
-- The 2026 dataset-track page listed a rebuttal. Main-track response rules are on that track's call. Do not assume they match.
-- Demo and video papers on the 2026 page are 2 pages. Do not print a poster unless that track assigned one.
+- The page cap for the track you are actually submitting to.
+- Whether references, appendices, and ethical statements count.
+- Anonymity rules for links and self-citation.
+- A separate checklist, data-availability statement, or submission-number step.
+- Author-addition and submission-count limits.

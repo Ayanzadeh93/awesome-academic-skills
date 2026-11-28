@@ -1,37 +1,49 @@
 ---
 name: asplos-workflow
-description: Use when ordering a ASPLOS paper from a frozen claim to the upload. Does not write the sections.
+description: Use when ordering a ASPLOS paper from a frozen claim to the upload, any response the call offers, and camera-ready. Does not write those files.
 ---
 
-# ASPLOS: workflow
+# ASPLOS workflow
 
-Freeze the claim with `asplos-topic-selection`. Then the evidence, related work, the submission audit, the response, and camera-ready.
+Use this to sequence the work. Hand off to the stage skill. Do not audit the PDF here.
 
-The claim crosses architecture, languages, or operating systems. A pure theory proof belongs at a theory venue. A chip-only design-automation paper belongs at DAC. The submission has to be self-contained in the 11 pages.
+The 2026 call distinguishes the 11-page submission from the 13-page accepted paper and major revision. Do not compile the long version for the first submission.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Dates move. Read the current call before you put a day on a calendar: https://www.asplos-conference.org/asplos2026/cfp/
 
-- https://www.asplos-conference.org/asplos2026/cfp/
-- https://www.asplos-conference.org/asplos2026/cfp/
+## Order of work
 
-## Failure table
+1. Freeze one claim with `asplos-topic-selection`.
+2. Lock the evidence with `asplos-experiments` and the first page with `asplos-writing-style`.
+3. Write related work with `asplos-related-work` while the evidence list is still short.
+4. Split extra material with `asplos-supplementary`. The main file has to stand alone.
+5. Run `asplos-submission` while you can still rebuild the PDF. Not the last hour.
+6. After reviews, run `asplos-author-response` only if this year has a response. Do not start a new paper.
+7. After acceptance, run `asplos-camera-ready`, then `asplos-oral` or `asplos-poster` for the slot you were given.
+
+## What slips
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ISCA | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASPLOS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Evidence still changing at the deadline | The PDF and the abstract disagree | Freeze the claim and the main result earlier |
+| The result the claim needs is only in an appendix reviewers may skip | The paper does not contain the claim | Move it or narrow the claim |
+| Response week spent on a new idea | The response is a different paper | Answer only the comments that can change the decision |
+| Talk built from the PDF the night before | The slot expires mid-argument | Use the oral or poster skill when the session type is known |
+
+Missing the deadline is the failure that matters. Confirm whether this year's deadline is described as unmovable before you tell the user it is.
 
 ## Output
 
 ```text
-[ASPLOS workflow] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASPLOS workflow] <name>
+[Frozen claim] yes/no
+[Next skill] asplos-<stage>
+[Unchecked] <the dates item you have not opened>
 ```
 
 ## Reverify each cycle
 
-- ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
-- ASPLOS 2026 used a revise process. A revision may use the longer camera-ready length. Read the current call before treating that as this year's rule.
-- ASPLOS 2026 posted separate poster instructions. Open those. Do not reuse another conference's board.
+- Abstract deadline versus paper deadline, if both exist.
+- Whether a checklist, a data-availability statement, or a submission number is a separate step.
+- The response window, and whether a response exists at all.
+- Camera-ready date and how the session type is announced.
