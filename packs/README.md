@@ -39,3 +39,9 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | NLP review process | ARR | [packs/arr](arr/) | 1 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.
+| Robotics | IROS | [packs/iros](iros/) | 14 |
+| Robotics | RSS | [packs/rss](rss/) | 14 |
+| Computer graphics | SIGGRAPH | [packs/siggraph](siggraph/) | 14 |
+| Visualization | IEEE VIS | [packs/vis](vis/) | 14 |
+| Fairness and accountability | FAccT | [packs/facct](facct/) | 14 |
+
