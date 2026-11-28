@@ -54,3 +54,43 @@ ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not
 | Cryptography | CRYPTO | [packs/crypto](crypto/) | 14 |
 | Design automation | DAC | [packs/dac](dac/) | 14 |
 | Economics and computation | EC | [packs/ec](ec/) | 14 |
+| Cryptography | Eurocrypt | [packs/eurocrypt](eurocrypt/) | 14 |
+| Theory | FOCS | [packs/focs](focs/) | 14 |
+| Software engineering | FSE | [packs/fse](fse/) | 14 |
+| Computer architecture | HPCA | [packs/hpca](hpca/) | 14 |
+| Human-robot interaction | HRI | [packs/hri](hri/) | 14 |
+| Theory | ICALP | [packs/icalp](icalp/) | 14 |
+| Planning | ICAPS | [packs/icaps](icaps/) | 14 |
+| Data engineering | ICDE | [packs/icde](icde/) | 14 |
+| Data mining | ICDM | [packs/icdm](icdm/) | 14 |
+| Software engineering | ICSE | [packs/icse](icse/) | 14 |
+| Artificial intelligence | IJCAI | [packs/ijcai](ijcai/) | 14 |
+| Computer networks | INFOCOM | [packs/infocom](infocom/) | 14 |
+| Computer architecture | ISCA | [packs/isca](isca/) | 14 |
+| Mixed reality | ISMAR | [packs/ismar](ismar/) | 14 |
+| Data mining | KDD | [packs/kdd](kdd/) | 14 |
+| Knowledge representation | KR | [packs/kr](kr/) | 14 |
+| Logic | LICS | [packs/lics](lics/) | 14 |
+| Microarchitecture | MICRO | [packs/micro](micro/) | 14 |
+| Mobile computing | MobiCom | [packs/mobicom](mobicom/) | 14 |
+| Security | NDSS | [packs/ndss](ndss/) | 14 |
+| Operating systems | OSDI | [packs/osdi](osdi/) | 14 |
+| Pervasive computing | PerCom | [packs/percom](percom/) | 14 |
+| Programming languages | PLDI | [packs/pldi](pldi/) | 14 |
+| Distributed computing | PODC | [packs/podc](podc/) | 14 |
+| Database theory | PODS | [packs/pods](pods/) | 14 |
+| Programming languages | POPL | [packs/popl](popl/) | 14 |
+| Computer networks | SIGCOMM | [packs/sigcomm](sigcomm/) | 14 |
+| Information retrieval | SIGIR | [packs/sigir](sigir/) | 14 |
+| Performance | SIGMETRICS | [packs/sigmetrics](sigmetrics/) | 14 |
+| Data management | SIGMOD | [packs/sigmod](sigmod/) | 14 |
+| Discrete algorithms | SODA | [packs/soda](soda/) | 14 |
+| Operating systems | SOSP | [packs/sosp](sosp/) | 14 |
+| Security | IEEE S&P | [packs/sp](sp/) | 14 |
+| Theory | STOC | [packs/stoc](stoc/) | 14 |
+| Computer graphics | SIGGRAPH Asia | [packs/siggrapha](siggrapha/) | 14 |
+| Computational geometry | SoCG | [packs/socg](socg/) | 14 |
+| Security | USENIX Security | [packs/usenix-security](usenix-security/) | 14 |
+| Data management | VLDB | [packs/vldb](vldb/) | 14 |
+| Virtual reality | IEEE VR | [packs/vr](vr/) | 14 |
+| The Web | The Web Conference | [packs/www](www/) | 14 |
