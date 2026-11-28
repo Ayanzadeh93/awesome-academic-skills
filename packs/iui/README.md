@@ -1,5 +1,7 @@
 # IUI skills
 
+CORE 2026 rank: `A`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 The claim needs both an intelligent system and a person using it. A model with no user study, and no honest statement that there was none, is a weak IUI paper.
 
 Call: https://iui.acm.org/

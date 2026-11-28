@@ -1,5 +1,7 @@
 # STOC skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a theory-of-computing result for a broad theory audience. FOCS 2026 has no page limit and a ten-page review window. Do not assume STOC matches it until the STOC call says so.
 
 Call: https://acm-stoc.org/

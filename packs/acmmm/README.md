@@ -1,5 +1,7 @@
 # ACM Multimedia skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a multimedia claim: image, video, audio, or a multimodal system, and name the track. A vision-only detection paper belongs at CVPR. A dataset paper is a different track and is not transferred.
 
 Call: https://2026.acmmm.org/site/author-instructions.html

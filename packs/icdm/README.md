@@ -1,5 +1,7 @@
 # ICDM skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a data-mining result. Do not trust a third-party CFP blog for the page cap. IEEE ICDM has used a triple-blind process in past years. Confirm that on the official year page before you rely on it.
 
 Call: https://www.ieee.org/

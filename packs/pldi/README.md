@@ -1,5 +1,7 @@
 # PLDI skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a programming-languages result about implementation: a compiler, a runtime, or a language tool. A pure semantics proof may belong at POPL. The PLDI 2027 research-track page was not opened for a page cap. Do not invent one.
 
 Call: https://pldi27.sigplan.org/

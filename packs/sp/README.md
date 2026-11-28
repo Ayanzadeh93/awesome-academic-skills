@@ -1,5 +1,7 @@
 # IEEE S&P skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a security or privacy result. The pack id is sp. A cryptographic proof with no system belongs at CRYPTO or Eurocrypt. Do not reuse a USENIX Security page cap.
 
 Call: https://www.ieee-security.org/

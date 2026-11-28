@@ -1,5 +1,7 @@
 # Eurocrypt skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a cryptographic result: a definition, a construction, a proof, or an attack on a construction. Eurocrypt 2026 says a topic for any IACR area conference is a topic for Eurocrypt. A systems measurement with no cryptographic claim still belongs at a security venue.
 
 Call: https://eurocrypt.iacr.org/2026/callforpapers.php

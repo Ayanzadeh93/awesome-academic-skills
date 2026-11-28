@@ -1,5 +1,7 @@
 # ICSE skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as software engineering research. A general machine-learning paper that uses a code corpus as one table belongs at an ML venue. A journal-first or tool-demo track is not the research track.
 
 Call: https://conf.researchr.org/track/icse-2026/icse-2026-research-track

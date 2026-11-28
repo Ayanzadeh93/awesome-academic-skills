@@ -1,5 +1,7 @@
 # ICRA skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Say what the robot does, in the real world or in a stated simulation. A simulation-only result has to be labeled as simulation. Do not cite unofficial ICRA submission pages.
 
 Call: https://www.ieee-ras.org/

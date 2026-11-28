@@ -1,5 +1,7 @@
 # SIGIR skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as an information-retrieval result: a ranking method, a study of search, or a retrieval model. A general LLM paper belongs at an ML venue if retrieval is only one table.
 
 Call: https://sigir.org/

@@ -1,5 +1,7 @@
 # IROS skills
 
+CORE 2026 rank: `A`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 IROS skills for a robot or a stated simulation. The 2026 call is 8 pages including references, a 6 MB PDF, and an optional 1-minute video. PaperPlaza only. Unofficial IROS sites are not a source.
 
 Call: https://2026.ieee-iros.org/contribute/call-for-papers/

@@ -1,5 +1,7 @@
 # EACL skills
 
+CORE 2026 rank: `A`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 EACL is a commitment target. The submission skill in this pack only checks that commitment. The upload gates live in packs/arr/skills/arr-submission.
 
 Call: https://aclrollingreview.org/cfp

@@ -1,5 +1,7 @@
 # FSE skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as software engineering research: a method, a study, or a result about building or maintaining software. This pack is the ACM conference, not the IACR Fast Software Encryption meeting. A cryptographic primitive belongs at that IACR venue or at Eurocrypt.
 
 Call: https://conf.researchr.org/track/fse-2026/fse-2026-how-to-submit

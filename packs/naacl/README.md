@@ -1,5 +1,7 @@
 # NAACL skills
 
+CORE 2026 rank: `A`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Do not upload the PDF to NAACL first. ARR reviews it. NAACL is the commitment. Run packs/arr/skills/arr-submission before this pack's submission skill.
 
 Call: https://aclrollingreview.org/cfp

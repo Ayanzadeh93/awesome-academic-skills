@@ -1,5 +1,7 @@
 # AAAI skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as one sentence a general AI reviewer can judge: a method, a result, or a system. A vision-only detector with no broader AI question belongs at CVPR. A learning-theory proof with no algorithmic claim belongs at COLT.
 
 Call: https://aaai.org/conference/aaai/aaai-27/submission-instructions/

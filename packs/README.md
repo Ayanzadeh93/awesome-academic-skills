@@ -1,5 +1,7 @@
 # Conference packs
 
+CORE ranks are an index, not folders. A venue stays at `packs/<venue>/` so install paths do not break when a rank changes. The groups are in [by-rank](by-rank/). No B-ranked pack exists yet.
+
 Each conference is a pack. Each stage is a skill folder with `SKILL.md`, `README.md`, and `references/sources.md`.
 
 The folder shape follows venue packs such as [Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills) (a pack README, one folder per stage, a plugin manifest). The words are written for this repository. Upstream text is not copied.

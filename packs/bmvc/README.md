@@ -1,5 +1,7 @@
 # BMVC skills
 
+CORE 2026 rank: `A`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 BMVC is a vision conference with its own kit and a smaller scale than CVPR. Do not submit a CVPR-formatted PDF unchanged.
 
 Call: https://bmva.org/

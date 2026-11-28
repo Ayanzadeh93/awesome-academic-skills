@@ -1,5 +1,7 @@
 # SIGMOD skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a data-management result for the SIGMOD research track. A theory paper about a query language may belong at PODS. A warehouse operations story may belong on an industry track if this year has one.
 
 Call: https://2027.sigmod.org/calls_papers_sigmod_research.shtml

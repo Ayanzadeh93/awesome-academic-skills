@@ -1,5 +1,7 @@
 # ICAPS skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a planning or scheduling result, and mark it long or short at submission. A general learning paper that uses a planner as one baseline belongs at an ML venue. ICAPS is not AAAI, even though it uses the AAAI kit.
 
 Call: https://icaps27.icaps-conference.org/calls/cfp/

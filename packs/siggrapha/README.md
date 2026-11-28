@@ -1,5 +1,7 @@
 # SIGGRAPH Asia skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a computer-graphics result. SIGGRAPH and SIGGRAPH Asia are different conferences. Do not reuse the SIGGRAPH pack's page cap. A vision paper belongs at CVPR.
 
 Call: https://asia.siggraph.org/

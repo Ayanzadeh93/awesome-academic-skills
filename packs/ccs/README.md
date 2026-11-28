@@ -1,5 +1,7 @@
 # CCS skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a security or privacy claim with an adversary, a defense, a measurement of a real system, or a proof. A performance paper with no adversary belongs at a systems venue. A cryptographic construction and its proof belong at CRYPTO or Eurocrypt if that is the whole claim.
 
 Call: https://www.sigsac.org/

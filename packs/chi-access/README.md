@@ -1,5 +1,7 @@
 # CHI accessibility skills
 
+Not a separate CORE venue. The parent conference, CHI, is CORE 2026 `A*`. This pack is the accessibility subset. Browse [by rank](../by-rank/).
+
 Conference skills for CHI accessibility (Accessibility at CHI). Fourteen skills, one folder each. Each folder has a `SKILL.md` for the agent, a `README.md` for the person installing it, and a `references/sources.md` file.
 
 This pack does not copy the upstream journal-and-conference packs. Those packs already exist. This one is the conference checklist for the same stages, written to be installed on its own.

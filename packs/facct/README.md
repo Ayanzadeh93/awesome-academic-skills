@@ -1,5 +1,7 @@
 # FAccT skills
 
+CORE 2026 rank: not A*, A, or B. See [by rank](../by-rank/) for why. The rank is not a submission rule.
+
 The claim is about fairness, accountability, or transparency of a computational system, including who is harmed. A leaderboard paper with a fairness number in one table is a weak fit. If people took part, use the study-ethics skill.
 
 Call: https://fatconference.org/2026/authorguide.html

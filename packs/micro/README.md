@@ -1,5 +1,7 @@
 # MICRO skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a microarchitecture result. A design-automation flow belongs at DAC. Do not reuse the ISCA 11-page cap.
 
 Call: https://www.microarch.org/

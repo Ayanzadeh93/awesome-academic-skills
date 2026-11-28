@@ -1,5 +1,7 @@
 # ASE skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as automation of software engineering: analysis, design, testing, or maintenance. A general machine-learning paper that uses a code corpus as one dataset belongs at an ML venue. A requirements essay with no automation belongs at RE.
 
 Call: https://conf.researchr.org/track/ase-2026/ase-2026-submission-instructions-and-policies

@@ -1,5 +1,7 @@
 # MobiCom skills
 
+CORE 2026 rank: `A*`. This is a label from the [ICORE 2026 list](https://portal.core.edu.au/conf-ranks/), not a submission rule. The folder stays here if a later edition changes the rank. Browse [by rank](../by-rank/).
+
 Write the contribution as a mobile-computing result: a device, a wireless system, or a measurement on real phones. A cloud-only system belongs at a cloud or OS venue.
 
 Call: https://www.sigmobile.org/mobicom/

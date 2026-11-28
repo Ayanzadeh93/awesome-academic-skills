@@ -1,5 +1,7 @@
 # IMWUT skills
 
+Not a CORE conference rank. IMWUT is a journal. Browse [by rank](../by-rank/).
+
 New submissions are listed for February 1, May 1, and November 1, 23:59 AoE. Double-blind. The ethics certification box is required. Accepted papers are invited to present at UbiComp/ISWC. Run skills/shared/study-ethics before submission.
 
 Call: https://dl.acm.org/journal/imwut/author-guidelines

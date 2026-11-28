@@ -4,7 +4,7 @@ AI agent skills for computer science conferences. The current layout is a **pack
 
 This shape follows venue packs such as [Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills): a pack README, one folder per stage, and a plugin manifest. The text is written here. Their skill files are not copied.
 
-Start at [packs/README.md](packs/README.md) and [INSTALL.md](INSTALL.md).
+Start at [packs/README.md](packs/README.md), the [rank index](packs/by-rank/README.md), and [INSTALL.md](INSTALL.md).
 
 The shorter checklists under `skills/` are the previous draft. The packs are the version to extend.
 
