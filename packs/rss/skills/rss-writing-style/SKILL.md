@@ -1,37 +1,39 @@
 ---
 name: rss-writing-style
-description: Use when revising sentences for a RSS reviewer. Does not check the PDF page count.
+description: Use when revising RSS prose. Leads with a falsifiable claim and cuts repetition, because RSS has no page cap and still rejects verbose papers. Does not check fonts or page numbers.
 ---
 
-# RSS: writing style
+# RSS writing style
 
-Lead with the claim this venue reviews. RSS is a small robotics meeting. The claim has to be a scientific result about robots, not a benchmark tour. Demo papers may be shorter when the demo itself is the evidence.
+Use this on the sentences. Fonts, page numbers, and the template belong to `rss-submission`.
 
-Do not open with a history of the field. A number in the prose needs a table or a stated source.
+## What the first page has to do
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+State the claim in a form that could be wrong. Then say what evidence would falsify it, and what you actually measured.
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+Do not spend the first page on a history of robotics. The author page, https://roboticsconference.org/information/authorinfo, says reviewers may perceive a paper as too long when it is repetitive or belabors obvious points. The absence of a page cap is not permission to do that.
+
+A demo paper can be shorter. It still opens with the claim, not with a URL.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The claim appears after a survey | The paper reads as too long | Move the claim up |
+| The same method described three times | The length is not necessary | Keep one description |
+| A demo paper that never states a result | There is nothing to review | Add the sentence |
+| A number with no condition | The claim is not falsifiable | Name the condition |
 
 ## Output
 
 ```text
-[RSS writing-style] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS writing] ready / revise
+[Claim a reader could reject] <one line or missing>
+[Repeated passages] <list or none>
+[Demo paper states a result] yes/no/not a demo
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- Any required section the year's template adds.
+- https://roboticsconference.org/information/authorinfo

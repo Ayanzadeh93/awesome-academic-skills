@@ -1,37 +1,41 @@
 ---
 name: vis-writing-style
-description: Use when revising sentences for a IEEE VIS reviewer. Does not check the PDF page count.
+description: Use when revising IEEE VIS prose. Puts the encoding and the reading task on the first page, and refuses a model paper with a chart added at the end. Does not count pages.
 ---
 
-# IEEE VIS: writing style
+# IEEE VIS writing style
 
-Lead with the claim this venue reviews. The claim is that a visual encoding helps a person see something. A model with a chart in the appendix is not a VIS paper. Name the task the reader can do with the picture.
+Use this on the sentences. The 9+2 page count is `vis-submission`.
 
-Do not open with a history of the field. A number in the prose needs a table or a stated source.
+## What the first page has to do
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Name the encoding and the task. A reader who stops there should know what a person can see that they could not see before. "We present a novel visualization system" is not a task.
 
-- https://ieeevis.org/
-- https://ieeevis.org/
+Say who tried it, or that nobody has. Do not imply a user study you did not run.
+
+The 2026 guidelines say poor language that precludes effective communication is a desk-reject reason. That means a reader cannot find the claim, not that the prose must be ornate. Short sentences. One claim. The teaser figure should be the encoding, not a pipeline diagram of every module.
+
+Guidelines: https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to CHI or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The task appears only in the evaluation | Reviewers do not know what the picture is for | Move it to the first page |
+| A user study implied by "participants preferred" with no study | The claim is larger than the evidence | Delete it or describe the sessions |
+| The teaser is a system diagram and the encoding is on page six | The paper hides the contribution | Move the picture |
+| Prose a careful reader cannot parse | The 2026 page allows a desk reject for that | Rewrite the claim in one sentence, then the rest |
 
 ## Output
 
 ```text
-[IEEE VIS writing-style] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[VIS writing] ready / revise
+[Encoding] <one line or missing>
+[Task] <one line or missing>
+[Study language] accurate / overclaimed
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
-- Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
-- VIS short papers and posters are separate calls. Confirm which one you are writing.
+- Any required section in the current VGTC template.
+- https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines

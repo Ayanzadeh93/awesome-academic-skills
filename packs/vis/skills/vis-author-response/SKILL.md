@@ -1,37 +1,45 @@
 ---
 name: vis-author-response
-description: Use when writing the IEEE VIS author response or revision. Stays inside the live limit and does not add a new claim.
+description: Use when IEEE VIS has opened a response or a revision. Answers challenges to the encoding with evidence already in the paper. Does not add a study or assume a one-page CVPR rebuttal.
 ---
 
-# IEEE VIS: author response
+# IEEE VIS author response
 
-Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
+Use this after `vis-review-process`. If the mail does not open a response, do not write one.
 
-Put the evidence in the response. Stay anonymous. Do not add a contribution the submitted paper did not make.
+No length is stored. Read the mail. https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What goes in the response
 
-- https://ieeevis.org/
-- https://ieeevis.org/
+For each comment that can change the decision:
+
+1. The reviewer and the point.
+2. The figure or the session you already have.
+3. Where it is in the 9 content pages.
+4. The camera-ready change, if it is only a clarification.
+
+Do not add a user study. Do not switch blind mode in an attachment. Do not put a new result in a response figure that the paper does not contain.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to CHI or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A participant count you did not run | Fabricated evidence | Omit it |
+| A CVPR one-page PDF when the form is different | Wrong artifact | Follow the mail |
+| Over the posted limit | The response may be unread | Cut to the encoding challenges |
+| Identifying text in a double-blind response | Anonymity break | Remove it |
 
 ## Output
 
 ```text
-[IEEE VIS author-response] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[VIS response] phase exists: yes/no
+[Within the posted limit] yes/no/unchecked
+[Answered] <ids>
+[New studies] none
+[Camera-ready edits] <list>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
-- Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
-- VIS short papers and posters are separate calls. Confirm which one you are writing.
+- The mail's length, deadline, and timezone.
+- Whether a revised PDF is allowed.

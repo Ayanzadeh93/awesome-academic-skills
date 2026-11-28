@@ -1,37 +1,39 @@
 ---
 name: rss-supplementary
-description: Use when splitting a RSS paper from extra material reviewers may skip.
+description: Use when an RSS paper points at a demo, a website, or an extra file. Keeps the falsifiable claim in the PDF. Does not let the supplement carry the only result.
 ---
 
-# RSS: supplementary
+# RSS supplementary
 
-The main file has to defend the claim if the extra file is never opened.
+The PDF has to state the claim if the reviewer never opens the extra material. The author page says a demo paper may be shorter because the demo is the evidence. Shorter is not the same as empty. https://roboticsconference.org/information/authorinfo
 
-Stored length note: The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
+## What stays in the paper
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+- The falsifiable sentence.
+- What the reviewer would see in the demo.
+- The result, even if the full logs are extra.
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+If the review is anonymous, the website and the video follow the same rule as the PDF. No lab name, no faces that identify the authors, no public repository URL unless the call allows it.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The only statement of the result is a URL | The PDF is not a paper | Move the sentence into the PDF |
+| An anonymous-year link to a named lab | Identity leak | Remove it until camera-ready |
+| A demo that does not match the claim | Reviewers will notice | Change the claim or the demo |
+| Extra pages used to repeat the method | The length is not necessary | Cut them. RSS has no cap, and still objects to repetition |
 
 ## Output
 
 ```text
-[RSS supplementary] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS supplement] PDF states the claim: yes/no
+[Demo] none / matches the claim / blocked
+[Identity in the extra files] clean / hits / not anonymous this year
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- What demo files the form accepts.
+- The anonymity rule for links.
+- https://roboticsconference.org/information/authorinfo

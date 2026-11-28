@@ -1,37 +1,46 @@
 ---
 name: iros-author-response
-description: Use when writing the IROS author response or revision. Stays inside the live limit and does not add a new claim.
+description: Use when IROS has opened an author response. Answers only the points that can change the decision, inside the posted limit, with evidence already in hand. Does not start a new experiment.
 ---
 
-# IROS: author response
+# IROS author response
 
-Read the current IEEE RAS review instructions. Do not assume a CVPR one-page PDF.
+Use this after `iros-review-process` has ranked the comments. If the live call has no response phase, do not write one.
 
-Put the evidence in the response. Stay anonymous. Do not add a contribution the submitted paper did not make.
+No length is stored here. The CVPR one-page PDF is not the IROS rule. Read the instructions for that year before the first sentence. https://2026.ieee-iros.org/contribute/call-for-papers/
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What goes in the response
 
-- https://2026.ieee-iros.org/contribute/call-for-papers/
-- https://2026.ieee-iros.org/contribute/call-for-papers/
+For each comment that can change the decision:
+
+1. The reviewer and the comment.
+2. The evidence you already have: a trial count, a simulator version, a table cell.
+3. Where it is in the paper, or that it is a clarification and not a new run.
+4. The camera-ready edit you will make.
+
+A promise to run the robot later is not evidence. Stay anonymous. No lab name and no public URL.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Over the posted length | The response may be unread | Cut to the decision-changing points |
+| A new success rate you have not run | Fabricated evidence | Use `iros-reproducibility` or omit it |
+| A CVPR-shaped one-page file when the form is a text box | The upload is the wrong artifact | Follow the form |
+| Identity in a new figure | Anonymity break | Rebuild it |
 
 ## Output
 
 ```text
-[IROS author-response] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[IROS response] phase exists: yes/no
+[Within the posted limit] yes/no/limit unchecked
+[Answered] <ids>
+[New numbers] <each one, and the log it came from>
+[Camera-ready edits] <list>
 ```
 
 ## Reverify each cycle
 
-- IROS 2026 call: up to 8 pages, US letter, and the count includes references and appendices. There is no paid extra page. This replaced the old 6+2 model.
-- Read the current IEEE RAS review instructions. Do not assume a CVPR one-page PDF.
-- Confirm the official poster or session format. Do not copy a board size from another conference.
+- Whether the phase exists.
+- Length, figures, and whether the PDF may change.
+- The deadline and the timezone.

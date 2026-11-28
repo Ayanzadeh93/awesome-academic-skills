@@ -1,37 +1,39 @@
 ---
 name: iros-oral
-description: Use when cutting an accepted IROS paper into the assigned talk slot.
+description: Use when turning an accepted IROS paper into the assigned talk. Confirms the slot, states the robot and one result, and does not play an uncleared video. Does not design a poster.
 ---
 
-# IROS: oral
+# IROS oral
 
-Confirm the minutes. One claim, one figure, one result. Numbers come from the accepted paper.
+Use this after the session type is known. Confirm the minutes on the presenter page. The 2026 call asked authors to indicate an oral-format preference by 30 June 2026. That is a preference, not the slot length.
 
-Confirm the official poster or session format. Do not copy a board size from another conference.
+Plan about one content slide per minute after the title. The sentence the room should repeat is what the robot did, not the algorithm name.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Show the platform, the task, the one result, and the failure if the slot allows it. Numbers come from the camera-ready paper. If the result was simulation, say so out loud.
 
-- https://2026.ieee-iros.org/contribute/call-for-papers/
-- https://2026.ieee-iros.org/contribute/call-for-papers/
+A video clip has to be the one you already cleared. Do not play a lab tour.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Slides past the slot | The result is never shown | Cut to platform, task, one result |
+| A number that is not in the paper | The talk and the proceedings disagree | Use the camera-ready cell |
+| Simulation described as a field run | The talk overclaims | Say the simulator |
+| An uncleared clip | Do not play it | Use a figure from the paper |
 
 ## Output
 
 ```text
-[IROS oral] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[IROS oral] <minutes> confirmed: yes/no
+[Claim spoken] <one line>
+[Setting said aloud] robot / simulation
+[Slides] <count>
+[Video] none / cleared / blocked
 ```
 
 ## Reverify each cycle
 
-- IROS 2026 call: up to 8 pages, US letter, and the count includes references and appendices. There is no paid extra page. This replaced the old 6+2 model.
-- Read the current IEEE RAS review instructions. Do not assume a CVPR one-page PDF.
-- Confirm the official poster or session format. Do not copy a board size from another conference.
+- Slot length, and whether questions are inside the clock.
+- Slide format and the upload deadline.
+- The oral-format mail. It can differ from the 2026 preference date.

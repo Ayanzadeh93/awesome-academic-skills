@@ -1,5 +1,11 @@
 # vis-related-work
 
-Use when drafting related work for IEEE VIS. Keeps CHI, EuroVis, and a graphics conference if the claim is rendering rather than how a person reads the picture and third-person self-citation.
+Use when writing IEEE VIS related work. Covers VIS, EuroVis, and CHI visualization papers, and keeps self-citations readable under whichever blind mode you chose. Does not survey all of computer graphics.
 
-Copy this folder so `SKILL.md` is inside `~/.claude/skills/vis-related-work/`, `~/.agents/skills/vis-related-work/`, or `~/.gemini/config/skills/vis-related-work/`.
+Copy this folder so `SKILL.md` is directly inside it.
+
+| Agent | Every project |
+|---|---|
+| Claude Code | `~/.claude/skills/vis-related-work/` |
+| Codex | `~/.agents/skills/vis-related-work/` |
+| Antigravity | `~/.gemini/config/skills/vis-related-work/` |

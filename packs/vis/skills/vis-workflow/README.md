@@ -1,5 +1,11 @@
 # vis-workflow
 
-Use when ordering a IEEE VIS paper from a frozen claim to the upload. Does not write the sections.
+Use when ordering an IEEE VIS full paper from a frozen encoding claim through the VGTC template and a possible desk reject. Does not write the sections.
 
-Copy this folder so `SKILL.md` is inside `~/.claude/skills/vis-workflow/`, `~/.agents/skills/vis-workflow/`, or `~/.gemini/config/skills/vis-workflow/`.
+Copy this folder so `SKILL.md` is directly inside it.
+
+| Agent | Every project |
+|---|---|
+| Claude Code | `~/.claude/skills/vis-workflow/` |
+| Codex | `~/.agents/skills/vis-workflow/` |
+| Antigravity | `~/.gemini/config/skills/vis-workflow/` |

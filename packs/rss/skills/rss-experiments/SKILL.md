@@ -1,37 +1,42 @@
 ---
 name: rss-experiments
-description: Use when choosing the evidence for a RSS claim. Does not fill the submission form.
+description: Use when choosing RSS evidence for one falsifiable robotics claim. Covers what would disprove the claim, the comparison, and what a demo paper still has to show. Does not write the PDF.
 ---
 
-# RSS: experiments
+# RSS experiments
 
-One scientific claim, the evidence, and what would falsify it. A demo paper can point at the demo, and the paper still has to state the claim.
+Use this to decide the evidence. The command belongs to `rss-reproducibility`.
 
-A number needs a run. Do not type a cell from memory.
+## The evidence the claim needs
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+1. The observation that would falsify the claim, and whether you ran it.
+2. The platform: robot, or simulator name and version.
+3. One comparison that answers the same question.
+4. The number or the qualitative result the abstract states.
+5. For a demo paper: what the reviewer can experience, and the sentence in the PDF that states what that experience shows.
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+Do not invent a trial. A single demonstration is a demonstration. Do not call it a statistical result.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| No observation that could falsify the claim | The paper is a demo tour | Write the test, or send it to a systems venue |
+| Simulator hidden | The result is overclaimed | Name it |
+| A demo website with no result in the PDF | Reviewers are not required to treat the website as the paper | State the result |
+| Unrun comparisons written as results | Fabricated evidence | Delete them |
 
 ## Output
 
 ```text
-[RSS experiments] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS evidence] sufficient / missing
+[Would falsify it] <one line>
+[Platform] <robot or simulator>
+[Comparison] <name or missing>
+[Demo-only] yes/no
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- What a demo submission must include besides the PDF.
+- https://roboticsconference.org/information/authorinfo
