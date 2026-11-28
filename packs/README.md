@@ -44,4 +44,13 @@ ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not
 | Computer graphics | SIGGRAPH | [packs/siggraph](siggraph/) | 14 |
 | Visualization | IEEE VIS | [packs/vis](vis/) | 14 |
 | Fairness and accountability | FAccT | [packs/facct](facct/) | 14 |
-
+| Artificial intelligence | AAAI | [packs/aaai](aaai/) | 14 |
+| Multimedia | ACM Multimedia | [packs/acmmm](acmmm/) | 14 |
+| Software engineering | ASE | [packs/ase](ase/) | 14 |
+| Computer systems | ASPLOS | [packs/asplos](asplos/) | 14 |
+| Formal verification | CAV | [packs/cav](cav/) | 14 |
+| Security | CCS | [packs/ccs](ccs/) | 14 |
+| Learning theory | COLT | [packs/colt](colt/) | 14 |
+| Cryptography | CRYPTO | [packs/crypto](crypto/) | 14 |
+| Design automation | DAC | [packs/dac](dac/) | 14 |
+| Economics and computation | EC | [packs/ec](ec/) | 14 |
