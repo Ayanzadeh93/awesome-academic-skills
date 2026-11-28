@@ -3,41 +3,69 @@ name: asplos-submission
 description: Use when auditing a ASPLOS PDF before upload. Checks the live call, the template, and anonymity. Does not write the paper.
 ---
 
-# ASPLOS: submission
+# ASPLOS submission
 
-The claim crosses architecture, languages, or operating systems. A pure theory proof belongs at a theory venue. A chip-only design-automation paper belongs at DAC. The submission has to be self-contained in the 11 pages.
+Run this on the built paper. Do not use it to choose the venue or to answer reviews.
 
-Format: The mandatory ASPLOS LaTeX template. Number the pages. Body font 10pt. Do not change the stated margins.
+Author instructions: https://www.asplos-conference.org/asplos2026/cfp/
+Template: https://www.asplos-conference.org/asplos2026/cfp/
 
-Length: ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
+ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text on US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside it. The paper must stand alone. Accepted papers and major revisions may use 2 more pages. ASPLOS 2027 has its own call. Confirm the year.
 
-Anonymity: Follow the anonymity rule on the ASPLOS call. Do not leave author names in the review PDF if that call requires anonymity.
+## Build from the kit
 
-Count pages in a viewer. A text extraction cannot see the cap.
+Use the mandatory ASPLOS LaTeX template. Number the pages. The 2026 call states a 1 inch top and bottom margin, 0.75 inch side margins, 10pt body, and figure fonts at least 8pt. Do not change them.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What this call adds
 
-- https://www.asplos-conference.org/asplos2026/cfp/
-- https://www.asplos-conference.org/asplos2026/cfp/
+Reviewers are not required to read the appendix or an external artifact. If the result is only there, it is not in the paper. The 2026 process included major revisions that may use the longer page limit. Do not start a revision until you are invited.
 
-## Failure table
+## Anonymity
+
+Follow the anonymity rule on the current ASPLOS call. Remove names and identifying repository URLs from the review PDF if that call requires anonymity.
+
+## Mechanical sweep
+
+Run this from the paper directory. `paper.pdf` is the file you will upload. Hits are blockers except where a note says otherwise. Line numbers from `pdftotext` are extracted-text lines, not PDF page numbers. Count pages in a viewer. A text extraction cannot see the page cap.
+
+```bash
+pdftotext -q paper.pdf - | awk 'END { print NR " text-lines" }'
+pdftotext -q paper.pdf - | grep -nEi \
+  'github\.com|gitlab\.com|huggingface\.co|drive\.google|dropbox\.com|acknowledg|our (prior|previous) (work|paper)' \
+  || true
+pdfinfo paper.pdf | grep -E '^Author:' || true
+grep -RIn --include='*.tex' --include='*.sty' -E \
+  '\\(setlength|addtolength)\{ *\\(textheight|textwidth|columnsep|oddsidemargin)|\\enlargethispage' \
+  . || true
+```
+
+On a track that is not anonymous, an author name in the PDF is required, not a hit. Read `asplos-topic-selection` for the category before you treat a name as a leak.
+
+## Desk-reject table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ISCA | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASPLOS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Over the current page cap, or the wrong track's cap | Rejected without review when the call says so | Cut. Do not change margins |
+| Template or margins modified | Rejected without review when the call says so | Rebuild from a clean kit |
+| Identity in an anonymous review PDF, the Author metadata, or a supplement | Anonymity failure | Strip it and re-export |
+| A required checklist, statement, or submission number missing | Incomplete submission | Add the item this year's form names |
+| Abstract changed substantially after the abstract deadline, where the call forbids it | Rejection without review when the call says so | Restore the submitted abstract |
 
 ## Output
 
 ```text
-[ASPLOS submission] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASPLOS submission] yes/no
+[Pages] <count> against <the cap you opened>
+[Style file] unmodified / patched
+[Sweep] clean / hits
+[Required extra] checklist, statement, number, or none
+[Fix queue] <ordered blockers>
 ```
 
 ## Reverify each cycle
 
-- ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
-- ASPLOS 2026 used a revise process. A revision may use the longer camera-ready length. Read the current call before treating that as this year's rule.
-- ASPLOS 2026 posted separate poster instructions. Open those. Do not reuse another conference's board.
+- The page cap for the track you are actually submitting to.
+- Whether references, appendices, and ethical statements count.
+- Anonymity rules for links and self-citation.
+- A separate checklist, data-availability statement, or submission-number step.
+- Author-addition and submission-count limits.

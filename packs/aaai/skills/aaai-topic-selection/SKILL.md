@@ -1,39 +1,49 @@
 ---
 name: aaai-topic-selection
-description: Use when deciding whether a paper belongs at AAAI rather than IJCAI, NeurIPS, and ICML. Tests the claim against what AAAI reviews. Does not audit the PDF.
+description: Use when deciding whether a paper belongs at AAAI rather than IJCAI, NeurIPS, or ICML. Tests the claim against what AAAI reviews. Does not audit the PDF or write a response.
 ---
 
-# AAAI: topic selection
+# AAAI topic selection
 
-Use this before a draft exists. The PDF audit is `aaai-submission`.
+Use this before a draft exists. Do not audit page limits, write a response, or lay out a poster here.
 
-An AI claim: a method, a result, or a system that an AAAI reviewer can judge. AAAI-27 limits an author to 10 technical-track submissions combined, excluding the AI Alignment and AI for Social Impact tracks. Authors may not be added after submission. A reproducibility checklist from the kit is uploaded separately.
+Open the current call before treating the notes below as final: https://aaai.org/conference/aaai/aaai-27/submission-instructions/
 
-If the claim fails, name the other venue and stop.
+## The claim test
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Write the contribution as one sentence a general AI reviewer can judge: a method, a result, or a system. A vision-only detector with no broader AI question belongs at CVPR. A learning-theory proof with no algorithmic claim belongs at COLT.
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-
-## Failure table
+## Where it goes instead
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A detector or a vision benchmark is the whole claim | CVPR, ICCV, or ECCV | AAAI will read it as an application of a known model |
+| The paper is a theorem about learnability | COLT | The experiment is not the contribution |
+| The paper is a multimedia system evaluated on video quality | ACM Multimedia | The AI question is missing |
+| You already have 10 AAAI-27 technical-track submissions | Drop one | The instructions limit an author to 10, excluding AI Alignment and AI for Social Impact |
+
+## Desk-reject and early-reject risks
+
+This stage cannot reject a PDF. These are the decisions that waste a cycle.
+
+| Finding | Result | Fix |
+|---|---|---|
+| A detector or a vision benchmark is the whole claim | Reviewers have no AAAI question | AAAI will read it as an application of a known model |
+| The same paper is planned for two archival venues in one window | Administrative rejection if the call forbids it | Pick one. Read the current dual-submission rule |
+| The claim needs a page budget this skill does not store | You will format the wrong file | Open the call, then use `aaai-submission` |
 
 ## Output
 
 ```text
-[AAAI topic-selection] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI topic] submit / move / rewrite
+[Claim] <one sentence>
+[Better venue] <name or AAAI>
+[Do not submit because] <one line or none>
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- The current subject areas and what they exclude.
+- Whether IJCAI, NeurIPS, or ICML is the better desk for this claim.
+- The dual-submission rule on the current call.
+- The track or category list, if this venue has more than one.

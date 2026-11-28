@@ -1,37 +1,42 @@
 ---
 name: asplos-related-work
-description: Use when writing ASPLOS related work. Keeps ISCA, OSDI, and PLDI and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
+description: Use when writing ASPLOS related work. Keeps the closest papers and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
 ---
 
-# ASPLOS: related work
+# ASPLOS related work
 
-Search ASPLOS, then ISCA, OSDI, and PLDI. Keep a paper only if you can say what it does not do.
+Use this for the related-work section. Do not use it to pick the venue or to hide an author name in the PDF metadata.
 
-While the copy is anonymous, cite the authors' own papers in the third person. Do not replace the bibliography with Anonymous unless the call says to. Use the shared literature skill for the reading list.
+Search ASPLOS, then ISCA, OSDI, and PLDI. Cite your own work in the third person while the copy is anonymous. Say what the prior system does not do.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What to keep
 
-- https://www.asplos-conference.org/asplos2026/cfp/
-- https://www.asplos-conference.org/asplos2026/cfp/
+1. Search this venue first, then the siblings named above.
+2. Keep a paper only if you can finish "they do not do X, and this paper does."
+3. Cite the authors' own papers in the third person while the review copy is anonymous.
+4. Do not replace the bibliography with the word Anonymous unless the current call says to.
 
-## Failure table
+Use the shared literature skill for the reading list. This skill decides what stays in a ASPLOS paper.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ISCA | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASPLOS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Our prior work, or a grant number, in the review copy | Identity leak if the call is anonymous | Rewrite in the third person and move the grant to camera-ready |
+| The closest paper is missing | Reviewers will name it | Add it and say what it does not do |
+| A bibliography anonymized by hand when the call does not ask for that | Broken citations | Restore the real citations |
+| Related work longer than the result | The paper is a survey | Cut to the papers that bound the claim |
 
 ## Output
 
 ```text
-[ASPLOS related-work] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASPLOS related work] <citation>
+[Gap sentence] <they do not X>
+[Self-cites in third person] yes/no
+[Removed] <count>
 ```
 
 ## Reverify each cycle
 
-- ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
-- ASPLOS 2026 used a revise process. A revision may use the longer camera-ready length. Read the current call before treating that as this year's rule.
-- ASPLOS 2026 posted separate poster instructions. Open those. Do not reuse another conference's board.
+- Whether this year's call wants a specific section title or a comparison table.
+- The self-citation rule on the current anonymity page.

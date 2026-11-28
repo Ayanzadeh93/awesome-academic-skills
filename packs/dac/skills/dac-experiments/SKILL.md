@@ -1,37 +1,42 @@
 ---
 name: dac-experiments
-description: Use when choosing evidence for one DAC claim. Does not fill the submission form.
+description: Use when choosing the evidence for one DAC claim. Does not fill the submission form or write the response.
 ---
 
-# DAC: experiments
+# DAC experiments
 
-The claim is about automating the design of hardware or electronic systems: synthesis, verification, physical design, or a design method. A microarchitecture result belongs at ISCA, MICRO, or HPCA.
+Use this to decide what goes in the main paper. Reproduction details belong to `dac-reproducibility`. Extra proofs and grids belong to `dac-supplementary`.
 
-One baseline or one prior theorem that answers the same question. A number or a proof step needs a source. Do not type a result from memory.
+Evidence is a comparison against a named flow on a named benchmark: area, timing, power, or the verification metric the claim uses. One ablation of the pass you claim. One design where it fails. A number needs a run.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stored length, so you know what "main paper" means: No DAC page limit is stored. Open the current author guidelines before you count pages. Do not reuse an ICCAD or DATE cap.
 
-- https://www.dac.com/
-- https://www.dac.com/
+## What the main file has to contain
 
-## Failure table
+1. The result named in the claim, not a pointer to an appendix.
+2. The comparison, the theorem, or the attack the reviewer needs in order to believe that result.
+3. One place the result fails, or one assumption the result needs. Hide neither.
+4. Nothing that does not serve that claim. A second project does not fit the page cap.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICCAD | The paper is in the wrong format | Rebuild from the call above |
-| A claim DAC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The only winning benchmark is in a supplement | The paper does not contain the result | Move it or narrow the claim |
+| Baseline is a different node or a different library | The comparison is not matched | Rematch or relabel |
+| A microarchitecture speedup with no design-automation claim | Wrong venue | Move to ISCA or ASPLOS |
+| Page count taken from ICCAD | Wrong cap | Read the DAC guidelines |
 
 ## Output
 
 ```text
-[DAC experiments] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[DAC experiments] yes/no
+[Evidence in the main pages] <theorem, table, or missing>
+[What a skipped appendix would lose] <one line>
+[Numbers with no source] <list or none>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current DAC author guidelines before counting pages.
-- Read the current DAC response rule. Do not import a conference rebuttal from another hardware venue.
-- DAC has a designer and poster track in many years. Confirm this year's track before you choose a board.
+- Whether the current call requires a checklist, a data-availability statement, or a specific baseline.
+- Metric or theorem definitions from the source you cite, not from memory.

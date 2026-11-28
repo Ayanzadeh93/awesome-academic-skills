@@ -3,35 +3,47 @@ name: ec-camera-ready
 description: Use after acceptance at EC to restore names and apply only the edits the response promised. Does not add a result.
 ---
 
-# EC: camera ready
+# EC camera-ready
 
-Add a page only if this year's instructions give one. Rebuild from an unmodified template. Restore names.
+Use this only after acceptance. The response belongs to `ec-author-response`. The talk and the poster are separate skills.
 
-Stored note: EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
+The review appendix is not published. Move any proof you need into the published pages, within the current camera-ready cap. No extra page is stored here. Restore author names as the camera-ready instructions require. The submission number is not a substitute for authors in the final PDF.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Start from the current instructions: https://ec26.sigecom.org/call-for-contributions-acm/papers/
 
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
+## The version that will be published
 
-## Failure table
+1. Restore author names and affiliations if the review copy removed them.
+2. Add acknowledgements and grant numbers only in this version.
+3. Apply the edits the response promised. Do not add a method, a theorem, or an attack.
+4. Add a page only if this year's instructions give one.
+5. Replace anonymous links with the public ones you are actually releasing.
+6. Complete the copyright or open-access step the instructions name. No form name is invented here.
+7. Diff the final PDF against the submitted PDF. List every change.
+
+Rebuild from an unmodified template.
+
+## Desk-reject and publication risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from WINE | The paper is in the wrong format | Rebuild from the call above |
-| A claim EC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Published PDF still has only a submission number | The authors are missing | Follow the camera-ready format |
+| A theorem that lived only in the review appendix disappeared | The published paper lost the proof | Put the needed argument in the body or narrow the claim |
+| Body over the current camera-ready cap | The upload fails | Cut |
 
 ## Output
 
 ```text
-[EC camera-ready] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[EC camera-ready] yes/no
+[Names restored] yes/no
+[Extra page] not allowed / allowed and used / unknown
+[Promised edits] <done or missing>
+[Publisher step still open] <form or none>
 ```
 
 ## Reverify each cycle
 
-- EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
-- EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
-- EC has workshops and posters in some years. Confirm the track. The 18-page rule is for the papers track.
+- Whether camera-ready adds pages, and for which track.
+- The deadline, the timezone, and the upload site.
+- The required copyright or consent form.
+- The rule for adding authors after acceptance.

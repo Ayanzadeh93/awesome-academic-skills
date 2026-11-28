@@ -1,37 +1,42 @@
 ---
 name: ec-supplementary
-description: Use when splitting a EC paper from an appendix reviewers may skip. The main file has to carry the claim.
+description: Use when splitting a EC paper from material reviewers may skip. The main file has to carry the claim. Does not raise the page cap.
 ---
 
-# EC: supplementary
+# EC supplementary material
 
-The main file has to defend the claim if the extra file is never opened.
+Use this to decide what leaves the main file. Do not use it to hide a weak result.
 
-Stored length note: EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
+The appendix is for review only in the 2026 snapshot. Do not put the only statement of the theorem there.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stored rule: EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it. EC 2026 is a snapshot. Confirm the next year's call.
 
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
+## How to split
 
-## Failure table
+1. List every theorem, table, and attack in the draft.
+2. Mark the ones the claim sentence needs. Those stay in the main file.
+3. Mark the ones a reviewer can skip. Those may move, if the call allows an appendix.
+4. If the call says the appendix is not published, treat it as review-only. Do not leave the only proof there.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from WINE | The paper is in the wrong format | Rebuild from the call above |
-| A claim EC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The claim's theorem, attack, or table exists only in the extra file | Reviewers can miss the contribution | Move it into the main file or narrow the claim |
+| The extra file is used to dodge the page cap | Over length in substance | Cut the main file honestly |
+| An appendix the call says is not published, holding the only proof | The published paper will not contain it | Move the needed argument before camera-ready |
+| A link that adds results the PDF does not contain | The paper is not self-contained | Put the result in the PDF or delete the claim |
 
 ## Output
 
 ```text
-[EC supplementary] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[EC supplementary] yes/no
+[Moved into the main file] <list>
+[Left in the extra file] <list>
 ```
 
 ## Reverify each cycle
 
-- EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
-- EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
-- EC has workshops and posters in some years. Confirm the track. The 18-page rule is for the papers track.
+- Whether appendices count toward the page limit this year.
+- Whether reviewers are told they may skip them.
+- Whether the appendix is published.

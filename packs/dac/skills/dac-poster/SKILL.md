@@ -3,35 +3,39 @@ name: dac-poster
 description: Use when DAC assigns a poster. Confirms the board before choosing a size. Does not build the talk.
 ---
 
-# DAC: poster
+# DAC poster
 
-DAC has a designer and poster track in many years. Confirm this year's track before you choose a board.
+Use this only if the program gives you a poster. Do not use it for the talk.
 
-If it is a poster: claim, problem, method, result, follow-up. Do not paste the paper PDF onto a board.
+DAC has had designer and poster tracks. Confirm this year's track. No board size is stored. Do not print the paper PDF onto a board.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## If the program gives you a poster
 
-- https://www.dac.com/
-- https://www.dac.com/
+Stop if it does not. Do not invent a board.
 
-## Failure table
+1. Read the board size. Portrait and landscape are different files.
+2. Five blocks: claim, problem, method or theorem, result, follow-up.
+3. The result is the one in the camera-ready paper. Not a new number.
+4. A QR code, if you use one, points at a page you will leave up. No author URL was allowed in the review PDF just because the poster is public.
+
+## Risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICCAD | The paper is in the wrong format | Rebuild from the call above |
-| A claim DAC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| No board size on the current page | You will print the wrong file | Wait for the instructions |
+| The paper's pages tiled onto the board | Unreadable | Rewrite as five blocks |
+| A result that is not in the camera-ready paper | You are presenting work that was not accepted | Remove it |
 
 ## Output
 
 ```text
-[DAC poster] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[DAC poster] yes/no
+[Board size] <size or not posted>
+[Blocks] claim, problem, method, result, follow-up
+[Not in the paper] none
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current DAC author guidelines before counting pages.
-- Read the current DAC response rule. Do not import a conference rebuttal from another hardware venue.
-- DAC has a designer and poster track in many years. Confirm this year's track before you choose a board.
+- Whether this year has a poster for your track.
+- The board size and the orientation.

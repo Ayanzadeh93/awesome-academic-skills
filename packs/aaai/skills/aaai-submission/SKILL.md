@@ -3,41 +3,69 @@ name: aaai-submission
 description: Use when auditing a AAAI PDF before upload. Checks the live call, the template, and anonymity. Does not write the paper.
 ---
 
-# AAAI: submission
+# AAAI submission
 
-An AI claim: a method, a result, or a system that an AAAI reviewer can judge. AAAI-27 limits an author to 10 technical-track submissions combined, excluding the AI Alignment and AI for Social Impact tracks. Authors may not be added after submission. A reproducibility checklist from the kit is uploaded separately.
+Run this on the built paper. Do not use it to choose the venue or to answer reviews.
 
-Format: The AAAI-27 author kit, two-column camera-ready style, Type 1 or TrueType fonts. The submission option of the style file hides names.
+Author instructions: https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+Template: https://aaai.org/conference/aaai/aaai-27/submission-instructions/
 
-Length: AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
+AAAI-27 snapshot: the main PDF may have up to 9 pages. Pages 8 and 9 are only for references, so the content cap is 7 pages, including figures, tables, and any ethical statement. US Letter, two columns, the AAAI author kit. Confirm this on the current instructions before you count.
 
-Anonymity: Double-anonymous. Remove author and affiliation information. Omit acknowledgements. The OpenReview abstract must not change substantially after the abstract deadline. The chairs may reject without review if it does.
+## Build from the kit
 
-Count pages in a viewer. A text extraction cannot see the cap.
+Use the AAAI-27 kit. The submission example loads the style with the submission option so names stay off the page. Do not edit margins or fonts to recover a line. PDF only is required for review. Source files are required only if the paper is accepted.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What this call adds
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+Complete the reproducibility checklist in the kit and upload it in the form field, not as a substitute for the paper. The checklist is separate from the 7 content pages. Do not change the abstract substantially between the abstract deadline and the paper deadline. The chairs may reject without review if you do. Authors may not be added after submission.
 
-## Failure table
+## Anonymity
+
+Double-anonymous. Remove author and affiliation lines. Omit acknowledgements. An identifying grant or a public repository URL is the same leak.
+
+## Mechanical sweep
+
+Run this from the paper directory. `paper.pdf` is the file you will upload. Hits are blockers except where a note says otherwise. Line numbers from `pdftotext` are extracted-text lines, not PDF page numbers. Count pages in a viewer. A text extraction cannot see the page cap.
+
+```bash
+pdftotext -q paper.pdf - | awk 'END { print NR " text-lines" }'
+pdftotext -q paper.pdf - | grep -nEi \
+  'github\.com|gitlab\.com|huggingface\.co|drive\.google|dropbox\.com|acknowledg|our (prior|previous) (work|paper)' \
+  || true
+pdfinfo paper.pdf | grep -E '^Author:' || true
+grep -RIn --include='*.tex' --include='*.sty' -E \
+  '\\(setlength|addtolength)\{ *\\(textheight|textwidth|columnsep|oddsidemargin)|\\enlargethispage' \
+  . || true
+```
+
+On a track that is not anonymous, an author name in the PDF is required, not a hit. Read `aaai-topic-selection` for the category before you treat a name as a leak.
+
+## Desk-reject table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Over the current page cap, or the wrong track's cap | Rejected without review when the call says so | Cut. Do not change margins |
+| Template or margins modified | Rejected without review when the call says so | Rebuild from a clean kit |
+| Identity in an anonymous review PDF, the Author metadata, or a supplement | Anonymity failure | Strip it and re-export |
+| A required checklist, statement, or submission number missing | Incomplete submission | Add the item this year's form names |
+| Abstract changed substantially after the abstract deadline, where the call forbids it | Rejection without review when the call says so | Restore the submitted abstract |
 
 ## Output
 
 ```text
-[AAAI submission] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI submission] yes/no
+[Pages] <count> against <the cap you opened>
+[Style file] unmodified / patched
+[Sweep] clean / hits
+[Required extra] checklist, statement, number, or none
+[Fix queue] <ordered blockers>
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- The page cap for the track you are actually submitting to.
+- Whether references, appendices, and ethical statements count.
+- Anonymity rules for links and self-citation.
+- A separate checklist, data-availability statement, or submission-number step.
+- Author-addition and submission-count limits.

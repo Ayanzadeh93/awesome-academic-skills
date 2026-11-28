@@ -1,35 +1,48 @@
 ---
 name: aaai-reproducibility
-description: Use when recording the split, proof, or command behind a AAAI result. Marks unrun work as planned.
+description: Use when recording the proof, split, or command behind a AAAI result. Marks anything not yet done as planned. Does not invent a number.
 ---
 
-# AAAI: reproducibility
+# AAAI reproducibility
 
-One ledger row for the result in the abstract: data or assumptions, metric or theorem, command or proof location, and what you will not release. Mark anything not yet done as planned.
+Use this to record how a result was produced. Do not use it to choose the venue.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+One row in a ledger for the number in the abstract: data, split, metric, command, and what you will not release. Copy the facts into the AAAI reproducibility checklist. Do not invent hardware.
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+## One row, then stop
 
-## Failure table
+1. Copy the result named in the abstract. If the abstract names two results, make two rows.
+2. Write the assumption, the data, or the machine. "Various benchmarks" is not a row.
+3. Point at the section or the command. A row without a location is a guess.
+4. Write what you will not release. A blank cell here becomes a false promise later.
+
+## The ledger
+
+One row for the result in the abstract:
+
+| Result | What it depends on | Where it lives | Not released |
+|---|---|---|---|
+| <theorem or number> | <assumption, data, or machine> | <proof section or command> | <what you will withhold> |
+
+If the row is a plan, write "planned." Do not fill it with a guess so the checklist looks finished.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A number in the PDF with no ledger row | The result cannot be defended | Add the row or delete the number |
+| The venue's checklist or data-availability statement disagrees with the ledger | The submission contradicts itself | Make them match |
+| A planned run described as finished | The paper reports work you did not do | Mark it planned or run it |
 
 ## Output
 
 ```text
-[AAAI reproducibility] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI reproducibility] <count>
+[Planned, not done] <list or none>
+[Checklist or statement] matches / missing / not required>
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- Whether a reproducibility checklist or a data-availability statement is mandatory this year.
+- What that form counts toward the page limit.

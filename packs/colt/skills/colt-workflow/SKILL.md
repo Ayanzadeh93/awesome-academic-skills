@@ -1,37 +1,49 @@
 ---
 name: colt-workflow
-description: Use when ordering a COLT paper from a frozen claim to the upload. Does not write the sections.
+description: Use when ordering a COLT paper from a frozen claim to the upload, any response the call offers, and camera-ready. Does not write those files.
 ---
 
-# COLT: workflow
+# COLT workflow
 
-Freeze the claim with `colt-topic-selection`. Then the evidence, related work, the submission audit, the response, and camera-ready.
+Use this to sequence the work. Hand off to the stage skill. Do not audit the PDF here.
 
-The claim is a theoretical result about learning. An empirical benchmark with no theorem is an ICML or NeurIPS paper. Experiments may support the theory. They do not replace the proof.
+Write the theorem into the 12 pages before you expand the appendix. The appendix is not the paper.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Dates move. Read the current call before you put a day on a calendar: https://learningtheory.org/colt2026/cfp.html
 
-- https://learningtheory.org/colt2026/cfp.html
-- https://learningtheory.org/colt2026/cfp.html
+## Order of work
 
-## Failure table
+1. Freeze one claim with `colt-topic-selection`.
+2. Lock the evidence with `colt-experiments` and the first page with `colt-writing-style`.
+3. Write related work with `colt-related-work` while the evidence list is still short.
+4. Split extra material with `colt-supplementary`. The main file has to stand alone.
+5. Run `colt-submission` while you can still rebuild the PDF. Not the last hour.
+6. After reviews, run `colt-author-response` only if this year has a response. Do not start a new paper.
+7. After acceptance, run `colt-camera-ready`, then `colt-oral` or `colt-poster` for the slot you were given.
+
+## What slips
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from NeurIPS | The paper is in the wrong format | Rebuild from the call above |
-| A claim COLT does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Evidence still changing at the deadline | The PDF and the abstract disagree | Freeze the claim and the main result earlier |
+| The result the claim needs is only in an appendix reviewers may skip | The paper does not contain the claim | Move it or narrow the claim |
+| Response week spent on a new idea | The response is a different paper | Answer only the comments that can change the decision |
+| Talk built from the PDF the night before | The slot expires mid-argument | Use the oral or poster skill when the session type is known |
+
+Missing the deadline is the failure that matters. Confirm whether this year's deadline is described as unmovable before you tell the user it is.
 
 ## Output
 
 ```text
-[COLT workflow] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[COLT workflow] <name>
+[Frozen claim] yes/no
+[Next skill] colt-<stage>
+[Unchecked] <the dates item you have not opened>
 ```
 
 ## Reverify each cycle
 
-- COLT 2026 call: the main body is limited to 12 PMLR-formatted pages, excluding references. References and appendices have no page limit. Proofs required for the claims must be in the submission. Reviewers judge the main body first, so the main 12 pages have to carry the argument.
-- No response length is stored. Read the current COLT instructions. Do not import a conference rebuttal from ICML.
-- COLT is a talk conference. Do not prepare a poster unless the program assigns one.
+- Abstract deadline versus paper deadline, if both exist.
+- Whether a checklist, a data-availability statement, or a submission number is a separate step.
+- The response window, and whether a response exists at all.
+- Camera-ready date and how the session type is announced.

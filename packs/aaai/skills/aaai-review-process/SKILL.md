@@ -3,35 +3,40 @@ name: aaai-review-process
 description: Use when reading AAAI reviews before any rewrite. Separates a factual error from a preference. Does not draft the response.
 ---
 
-# AAAI: review process
+# AAAI review process
 
-Separate a factual error, missing evidence, and a preference. A score without a reason does not get a new experiment.
+Use this on the reviews you received. The response belongs to `aaai-author-response`.
 
-Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
+Separate a factual error, missing evidence, and a preference. A low score with no reason does not get a new experiment. Do not add an author to answer a review.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## How to read a comment
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+Put each comment in one of three bins:
 
-## Failure table
+1. A factual error. The reviewer is wrong about a theorem, a number, or a citation. You can answer it with a pointer.
+2. Missing evidence. The claim needs a proof step, a baseline, or a threat model that is not in the main file.
+3. A preference. The reviewer wanted a different paper. You do not start that paper in the response.
+
+No AAAI response length is stored here. Open the current author-response instructions before you draft. Do not assume a one-page PDF. Stay anonymous. Do not add a contribution. Do not add an author.
+
+## Desk-reject and process risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| You answer a preference with a new contribution | The response is a different paper | Leave the preference out |
+| You prepare a response for a stage that already rejected the paper | Wasted work, and it will not be read | Read the decision you actually received |
+| A factual error you could have pointed at in the PDF | The reviewer may stay wrong | Cite the section |
 
 ## Output
 
 ```text
-[AAAI review-process] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI reviews] <ids>
+[Missing evidence] <ids>
+[Preference] <ids>
+[Response exists this year] yes/no/unknown
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- Whether this year has a response, a revision, or neither.
+- Early-reject stages, if the venue reviews in two rounds.

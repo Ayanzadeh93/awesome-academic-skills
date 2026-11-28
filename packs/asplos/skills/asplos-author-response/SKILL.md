@@ -1,37 +1,43 @@
 ---
 name: asplos-author-response
-description: Use when ASPLOS has opened an author response or revision. Stays inside the posted limit and does not add a new claim.
+description: Use when ASPLOS has opened an author response or a revision. Stays inside the posted limit and does not add a new claim.
 ---
 
-# ASPLOS: author response
+# ASPLOS author response
 
-ASPLOS 2026 used a revise process. A revision may use the longer camera-ready length. Read the current call before treating that as this year's rule.
+Use this after `asplos-review-process` has ranked the comments. Do not use it to design a new paper.
 
-Put the evidence you already have in the response. Stay anonymous if the paper was. Do not add a contribution the submitted paper did not make.
+ASPLOS 2026 used a revision process, not a one-page rebuttal copied from another conference. A revision may use 13 pages. Read the current call before you write one. Do not add a new mechanism.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Instructions: https://www.asplos-conference.org/asplos2026/cfp/
 
-- https://www.asplos-conference.org/asplos2026/cfp/
-- https://www.asplos-conference.org/asplos2026/cfp/
+## What goes in
 
-## Failure table
+Lead with the comments that can change the decision. For each one: the reviewer, the evidence you already have, where it is in the paper, and the camera-ready edit you will actually make. A promise to run something later is not evidence.
+
+Stay inside the posted length. If no length is posted, do not invent one. Stay anonymous when the paper was anonymous.
+
+## Desk-reject and "not reviewed" risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ISCA | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASPLOS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Revision adds a contribution that was not reviewed | The paper changed | Address the requested points only |
+| Revision still over 13 pages including figures | Over the stored revision cap | Cut |
+| External link added to hold a new graph | The paper is no longer self-contained | Put the graph in the PDF |
+| A number with no run or no proof | Unsupported evidence | Use the ledger in `asplos-reproducibility` or omit it |
 
 ## Output
 
 ```text
-[ASPLOS author-response] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASPLOS response] yes/no/no limit posted
+[Answered] <ids>
+[Left out] <ids>
+[New claims] none
+[Camera-ready edits promised] <list>
 ```
 
 ## Reverify each cycle
 
-- ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
-- ASPLOS 2026 used a revise process. A revision may use the longer camera-ready length. Read the current call before treating that as this year's rule.
-- ASPLOS 2026 posted separate poster instructions. Open those. Do not reuse another conference's board.
+- Whether a response exists, and its deadline and timezone.
+- The length, the template, and whether links are forbidden.
+- Whether the main PDF may change during the window.

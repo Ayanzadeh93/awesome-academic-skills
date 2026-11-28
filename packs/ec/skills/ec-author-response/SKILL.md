@@ -1,37 +1,43 @@
 ---
 name: ec-author-response
-description: Use when EC has opened an author response or revision. Stays inside the posted limit and does not add a new claim.
+description: Use when EC has opened an author response or a revision. Stays inside the posted limit and does not add a new claim.
 ---
 
-# EC: author response
+# EC author response
 
-EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
+Use this after `ec-review-process` has ranked the comments. Do not use it to design a new paper.
 
-Put the evidence you already have in the response. Stay anonymous if the paper was. Do not add a contribution the submitted paper did not make.
+No EC response length is stored. The 2026 call listed decisions but not a rebuttal format in the excerpt used here. Read the current instructions. Do not add a new mechanism.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Instructions: https://ec26.sigecom.org/call-for-contributions-acm/papers/
 
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
+## What goes in
 
-## Failure table
+Lead with the comments that can change the decision. For each one: the reviewer, the evidence you already have, where it is in the paper, and the camera-ready edit you will actually make. A promise to run something later is not evidence.
+
+Stay inside the posted length. If no length is posted, do not invent one. Stay anonymous when the paper was anonymous.
+
+## Desk-reject and "not reviewed" risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from WINE | The paper is in the wrong format | Rebuild from the call above |
-| A claim EC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A new mechanism in the response | Different paper | Delete it |
+| Author names on a response the call keeps anonymous | Anonymity break | Remove them |
+| A proof that exists only as a link | Reviewers may not open it | Put the argument in the response text |
+| A number with no run or no proof | Unsupported evidence | Use the ledger in `ec-reproducibility` or omit it |
 
 ## Output
 
 ```text
-[EC author-response] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[EC response] yes/no/no limit posted
+[Answered] <ids>
+[Left out] <ids>
+[New claims] none
+[Camera-ready edits promised] <list>
 ```
 
 ## Reverify each cycle
 
-- EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
-- EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
-- EC has workshops and posters in some years. Confirm the track. The 18-page rule is for the papers track.
+- Whether a response exists, and its deadline and timezone.
+- The length, the template, and whether links are forbidden.
+- Whether the main PDF may change during the window.

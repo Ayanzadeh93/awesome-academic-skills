@@ -1,37 +1,42 @@
 ---
 name: ccs-experiments
-description: Use when choosing evidence for one CCS claim. Does not fill the submission form.
+description: Use when choosing the evidence for one CCS claim. Does not fill the submission form or write the response.
 ---
 
-# CCS: experiments
+# CCS experiments
 
-The claim needs an adversary, a defense, a measurement of a real system, or a proof about security or privacy. A performance paper with no security claim belongs at a systems venue.
+Use this to decide what goes in the main paper. Reproduction details belong to `ccs-reproducibility`. Extra proofs and grids belong to `ccs-supplementary`.
 
-One baseline or one prior theorem that answers the same question. A number or a proof step needs a source. Do not type a result from memory.
+Evidence has to match the claim: an attack needs the target and the outcome, a defense needs the adversary it stops and the cost, a measurement needs the population and the dates, a proof needs the theorem in the main paper. A number needs a run or a cited source.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stored length, so you know what "main paper" means: No CCS page limit is stored. Open the current year's call before you count pages or tell anyone a paper is over length. Recent cycles have used the ACM sigconf template. Confirm that too. Do not import a USENIX Security or IEEE S&P cap.
 
-- https://www.sigsac.org/
-- https://www.acm.org/publications/proceedings-template
+## What the main file has to contain
 
-## Failure table
+1. The result named in the claim, not a pointer to an appendix.
+2. The comparison, the theorem, or the attack the reviewer needs in order to believe that result.
+3. One place the result fails, or one assumption the result needs. Hide neither.
+4. Nothing that does not serve that claim. A second project does not fit the page cap.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IEEE S&P | The paper is in the wrong format | Rebuild from the call above |
-| A claim CCS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Threat model only in the appendix | The paper does not state what it defends | Move it into the body |
+| Attack numbers with no target version | The result cannot be checked | Name the version you ran |
+| A CRYPTO-style proof with no system and no adversary model CCS asked for | Wrong venue or wrong claim | Move or rewrite |
+| Page count compared with another conference's cap | You may cut or pad the wrong file | Count against the current CCS call |
 
 ## Output
 
 ```text
-[CCS experiments] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CCS experiments] yes/no
+[Evidence in the main pages] <theorem, table, or missing>
+[What a skipped appendix would lose] <one line>
+[Numbers with no source] <list or none>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current ACM CCS call before counting pages.
-- Read the current CCS rebuttal instructions. Do not import a USENIX Security or CVPR rule.
-- Confirm the CCS poster or demo instructions. No board size is stored.
+- Whether the current call requires a checklist, a data-availability statement, or a specific baseline.
+- Metric or theorem definitions from the source you cite, not from memory.

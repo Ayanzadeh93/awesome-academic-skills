@@ -1,6 +1,6 @@
 # aaai-topic-selection
 
-Use when deciding whether a paper belongs at AAAI rather than IJCAI, NeurIPS, and ICML. Tests the claim against what AAAI reviews. Does not audit the PDF.
+Use when deciding whether a paper belongs at AAAI rather than IJCAI, NeurIPS, or ICML. Tests the claim against what AAAI reviews. Does not audit the PDF or write a response.
 
 | Agent | Path |
 |---|---|

@@ -1,6 +1,6 @@
 # ccs-related-work
 
-Use when writing CCS related work. Keeps IEEE S&P, USENIX Security, and NDSS and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
+Use when writing CCS related work. Keeps the closest papers and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
 
 | Agent | Path |
 |---|---|

@@ -1,6 +1,6 @@
 # acmmm-related-work
 
-Use when writing ACM Multimedia related work. Keeps CVPR, SIGGRAPH, and ICME and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
+Use when writing ACM Multimedia related work. Keeps the closest papers and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
 
 | Agent | Path |
 |---|---|

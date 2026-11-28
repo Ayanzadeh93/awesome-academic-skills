@@ -1,37 +1,42 @@
 ---
 name: asplos-experiments
-description: Use when choosing evidence for one ASPLOS claim. Does not fill the submission form.
+description: Use when choosing the evidence for one ASPLOS claim. Does not fill the submission form or write the response.
 ---
 
-# ASPLOS: experiments
+# ASPLOS experiments
 
-The claim crosses architecture, languages, or operating systems. A pure theory proof belongs at a theory venue. A chip-only design-automation paper belongs at DAC. The submission has to be self-contained in the 11 pages.
+Use this to decide what goes in the main paper. Reproduction details belong to `asplos-reproducibility`. Extra proofs and grids belong to `asplos-supplementary`.
 
-One baseline or one prior theorem that answers the same question. A number or a proof step needs a source. Do not type a result from memory.
+Evidence is a systems comparison: the same machines, the same workload, and a baseline configured the same way. Report the machine. One ablation of the mechanism you claim. One workload where it does not help. A speedup with no machine description is not a result.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stored length, so you know what "main paper" means: ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text on US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside it. The paper must stand alone. Accepted papers and major revisions may use 2 more pages. ASPLOS 2027 has its own call. Confirm the year.
 
-- https://www.asplos-conference.org/asplos2026/cfp/
-- https://www.asplos-conference.org/asplos2026/cfp/
+## What the main file has to contain
 
-## Failure table
+1. The result named in the claim, not a pointer to an appendix.
+2. The comparison, the theorem, or the attack the reviewer needs in order to believe that result.
+3. One place the result fails, or one assumption the result needs. Hide neither.
+4. Nothing that does not serve that claim. A second project does not fit the page cap.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ISCA | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASPLOS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The speedup is only in the appendix | The 11 pages do not contain the claim | Move it or cut the claim |
+| Baseline run on different hardware | The comparison is not matched | Rerun or relabel |
+| Figure text under 8pt | The 2026 template table rejects that | Redraw |
+| Page 12 of body text | Over the 11-page submission cap | Cut. The extra 2 pages are for accepted papers and major revisions |
 
 ## Output
 
 ```text
-[ASPLOS experiments] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASPLOS experiments] yes/no
+[Evidence in the main pages] <theorem, table, or missing>
+[What a skipped appendix would lose] <one line>
+[Numbers with no source] <list or none>
 ```
 
 ## Reverify each cycle
 
-- ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
-- ASPLOS 2026 used a revise process. A revision may use the longer camera-ready length. Read the current call before treating that as this year's rule.
-- ASPLOS 2026 posted separate poster instructions. Open those. Do not reuse another conference's board.
+- Whether the current call requires a checklist, a data-availability statement, or a specific baseline.
+- Metric or theorem definitions from the source you cite, not from memory.

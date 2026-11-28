@@ -3,35 +3,40 @@ name: dac-review-process
 description: Use when reading DAC reviews before any rewrite. Separates a factual error from a preference. Does not draft the response.
 ---
 
-# DAC: review process
+# DAC review process
 
-Separate a factual error, missing evidence, and a preference. A score without a reason does not get a new experiment.
+Use this on the reviews you received. The response belongs to `dac-author-response`.
 
-Read the current DAC response rule. Do not import a conference rebuttal from another hardware venue.
+A request for one more benchmark is not a request for a new algorithm. Do not spend the response on a new flow.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## How to read a comment
 
-- https://www.dac.com/
-- https://www.dac.com/
+Put each comment in one of three bins:
 
-## Failure table
+1. A factual error. The reviewer is wrong about a theorem, a number, or a citation. You can answer it with a pointer.
+2. Missing evidence. The claim needs a proof step, a baseline, or a threat model that is not in the main file.
+3. A preference. The reviewer wanted a different paper. You do not start that paper in the response.
+
+No DAC response length is stored. Read the current instructions. Do not add a new pass.
+
+## Desk-reject and process risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICCAD | The paper is in the wrong format | Rebuild from the call above |
-| A claim DAC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| You answer a preference with a new contribution | The response is a different paper | Leave the preference out |
+| You prepare a response for a stage that already rejected the paper | Wasted work, and it will not be read | Read the decision you actually received |
+| A factual error you could have pointed at in the PDF | The reviewer may stay wrong | Cite the section |
 
 ## Output
 
 ```text
-[DAC review-process] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[DAC reviews] <ids>
+[Missing evidence] <ids>
+[Preference] <ids>
+[Response exists this year] yes/no/unknown
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current DAC author guidelines before counting pages.
-- Read the current DAC response rule. Do not import a conference rebuttal from another hardware venue.
-- DAC has a designer and poster track in many years. Confirm this year's track before you choose a board.
+- Whether this year has a response, a revision, or neither.
+- Early-reject stages, if the venue reviews in two rounds.

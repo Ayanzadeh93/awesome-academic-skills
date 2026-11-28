@@ -3,35 +3,40 @@ name: cav-review-process
 description: Use when reading CAV reviews before any rewrite. Separates a factual error from a preference. Does not draft the response.
 ---
 
-# CAV: review process
+# CAV review process
 
-Separate a factual error, missing evidence, and a preference. A score without a reason does not get a new experiment.
+Use this on the reviews you received. The response belongs to `cav-author-response`.
 
-CAV 2026 listed an author response from 30 March to 2 April 2026. Confirm the year. It is not a CVPR one-page PDF.
+Two early reviews can end the process before a response exists. Do not prepare a rebuttal for a paper the first stage rejected. Read the reviews you actually received.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## How to read a comment
 
-- http://conferences.i-cav.org/2026/cfp/
-- http://conferences.i-cav.org/2026/cfp/
+Put each comment in one of three bins:
 
-## Failure table
+1. A factual error. The reviewer is wrong about a theorem, a number, or a citation. You can answer it with a pointer.
+2. Missing evidence. The claim needs a proof step, a baseline, or a threat model that is not in the main file.
+3. A preference. The reviewer wanted a different paper. You do not start that paper in the response.
+
+CAV 2026 listed an author response from 30 March to 2 April 2026. No page cap for that response is stored. Confirm the year. Do not invent a one-page limit. Do not add a new algorithm.
+
+## Desk-reject and process risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from TACAS | The paper is in the wrong format | Rebuild from the call above |
-| A claim CAV does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| You answer a preference with a new contribution | The response is a different paper | Leave the preference out |
+| You prepare a response for a stage that already rejected the paper | Wasted work, and it will not be read | Read the decision you actually received |
+| A factual error you could have pointed at in the PDF | The reviewer may stay wrong | Cite the section |
 
 ## Output
 
 ```text
-[CAV review-process] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CAV reviews] <ids>
+[Missing evidence] <ids>
+[Preference] <ids>
+[Response exists this year] yes/no/unknown
 ```
 
 ## Reverify each cycle
 
-- CAV 2026 call: regular papers 18 pages maximum, LNCS, anonymized. The limit excludes references and appendices. Short tool papers, short application papers, and industrial reports are 10 pages maximum. Tool papers and industrial reports are not anonymized. Reviewers need not read the appendix. Camera-ready regular papers may go to 20 pages, excluding bibliography and the data-availability statement.
-- CAV 2026 listed an author response from 30 March to 2 April 2026. Confirm the year. It is not a CVPR one-page PDF.
-- No poster size is stored. Confirm the session type.
+- Whether this year has a response, a revision, or neither.
+- Early-reject stages, if the venue reviews in two rounds.

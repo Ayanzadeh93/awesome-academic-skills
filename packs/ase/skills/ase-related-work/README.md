@@ -1,6 +1,6 @@
 # ase-related-work
 
-Use when writing ASE related work. Keeps ICSE, FSE, and ISSTA and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
+Use when writing ASE related work. Keeps the closest papers and third-person self-citation while the review copy is anonymous. Does not anonymize the bibliography unless the call says to.
 
 | Agent | Path |
 |---|---|

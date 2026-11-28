@@ -3,35 +3,47 @@ name: aaai-camera-ready
 description: Use after acceptance at AAAI to restore names and apply only the edits the response promised. Does not add a result.
 ---
 
-# AAAI: camera ready
+# AAAI camera-ready
 
-Add a page only if this year's instructions give one. Rebuild from an unmodified template. Restore names.
+Use this only after acceptance. The response belongs to `aaai-author-response`. The talk and the poster are separate skills.
 
-Stored note: AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
+Switch off the submission option. Restore names. Add acknowledgements only now. Apply promised edits. Do not add a content page unless this year's instructions give one. The AAAI-27 snapshot does not give an eighth content page. Submit source if the instructions still require it.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Start from the current instructions: https://aaai.org/conference/aaai/aaai-27/submission-instructions/
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+## The version that will be published
 
-## Failure table
+1. Restore author names and affiliations if the review copy removed them.
+2. Add acknowledgements and grant numbers only in this version.
+3. Apply the edits the response promised. Do not add a method, a theorem, or an attack.
+4. Add a page only if this year's instructions give one.
+5. Replace anonymous links with the public ones you are actually releasing.
+6. Complete the copyright or open-access step the instructions name. No form name is invented here.
+7. Diff the final PDF against the submitted PDF. List every change.
+
+Rebuild from an unmodified template.
+
+## Desk-reject and publication risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Submission option still on | The published PDF is anonymous | Use the camera-ready example in the kit |
+| Eighth content page added | The file does not match the snapshot | Cut it unless the current instructions allow it |
+| Checklist claims a release the camera-ready PDF does not link | The artifact claim is false | Add the link or correct the checklist |
 
 ## Output
 
 ```text
-[AAAI camera-ready] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI camera-ready] yes/no
+[Names restored] yes/no
+[Extra page] not allowed / allowed and used / unknown
+[Promised edits] <done or missing>
+[Publisher step still open] <form or none>
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- Whether camera-ready adds pages, and for which track.
+- The deadline, the timezone, and the upload site.
+- The required copyright or consent form.
+- The rule for adding authors after acceptance.

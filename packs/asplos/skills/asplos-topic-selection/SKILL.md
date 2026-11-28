@@ -1,39 +1,48 @@
 ---
 name: asplos-topic-selection
-description: Use when deciding whether a paper belongs at ASPLOS rather than ISCA, OSDI, and PLDI. Tests the claim against what ASPLOS reviews. Does not audit the PDF.
+description: Use when deciding whether a paper belongs at ASPLOS rather than ISCA, OSDI, or PLDI. Tests the claim against what ASPLOS reviews. Does not audit the PDF or write a response.
 ---
 
-# ASPLOS: topic selection
+# ASPLOS topic selection
 
-Use this before a draft exists. The PDF audit is `asplos-submission`.
+Use this before a draft exists. Do not audit page limits, write a response, or lay out a poster here.
 
-The claim crosses architecture, languages, or operating systems. A pure theory proof belongs at a theory venue. A chip-only design-automation paper belongs at DAC. The submission has to be self-contained in the 11 pages.
+Open the current call before treating the notes below as final: https://www.asplos-conference.org/asplos2026/cfp/
 
-If the claim fails, name the other venue and stop.
+## The claim test
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Write the contribution as a claim that crosses architecture, languages, or operating systems. A microarchitecture-only result belongs at ISCA, MICRO, or HPCA. A compiler-only pass with no system result belongs at PLDI or CGO. A design-automation paper belongs at DAC.
 
-- https://www.asplos-conference.org/asplos2026/cfp/
-- https://www.asplos-conference.org/asplos2026/cfp/
-
-## Failure table
+## Where it goes instead
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ISCA | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASPLOS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The claim is a new core or cache and the software is the benchmark | ISCA or MICRO | ASPLOS wants the hardware and software interaction |
+| The claim is a proof about a language with no system | POPL or PLDI | The system evidence is missing |
+| The claim is synthesis or place-and-route | DAC or ICCAD | That is design automation |
+
+## Desk-reject and early-reject risks
+
+This stage cannot reject a PDF. These are the decisions that waste a cycle.
+
+| Finding | Result | Fix |
+|---|---|---|
+| The claim is a new core or cache and the software is the benchmark | Reviewers have no ASPLOS question | ASPLOS wants the hardware and software interaction |
+| The same paper is planned for two archival venues in one window | Administrative rejection if the call forbids it | Pick one. Read the current dual-submission rule |
+| The claim needs a page budget this skill does not store | You will format the wrong file | Open the call, then use `asplos-submission` |
 
 ## Output
 
 ```text
-[ASPLOS topic-selection] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASPLOS topic] submit / move / rewrite
+[Claim] <one sentence>
+[Better venue] <name or ASPLOS>
+[Do not submit because] <one line or none>
 ```
 
 ## Reverify each cycle
 
-- ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
-- ASPLOS 2026 used a revise process. A revision may use the longer camera-ready length. Read the current call before treating that as this year's rule.
-- ASPLOS 2026 posted separate poster instructions. Open those. Do not reuse another conference's board.
+- The current subject areas and what they exclude.
+- Whether ISCA, OSDI, or PLDI is the better desk for this claim.
+- The dual-submission rule on the current call.
+- The track or category list, if this venue has more than one.

@@ -3,35 +3,40 @@ name: ec-review-process
 description: Use when reading EC reviews before any rewrite. Separates a factual error from a preference. Does not draft the response.
 ---
 
-# EC: review process
+# EC review process
 
-Separate a factual error, missing evidence, and a preference. A score without a reason does not get a new experiment.
+Use this on the reviews you received. The response belongs to `ec-author-response`.
 
-EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
+A comment that the proof is in the appendix is serious, because that appendix is not published. Move the argument or narrow the claim. Do not answer with a new model.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## How to read a comment
 
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
-- https://ec26.sigecom.org/call-for-contributions-acm/papers/
+Put each comment in one of three bins:
 
-## Failure table
+1. A factual error. The reviewer is wrong about a theorem, a number, or a citation. You can answer it with a pointer.
+2. Missing evidence. The claim needs a proof step, a baseline, or a threat model that is not in the main file.
+3. A preference. The reviewer wanted a different paper. You do not start that paper in the response.
+
+No EC response length is stored. The 2026 call listed decisions but not a rebuttal format in the excerpt used here. Read the current instructions. Do not add a new mechanism.
+
+## Desk-reject and process risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from WINE | The paper is in the wrong format | Rebuild from the call above |
-| A claim EC does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| You answer a preference with a new contribution | The response is a different paper | Leave the preference out |
+| You prepare a response for a stage that already rejected the paper | Wasted work, and it will not be read | Read the decision you actually received |
+| A factual error you could have pointed at in the PDF | The reviewer may stay wrong | Cite the section |
 
 ## Output
 
 ```text
-[EC review-process] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[EC reviews] <ids>
+[Missing evidence] <ids>
+[Preference] <ids>
+[Response exists this year] yes/no/unknown
 ```
 
 ## Reverify each cycle
 
-- EC 2026 call: the body, excluding the title page and the bibliography, may be up to 18 pages. The title page holds the title, the submission number, and the abstract, and it may hold a table of contents. An appendix of any length is allowed for review only and is not published. Reviewers need not read it.
-- EC 2026 decisions were scheduled for 18 May 2026. No rebuttal length is stored. Read the current instructions.
-- EC has workshops and posters in some years. Confirm the track. The 18-page rule is for the papers track.
+- Whether this year has a response, a revision, or neither.
+- Early-reject stages, if the venue reviews in two rounds.

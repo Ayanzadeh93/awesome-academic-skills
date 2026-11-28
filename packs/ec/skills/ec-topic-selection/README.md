@@ -1,6 +1,6 @@
 # ec-topic-selection
 
-Use when deciding whether a paper belongs at EC rather than WINE, COLT, and AAAI. Tests the claim against what EC reviews. Does not audit the PDF.
+Use when deciding whether a paper belongs at EC rather than WINE, COLT, or AAAI. Tests the claim against what EC reviews. Does not audit the PDF or write a response.
 
 | Agent | Path |
 |---|---|

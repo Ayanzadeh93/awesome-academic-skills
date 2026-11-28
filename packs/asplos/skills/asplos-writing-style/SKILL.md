@@ -1,37 +1,45 @@
 ---
 name: asplos-writing-style
-description: Use when revising sentences for a ASPLOS reviewer. Puts the claim on the first page. Does not count pages.
+description: Use when revising sentences for a ASPLOS reviewer. Puts the claim on the first page. Does not count pages or strip the author block.
 ---
 
-# ASPLOS: writing style
+# ASPLOS writing style
 
-Lead with the claim this venue reviews. The claim crosses architecture, languages, or operating systems. A pure theory proof belongs at a theory venue. A chip-only design-automation paper belongs at DAC. The submission has to be self-contained in the 11 pages.
+Use this on prose. The page count belongs to `asplos-submission`. Anonymity belongs there too.
 
-Do not open with a history of the field. A number in the prose needs a table, a theorem, or a stated source. The page count belongs to `asplos-submission`.
+Lead with the cross-layer claim and the machine result. Do not open with Moore's law. Number the pages.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What the first page has to do
 
-- https://www.asplos-conference.org/asplos2026/cfp/
-- https://www.asplos-conference.org/asplos2026/cfp/
+A reviewer who stops at the first page should know the claim, the reason it is a ASPLOS paper, and the result that supports it.
 
-## Failure table
+1. Sentence one is the claim, not the history of the field.
+2. Sentence two says why this venue's reviewer is the right reader.
+3. The result is a theorem, a table, or a named failure. It is not "we show improvements."
+4. Cut any sentence that would still be true if you submitted the paper somewhere else unchanged.
+
+Write the contribution as a claim that crosses architecture, languages, or operating systems. A microarchitecture-only result belongs at ISCA, MICRO, or HPCA. A compiler-only pass with no system result belongs at PLDI or CGO. A design-automation paper belongs at DAC.
+
+A number in the prose needs a table, a theorem, or a stated source. Do not type it from memory.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ISCA | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASPLOS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The first page does not state the claim | Reviewers bid on the wrong paper | Move the claim up |
+| The introduction is a survey | The contribution is invisible | Cut it to the one gap this paper fills |
+| A number with no source in the paper | The sentence is not checkable | Point at the table, the theorem, or delete it |
+| Another venue's stock opening left in | The paper looks rerouted | Rewrite the opening for this claim |
 
 ## Output
 
 ```text
-[ASPLOS writing-style] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASPLOS writing] yes/no
+[Sentences with an unsourced number] <list or none>
+[Cut] <what you removed>
 ```
 
 ## Reverify each cycle
 
-- ASPLOS 2026 call: full submissions must not exceed 11 pages of single-spaced two-column text, US Letter. The limit includes text, figures, tables, and footnotes. References and appendices are outside the limit. The paper must stand without the appendix. Accepted papers and major revisions may use 2 more pages, so 13.
-- ASPLOS 2026 used a revise process. A revision may use the longer camera-ready length. Read the current call before treating that as this year's rule.
-- ASPLOS 2026 posted separate poster instructions. Open those. Do not reuse another conference's board.
+- Whether this year's template fixes the abstract length.
+- Whether a title-page rule changes what the first page may contain.

@@ -1,39 +1,48 @@
 ---
 name: ase-topic-selection
-description: Use when deciding whether a paper belongs at ASE rather than ICSE, FSE, and ISSTA. Tests the claim against what ASE reviews. Does not audit the PDF.
+description: Use when deciding whether a paper belongs at ASE rather than ICSE, FSE, or ISSTA. Tests the claim against what ASE reviews. Does not audit the PDF or write a response.
 ---
 
-# ASE: topic selection
+# ASE topic selection
 
-Use this before a draft exists. The PDF audit is `ase-submission`.
+Use this before a draft exists. Do not audit page limits, write a response, or lay out a poster here.
 
-The claim is about automating software engineering: analysis, design, testing, or maintenance of software. A data-availability statement is required. For the submission version of the research track, that statement had to sit inside the page limit. For camera-ready, it does not.
+Open the current call before treating the notes below as final: https://conf.researchr.org/track/ase-2026/ase-2026-submission-instructions-and-policies
 
-If the claim fails, name the other venue and stop.
+## The claim test
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Write the contribution as automation of software engineering: analysis, design, testing, or maintenance. A general machine-learning paper that uses a code corpus as one dataset belongs at an ML venue. A requirements essay with no automation belongs at RE.
 
-- https://conf.researchr.org/track/ase-2026/ase-2026-submission-instructions-and-policies
-- https://www.acm.org/publications/proceedings-template
-
-## Failure table
+## Where it goes instead
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICSE | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASE does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The claim is a new model and the software task is the benchmark | NeurIPS, ICML, or ICLR | ASE reviews the software engineering automation |
+| The paper is a tool demo with no research question | The tools track, if this year has one | Research papers and tools do not share a length |
+| The paper is new-and-emerging and short | The NIER track | The 2026 instructions give NIER a shorter camera-ready length |
+
+## Desk-reject and early-reject risks
+
+This stage cannot reject a PDF. These are the decisions that waste a cycle.
+
+| Finding | Result | Fix |
+|---|---|---|
+| The claim is a new model and the software task is the benchmark | Reviewers have no ASE question | ASE reviews the software engineering automation |
+| The same paper is planned for two archival venues in one window | Administrative rejection if the call forbids it | Pick one. Read the current dual-submission rule |
+| The claim needs a page budget this skill does not store | You will format the wrong file | Open the call, then use `ase-submission` |
 
 ## Output
 
 ```text
-[ASE topic-selection] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASE topic] submit / move / rewrite
+[Claim] <one sentence>
+[Better venue] <name or ASE>
+[Do not submit because] <one line or none>
 ```
 
 ## Reverify each cycle
 
-- ASE 2026 instructions page: camera-ready research papers are 11 pages excluding references, plus 2 pages for the data availability statement and references. The same page does not state the submission cap in the excerpt used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
-- Read the current ASE response rule. Do not import an ICSE or CVPR rebuttal.
-- Confirm whether this year has a poster. NIER and tools tracks have different lengths.
+- The current subject areas and what they exclude.
+- Whether ICSE, FSE, or ISSTA is the better desk for this claim.
+- The dual-submission rule on the current call.
+- The track or category list, if this venue has more than one.

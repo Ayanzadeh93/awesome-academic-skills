@@ -1,37 +1,45 @@
 ---
 name: crypto-writing-style
-description: Use when revising sentences for a CRYPTO reviewer. Puts the claim on the first page. Does not count pages.
+description: Use when revising sentences for a CRYPTO reviewer. Puts the claim on the first page. Does not count pages or strip the author block.
 ---
 
-# CRYPTO: writing style
+# CRYPTO writing style
 
-Lead with the claim this venue reviews. The claim is cryptographic: a definition, a construction, a proof, or an attack on a cryptographic construction. A systems defense that does not make a cryptographic claim belongs at CCS or a security venue.
+Use this on prose. The page count belongs to `crypto-submission`. Anonymity belongs there too.
 
-Do not open with a history of the field. A number in the prose needs a table, a theorem, or a stated source. The page count belongs to `crypto-submission`.
+Lead with the theorem or the attack. Define the adversary before the construction. Do not open with a history of encryption.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What the first page has to do
 
-- https://crypto.iacr.org/
-- https://crypto.iacr.org/
+A reviewer who stops at the first page should know the claim, the reason it is a CRYPTO paper, and the result that supports it.
 
-## Failure table
+1. Sentence one is the claim, not the history of the field.
+2. Sentence two says why this venue's reviewer is the right reader.
+3. The result is a theorem, a table, or a named failure. It is not "we show improvements."
+4. Cut any sentence that would still be true if you submitted the paper somewhere else unchanged.
+
+Write the contribution as a cryptographic result: a definition, a construction, a proof, or an attack on a construction. A systems defense that does not make a cryptographic claim belongs at CCS or a security venue. An applied measurement belongs there too.
+
+A number in the prose needs a table, a theorem, or a stated source. Do not type it from memory.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from Eurocrypt | The paper is in the wrong format | Rebuild from the call above |
-| A claim CRYPTO does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The first page does not state the claim | Reviewers bid on the wrong paper | Move the claim up |
+| The introduction is a survey | The contribution is invisible | Cut it to the one gap this paper fills |
+| A number with no source in the paper | The sentence is not checkable | Point at the table, the theorem, or delete it |
+| Another venue's stock opening left in | The paper looks rerouted | Rewrite the opening for this claim |
 
 ## Output
 
 ```text
-[CRYPTO writing-style] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CRYPTO writing] yes/no
+[Sentences with an unsourced number] <list or none>
+[Cut] <what you removed>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current IACR CRYPTO call. Do not reuse a CCS or Eurocrypt cap from another year.
-- Read the current CRYPTO rebuttal or revision rule. Do not assume there is one.
-- CRYPTO is not a poster conference unless the year's program says otherwise.
+- Whether this year's template fixes the abstract length.
+- Whether a title-page rule changes what the first page may contain.

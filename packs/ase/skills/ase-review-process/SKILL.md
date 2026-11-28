@@ -3,35 +3,40 @@ name: ase-review-process
 description: Use when reading ASE reviews before any rewrite. Separates a factual error from a preference. Does not draft the response.
 ---
 
-# ASE: review process
+# ASE review process
 
-Separate a factual error, missing evidence, and a preference. A score without a reason does not get a new experiment.
+Use this on the reviews you received. The response belongs to `ase-author-response`.
 
-Read the current ASE response rule. Do not import an ICSE or CVPR rebuttal.
+Separate a missing baseline from a request for a new track. A tools-track comment does not rewrite a research paper into a demo.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## How to read a comment
 
-- https://conf.researchr.org/track/ase-2026/ase-2026-submission-instructions-and-policies
-- https://www.acm.org/publications/proceedings-template
+Put each comment in one of three bins:
 
-## Failure table
+1. A factual error. The reviewer is wrong about a theorem, a number, or a citation. You can answer it with a pointer.
+2. Missing evidence. The claim needs a proof step, a baseline, or a threat model that is not in the main file.
+3. A preference. The reviewer wanted a different paper. You do not start that paper in the response.
+
+No ASE response length is stored. Read the current instructions. Stay inside them. Do not add a new tool.
+
+## Desk-reject and process risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from ICSE | The paper is in the wrong format | Rebuild from the call above |
-| A claim ASE does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| You answer a preference with a new contribution | The response is a different paper | Leave the preference out |
+| You prepare a response for a stage that already rejected the paper | Wasted work, and it will not be read | Read the decision you actually received |
+| A factual error you could have pointed at in the PDF | The reviewer may stay wrong | Cite the section |
 
 ## Output
 
 ```text
-[ASE review-process] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ASE reviews] <ids>
+[Missing evidence] <ids>
+[Preference] <ids>
+[Response exists this year] yes/no/unknown
 ```
 
 ## Reverify each cycle
 
-- ASE 2026 instructions page: camera-ready research papers are 11 pages excluding references, plus 2 pages for the data availability statement and references. The same page does not state the submission cap in the excerpt used here. Open the research-track tab before you count the review PDF. Do not treat 11 as the submission cap.
-- Read the current ASE response rule. Do not import an ICSE or CVPR rebuttal.
-- Confirm whether this year has a poster. NIER and tools tracks have different lengths.
+- Whether this year has a response, a revision, or neither.
+- Early-reject stages, if the venue reviews in two rounds.

@@ -1,39 +1,48 @@
 ---
 name: colt-topic-selection
-description: Use when deciding whether a paper belongs at COLT rather than NeurIPS, ICML, and STOC. Tests the claim against what COLT reviews. Does not audit the PDF.
+description: Use when deciding whether a paper belongs at COLT rather than STOC, NeurIPS, or ICML. Tests the claim against what COLT reviews. Does not audit the PDF or write a response.
 ---
 
-# COLT: topic selection
+# COLT topic selection
 
-Use this before a draft exists. The PDF audit is `colt-submission`.
+Use this before a draft exists. Do not audit page limits, write a response, or lay out a poster here.
 
-The claim is a theoretical result about learning. An empirical benchmark with no theorem is an ICML or NeurIPS paper. Experiments may support the theory. They do not replace the proof.
+Open the current call before treating the notes below as final: https://learningtheory.org/colt2026/cfp.html
 
-If the claim fails, name the other venue and stop.
+## The claim test
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Write the contribution as a theorem about learning. An empirical benchmark with no theorem belongs at ICML or NeurIPS. A vision system belongs at CVPR. Experiments may support the theory. They do not replace the proof.
 
-- https://learningtheory.org/colt2026/cfp.html
-- https://learningtheory.org/colt2026/cfp.html
-
-## Failure table
+## Where it goes instead
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from NeurIPS | The paper is in the wrong format | Rebuild from the call above |
-| A claim COLT does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The paper is a new architecture and a leaderboard | ICML, NeurIPS, or ICLR | COLT reviews the theory |
+| The paper is a complexity result with no learning question | STOC or FOCS | Learning is the subject |
+| The proof is an appendix and the main 12 pages are motivation | Rewrite | The 2026 call says the main body is what reviewers judge |
+
+## Desk-reject and early-reject risks
+
+This stage cannot reject a PDF. These are the decisions that waste a cycle.
+
+| Finding | Result | Fix |
+|---|---|---|
+| The paper is a new architecture and a leaderboard | Reviewers have no COLT question | COLT reviews the theory |
+| The same paper is planned for two archival venues in one window | Administrative rejection if the call forbids it | Pick one. Read the current dual-submission rule |
+| The claim needs a page budget this skill does not store | You will format the wrong file | Open the call, then use `colt-submission` |
 
 ## Output
 
 ```text
-[COLT topic-selection] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[COLT topic] submit / move / rewrite
+[Claim] <one sentence>
+[Better venue] <name or COLT>
+[Do not submit because] <one line or none>
 ```
 
 ## Reverify each cycle
 
-- COLT 2026 call: the main body is limited to 12 PMLR-formatted pages, excluding references. References and appendices have no page limit. Proofs required for the claims must be in the submission. Reviewers judge the main body first, so the main 12 pages have to carry the argument.
-- No response length is stored. Read the current COLT instructions. Do not import a conference rebuttal from ICML.
-- COLT is a talk conference. Do not prepare a poster unless the program assigns one.
+- The current subject areas and what they exclude.
+- Whether STOC, NeurIPS, or ICML is the better desk for this claim.
+- The dual-submission rule on the current call.
+- The track or category list, if this venue has more than one.

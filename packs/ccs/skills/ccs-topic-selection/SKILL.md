@@ -1,39 +1,48 @@
 ---
 name: ccs-topic-selection
-description: Use when deciding whether a paper belongs at CCS rather than IEEE S&P, USENIX Security, and NDSS. Tests the claim against what CCS reviews. Does not audit the PDF.
+description: Use when deciding whether a paper belongs at CCS rather than IEEE S&P, USENIX Security, or NDSS. Tests the claim against what CCS reviews. Does not audit the PDF or write a response.
 ---
 
-# CCS: topic selection
+# CCS topic selection
 
-Use this before a draft exists. The PDF audit is `ccs-submission`.
+Use this before a draft exists. Do not audit page limits, write a response, or lay out a poster here.
 
-The claim needs an adversary, a defense, a measurement of a real system, or a proof about security or privacy. A performance paper with no security claim belongs at a systems venue.
+Open the current call before treating the notes below as final: https://www.sigsac.org/
 
-If the claim fails, name the other venue and stop.
+## The claim test
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Write the contribution as a security or privacy claim with an adversary, a defense, a measurement of a real system, or a proof. A performance paper with no adversary belongs at a systems venue. A cryptographic construction and its proof belong at CRYPTO or Eurocrypt if that is the whole claim.
 
-- https://www.sigsac.org/
-- https://www.acm.org/publications/proceedings-template
-
-## Failure table
+## Where it goes instead
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IEEE S&P | The paper is in the wrong format | Rebuild from the call above |
-| A claim CCS does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The claim is a new cryptosystem and a reduction | CRYPTO or Eurocrypt | CCS is the wrong desk if there is no systems or usability question |
+| The claim is a faster system and the threat model is one sentence | ASPLOS, OSDI, or SOSP | The security question is missing |
+| The paper is a usable-security user study as the whole contribution | SOUPS, if that is the claim about people | Confirm SOUPS is the better fit before you move |
+
+## Desk-reject and early-reject risks
+
+This stage cannot reject a PDF. These are the decisions that waste a cycle.
+
+| Finding | Result | Fix |
+|---|---|---|
+| The claim is a new cryptosystem and a reduction | Reviewers have no CCS question | CCS is the wrong desk if there is no systems or usability question |
+| The same paper is planned for two archival venues in one window | Administrative rejection if the call forbids it | Pick one. Read the current dual-submission rule |
+| The claim needs a page budget this skill does not store | You will format the wrong file | Open the call, then use `ccs-submission` |
 
 ## Output
 
 ```text
-[CCS topic-selection] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CCS topic] submit / move / rewrite
+[Claim] <one sentence>
+[Better venue] <name or CCS>
+[Do not submit because] <one line or none>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current ACM CCS call before counting pages.
-- Read the current CCS rebuttal instructions. Do not import a USENIX Security or CVPR rule.
-- Confirm the CCS poster or demo instructions. No board size is stored.
+- The current subject areas and what they exclude.
+- Whether IEEE S&P, USENIX Security, or NDSS is the better desk for this claim.
+- The dual-submission rule on the current call.
+- The track or category list, if this venue has more than one.

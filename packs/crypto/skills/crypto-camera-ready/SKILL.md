@@ -3,35 +3,47 @@ name: crypto-camera-ready
 description: Use after acceptance at CRYPTO to restore names and apply only the edits the response promised. Does not add a result.
 ---
 
-# CRYPTO: camera ready
+# CRYPTO camera-ready
 
-Add a page only if this year's instructions give one. Rebuild from an unmodified template. Restore names.
+Use this only after acceptance. The response belongs to `crypto-author-response`. The talk and the poster are separate skills.
 
-Stored note: No page limit is stored. Open the current IACR CRYPTO call. Do not reuse a CCS or Eurocrypt cap from another year.
+Restore names if the review copy was anonymous. Do not add pages the current instructions do not give. The camera-ready file is the reviewed theorem, plus promised fixes. No publisher form name is stored. Use the form IACR or Springer names that year.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Start from the current instructions: https://crypto.iacr.org/
 
-- https://crypto.iacr.org/
-- https://crypto.iacr.org/
+## The version that will be published
 
-## Failure table
+1. Restore author names and affiliations if the review copy removed them.
+2. Add acknowledgements and grant numbers only in this version.
+3. Apply the edits the response promised. Do not add a method, a theorem, or an attack.
+4. Add a page only if this year's instructions give one.
+5. Replace anonymous links with the public ones you are actually releasing.
+6. Complete the copyright or open-access step the instructions name. No form name is invented here.
+7. Diff the final PDF against the submitted PDF. List every change.
+
+Rebuild from an unmodified template.
+
+## Desk-reject and publication risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from Eurocrypt | The paper is in the wrong format | Rebuild from the call above |
-| A claim CRYPTO does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A stronger theorem than the one reviewed | The paper changed after review | Remove it |
+| LNCS class modified | The proceedings format is wrong | Rebuild from the clean class |
+| Anonymous block still on | The published PDF is wrong | Restore names |
 
 ## Output
 
 ```text
-[CRYPTO camera-ready] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CRYPTO camera-ready] yes/no
+[Names restored] yes/no
+[Extra page] not allowed / allowed and used / unknown
+[Promised edits] <done or missing>
+[Publisher step still open] <form or none>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current IACR CRYPTO call. Do not reuse a CCS or Eurocrypt cap from another year.
-- Read the current CRYPTO rebuttal or revision rule. Do not assume there is one.
-- CRYPTO is not a poster conference unless the year's program says otherwise.
+- Whether camera-ready adds pages, and for which track.
+- The deadline, the timezone, and the upload site.
+- The required copyright or consent form.
+- The rule for adding authors after acceptance.

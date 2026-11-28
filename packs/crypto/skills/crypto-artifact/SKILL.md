@@ -3,33 +3,36 @@ name: crypto-artifact
 description: Use when preparing a CRYPTO review artifact and a later public release. Keeps identifying URLs out of an anonymous review PDF.
 ---
 
-# CRYPTO: artifact
+# CRYPTO artifact
 
-No public author URL in the review copy unless the call allows it. Name a license before the paper promises a release. Use the shared datasets skill if the artifact contains data.
+Use this for code, data, or a proof package. The claim still has to live in the paper.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Code for an attack or an implementation stays out of an anonymous review PDF unless the call allows the link. Do not promise a public release you will not make.
 
-- https://crypto.iacr.org/
-- https://crypto.iacr.org/
+## Before you upload either version
 
-## Failure table
+1. Review copy: no author name in a URL, a filename, or a README inside the archive, if the paper is anonymous.
+2. Write the license or write that there is no release. Do not leave this for camera-ready day.
+3. Check that the paper's result still holds if the reviewer never opens the archive.
+4. Camera-ready: replace the anonymous pointer with the public one, or delete the sentence.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from Eurocrypt | The paper is in the wrong format | Rebuild from the call above |
-| A claim CRYPTO does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A named repository in an anonymous review PDF | Identity leak | Remove it until camera-ready, unless the call allows it |
+| The paper promises a release you will not make | The artifact claim is false | Delete the promise or name the license and the date |
+| The result exists only in the artifact | Reviewers who skip it cannot check the claim | Put the result in the main file |
 
 ## Output
 
 ```text
-[CRYPTO artifact] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CRYPTO artifact] link / no link
+[License] <name or not set>
+[Camera-ready URL] <url or withheld>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current IACR CRYPTO call. Do not reuse a CCS or Eurocrypt cap from another year.
-- Read the current CRYPTO rebuttal or revision rule. Do not assume there is one.
-- CRYPTO is not a poster conference unless the year's program says otherwise.
+- Whether this year has artifact evaluation, and whether it is required.
+- The rule for links in the review PDF.

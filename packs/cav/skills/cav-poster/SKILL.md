@@ -3,35 +3,39 @@ name: cav-poster
 description: Use when CAV assigns a poster. Confirms the board before choosing a size. Does not build the talk.
 ---
 
-# CAV: poster
+# CAV poster
+
+Use this only if the program gives you a poster. Do not use it for the talk.
 
 No poster size is stored. Confirm the session type.
 
-If it is a poster: claim, problem, method, result, follow-up. Do not paste the paper PDF onto a board.
+## If the program gives you a poster
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stop if it does not. Do not invent a board.
 
-- http://conferences.i-cav.org/2026/cfp/
-- http://conferences.i-cav.org/2026/cfp/
+1. Read the board size. Portrait and landscape are different files.
+2. Five blocks: claim, problem, method or theorem, result, follow-up.
+3. The result is the one in the camera-ready paper. Not a new number.
+4. A QR code, if you use one, points at a page you will leave up. No author URL was allowed in the review PDF just because the poster is public.
 
-## Failure table
+## Risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from TACAS | The paper is in the wrong format | Rebuild from the call above |
-| A claim CAV does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| No board size on the current page | You will print the wrong file | Wait for the instructions |
+| The paper's pages tiled onto the board | Unreadable | Rewrite as five blocks |
+| A result that is not in the camera-ready paper | You are presenting work that was not accepted | Remove it |
 
 ## Output
 
 ```text
-[CAV poster] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[CAV poster] yes/no
+[Board size] <size or not posted>
+[Blocks] claim, problem, method, result, follow-up
+[Not in the paper] none
 ```
 
 ## Reverify each cycle
 
-- CAV 2026 call: regular papers 18 pages maximum, LNCS, anonymized. The limit excludes references and appendices. Short tool papers, short application papers, and industrial reports are 10 pages maximum. Tool papers and industrial reports are not anonymized. Reviewers need not read the appendix. Camera-ready regular papers may go to 20 pages, excluding bibliography and the data-availability statement.
-- CAV 2026 listed an author response from 30 March to 2 April 2026. Confirm the year. It is not a CVPR one-page PDF.
-- No poster size is stored. Confirm the session type.
+- Whether this year has a poster for your track.
+- The board size and the orientation.

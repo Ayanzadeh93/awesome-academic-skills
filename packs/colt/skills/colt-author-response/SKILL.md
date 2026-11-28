@@ -1,37 +1,43 @@
 ---
 name: colt-author-response
-description: Use when COLT has opened an author response or revision. Stays inside the posted limit and does not add a new claim.
+description: Use when COLT has opened an author response or a revision. Stays inside the posted limit and does not add a new claim.
 ---
 
-# COLT: author response
+# COLT author response
 
-No response length is stored. Read the current COLT instructions. Do not import a conference rebuttal from ICML.
+Use this after `colt-review-process` has ranked the comments. Do not use it to design a new paper.
 
-Put the evidence you already have in the response. Stay anonymous if the paper was. Do not add a contribution the submitted paper did not make.
+No COLT response length is stored. Read the current instructions. Do not import an ICML rebuttal. A new theorem in the response is a new paper.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Instructions: https://learningtheory.org/colt2026/cfp.html
 
-- https://learningtheory.org/colt2026/cfp.html
-- https://learningtheory.org/colt2026/cfp.html
+## What goes in
 
-## Failure table
+Lead with the comments that can change the decision. For each one: the reviewer, the evidence you already have, where it is in the paper, and the camera-ready edit you will actually make. A promise to run something later is not evidence.
+
+Stay inside the posted length. If no length is posted, do not invent one. Stay anonymous when the paper was anonymous.
+
+## Desk-reject and "not reviewed" risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from NeurIPS | The paper is in the wrong format | Rebuild from the call above |
-| A claim COLT does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A new bound that was not in the submission | Different paper | Delete it |
+| A proof fix that changes the theorem | Say so | State the corrected claim. Do not hide it |
+| Names in the response if the call is anonymous | Anonymity break | Remove them |
+| A number with no run or no proof | Unsupported evidence | Use the ledger in `colt-reproducibility` or omit it |
 
 ## Output
 
 ```text
-[COLT author-response] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[COLT response] yes/no/no limit posted
+[Answered] <ids>
+[Left out] <ids>
+[New claims] none
+[Camera-ready edits promised] <list>
 ```
 
 ## Reverify each cycle
 
-- COLT 2026 call: the main body is limited to 12 PMLR-formatted pages, excluding references. References and appendices have no page limit. Proofs required for the claims must be in the submission. Reviewers judge the main body first, so the main 12 pages have to carry the argument.
-- No response length is stored. Read the current COLT instructions. Do not import a conference rebuttal from ICML.
-- COLT is a talk conference. Do not prepare a poster unless the program assigns one.
+- Whether a response exists, and its deadline and timezone.
+- The length, the template, and whether links are forbidden.
+- Whether the main PDF may change during the window.

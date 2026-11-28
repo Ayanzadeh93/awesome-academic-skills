@@ -1,37 +1,42 @@
 ---
 name: acmmm-experiments
-description: Use when choosing evidence for one ACM Multimedia claim. Does not fill the submission form.
+description: Use when choosing the evidence for one ACM Multimedia claim. Does not fill the submission form or write the response.
 ---
 
-# ACM Multimedia: experiments
+# ACM Multimedia experiments
 
-The claim is about multimedia: image, video, audio, or a multimodal system, not a vision-only detection paper that belongs at CVPR. Out-of-scope papers may be desk-rejected. Tracks do not transfer. A dataset paper needs the dataset link available for review.
+Use this to decide what goes in the main paper. Reproduction details belong to `acmmm-reproducibility`. Extra proofs and grids belong to `acmmm-supplementary`.
 
-One baseline or one prior theorem that answers the same question. A number or a proof step needs a source. Do not type a result from memory.
+The main-track comparison has to test the multimedia claim: the modality, the metric, and a baseline on the same data. A dataset paper's evidence is the dataset itself, its split, and the link. A demo paper's evidence fits in 2 pages.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Stored length, so you know what "main paper" means: ACM Multimedia 2026 snapshot, main technical track: up to 8 pages plus 2 pages for references, ACM double column. Dataset papers are 6 pages plus 2 for references. Demo and video papers are 2 pages. Confirm the track. Do not apply the main-track cap to a dataset paper.
 
-- https://2026.acmmm.org/site/author-instructions.html
-- https://www.acm.org/publications/proceedings-template
+## What the main file has to contain
 
-## Failure table
+1. The result named in the claim, not a pointer to an appendix.
+2. The comparison, the theorem, or the attack the reviewer needs in order to believe that result.
+3. One place the result fails, or one assumption the result needs. Hide neither.
+4. Nothing that does not serve that claim. A second project does not fit the page cap.
+
+## Desk-reject and review risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from CVPR | The paper is in the wrong format | Rebuild from the call above |
-| A claim ACM Multimedia does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Main-track claim depends on a website the reviewer is not required to open | The 8 pages do not contain the result | Move it into the PDF |
+| Dataset paper over 6 content pages | Over the dataset-track cap in the 2026 snapshot | Cut, or you are on the wrong track |
+| No dataset link on a dataset-track paper | Reviewers cannot check the contribution | Add the link before the supplemental deadline |
+| A vision metric with no multimedia baseline | The comparison is a CVPR table | Add the baseline the track expects or move venues |
 
 ## Output
 
 ```text
-[ACM Multimedia experiments] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[ACM Multimedia experiments] yes/no
+[Evidence in the main pages] <theorem, table, or missing>
+[What a skipped appendix would lose] <one line>
+[Numbers with no source] <list or none>
 ```
 
 ## Reverify each cycle
 
-- ACM Multimedia 2026 main technical track: up to 8 pages plus 2 pages for references, in the traditional ACM double-column template. Dataset papers on that site are 6 pages plus 2 for references. Other tracks differ. Confirm the track.
-- The 2026 dataset-track page listed a rebuttal. Main-track response rules are on that track's call. Do not assume they match.
-- Demo and video papers on the 2026 page are 2 pages. Do not print a poster unless that track assigned one.
+- Whether the current call requires a checklist, a data-availability statement, or a specific baseline.
+- Metric or theorem definitions from the source you cite, not from memory.

@@ -1,37 +1,43 @@
 ---
 name: aaai-author-response
-description: Use when AAAI has opened an author response or revision. Stays inside the posted limit and does not add a new claim.
+description: Use when AAAI has opened an author response or a revision. Stays inside the posted limit and does not add a new claim.
 ---
 
-# AAAI: author response
+# AAAI author response
 
-Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
+Use this after `aaai-review-process` has ranked the comments. Do not use it to design a new paper.
 
-Put the evidence you already have in the response. Stay anonymous if the paper was. Do not add a contribution the submitted paper did not make.
+No AAAI response length is stored here. Open the current author-response instructions before you draft. Do not assume a one-page PDF. Stay anonymous. Do not add a contribution. Do not add an author.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Instructions: https://aaai.org/conference/aaai/aaai-27/submission-instructions/
 
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
-- https://aaai.org/conference/aaai/aaai-27/submission-instructions/
+## What goes in
 
-## Failure table
+Lead with the comments that can change the decision. For each one: the reviewer, the evidence you already have, where it is in the paper, and the camera-ready edit you will actually make. A promise to run something later is not evidence.
+
+Stay inside the posted length. If no length is posted, do not invent one. Stay anonymous when the paper was anonymous.
+
+## Desk-reject and "not reviewed" risks
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a cap from IJCAI | The paper is in the wrong format | Rebuild from the call above |
-| A claim AAAI does not review | Early reject | Move it, or rewrite the claim |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A new method in the response | The response is a different paper | Delete it |
+| A public code link the call forbids | Identity leak | Describe the result in the response text |
+| An author added because a reviewer asked for one | The AAAI-27 rule forbids adding authors after submission | Do not add them |
+| A number with no run or no proof | Unsupported evidence | Use the ledger in `aaai-reproducibility` or omit it |
 
 ## Output
 
 ```text
-[AAAI author-response] ready / blocked
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[AAAI response] yes/no/no limit posted
+[Answered] <ids>
+[Left out] <ids>
+[New claims] none
+[Camera-ready edits promised] <list>
 ```
 
 ## Reverify each cycle
 
-- AAAI-27 instructions: the main PDF may have up to 9 pages, and pages 8 and 9 are only for references. That is 7 pages of content. Ethical statements, if included, sit inside the 7. US Letter, two columns.
-- Read the current AAAI author-response rule. Do not import a CVPR one-page PDF.
-- Confirm the AAAI poster or demonstration instructions. Do not reuse a CVPR board.
+- Whether a response exists, and its deadline and timezone.
+- The length, the template, and whether links are forbidden.
+- Whether the main PDF may change during the window.
