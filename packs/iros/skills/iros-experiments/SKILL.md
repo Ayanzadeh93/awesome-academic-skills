@@ -1,37 +1,46 @@
 ---
 name: iros-experiments
-description: Use when choosing the evidence for a IROS claim. Does not fill the submission form.
+description: Use when choosing IROS evidence for one robot claim. Covers the platform, the task, the baseline, and whether the run was on a robot or in simulation. Does not fill PaperPlaza.
 ---
 
-# IROS: experiments
+# IROS experiments
 
-One result on a robot or a stated simulation, the metric, and the failure. A video does not replace the number in the paper.
+Use this to decide what goes in the paper. The command and the seed belong to `iros-reproducibility`. Extra plots belong to `iros-supplementary`.
 
-A number needs a run. Do not type a cell from memory.
+## The evidence the claim needs
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+1. The platform: robot model, or simulator name and version.
+2. The task, in one sentence a roboticist can rerun.
+3. One baseline that does the same task. A comparison against a weaker setup is not a baseline.
+4. The metric the abstract quotes, and the failure you already saw.
+5. If you claim a real robot, the result is from that robot. A sim number does not become a robot number.
 
-- https://2026.ieee-iros.org/contribute/call-for-papers/
-- https://2026.ieee-iros.org/contribute/call-for-papers/
+Do not invent a success rate. A number needs a run log.
+
+A 1-minute video can show the motion. It does not replace the table.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| "Real-world" and the log is a simulator | The claim is false | Relabel it |
+| No baseline on the same task | The gain is not interpretable | Add one, or narrow the claim to a demonstration |
+| The abstract's number is not in a table | Reviewers cannot check it | Put the cell in the paper |
+| A video used as the only evidence | The PDF does not stand alone | Add the number, or drop the claim |
+| Unrun trials written as results | Fabricated evidence | Mark them planned or delete them |
 
 ## Output
 
 ```text
-[IROS experiments] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[IROS evidence] sufficient / missing
+[Platform] <robot or simulator and version>
+[Task] <one line>
+[Baseline] <name or missing>
+[Failure] <one line or missing>
+[Video presented as the result] yes/no
 ```
 
 ## Reverify each cycle
 
-- IROS 2026 call: up to 8 pages, US letter, and the count includes references and appendices. There is no paid extra page. This replaced the old 6+2 model.
-- Read the current IEEE RAS review instructions. Do not assume a CVPR one-page PDF.
-- Confirm the official poster or session format. Do not copy a board size from another conference.
+- What the call says must be in the 8 pages. References and appendices count in the 2026 snapshot.
+- https://2026.ieee-iros.org/contribute/call-for-papers/

@@ -1,37 +1,42 @@
 ---
 name: rss-topic-selection
-description: Use when deciding whether RSS is the right venue rather than ICRA, IROS, and CoRL. Stops if the claim belongs somewhere else.
+description: Use when deciding whether a paper belongs at RSS rather than ICRA, IROS, or CoRL. Tests that the claim is a scientific result about robots, not a systems demo with no question. Does not audit the PDF.
 ---
 
-# RSS: topic selection
+# RSS topic selection
 
-Claim test: RSS is a small robotics meeting. The claim has to be a scientific result about robots, not a benchmark tour. Demo papers may be shorter when the demo itself is the evidence.
+Use this before a draft exists. The PDF audit is `rss-submission`.
 
-If the claim fails, name the other venue and stop. Do not start a template.
+Author page: https://roboticsconference.org/information/authorinfo
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+RSS is a small robotics meeting. The claim has to be a result someone could be wrong about: a model, a bound, a measured behavior, or a demo that establishes a fact. A long systems paper whose point is "we built it" is usually IROS or ICRA. A learned policy whose point is the learning belongs at CoRL or an ML venue.
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+## The claim test
+
+Write the sentence a skeptical reader could falsify. If you cannot, it is not ready for RSS.
+
+Demo papers are allowed. The author page says a demo paper can be shorter when the demo is the evidence. The paper still has to state the claim. A website is not a substitute for that sentence.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The paper is a system tour with no falsifiable sentence | Early reject at RSS | Move it to IROS or ICRA, or write the sentence |
+| The same manuscript under review at IROS | Dual submission if both calls forbid it | Pick one |
+| A demo with no claim in the PDF | Reviewers have nothing to judge | State the claim. The demo can be shorter, not empty |
+| Simulation written as a field result | The claim is false | Label the simulator |
 
 ## Output
 
 ```text
-[RSS topic-selection] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS topic] submit / move
+[Falsifiable claim] <one sentence or missing>
+[Kind] paper / demo
+[Better venue] RSS or <other>
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- Whether this year's RSS still has no page cap. The standing page describes RSS 2025 that way.
+- IROS, ICRA, and CoRL dual-submission rules.
+- https://roboticsconference.org/information/authorinfo

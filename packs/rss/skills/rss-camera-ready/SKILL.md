@@ -1,37 +1,48 @@
 ---
 name: rss-camera-ready
-description: Use after acceptance at RSS to restore names and apply only the edits the response promised.
+description: Use after an RSS acceptance to produce the proceedings PDF. Restores author information the review copy removed, keeps the template unmodified, and embeds fonts. Does not add a new result.
 ---
 
-# RSS: camera ready
+# RSS camera-ready
 
-Add a page only if this year's instructions give one. Rebuild from an unmodified template.
+Use this only after acceptance. The talk or demo session is a different skill.
 
-Stored note: The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
+## The version that will be published
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+1. Restore names and affiliations if the review copy removed them.
+2. Apply only the response edits you promised. Do not add a result.
+3. Rebuild from the unmodified RSS template. No "Draft" or "To appear" marks. No page numbers, unless the camera-ready mail explicitly asks for them.
+4. Embed all fonts. The author page says missing fonts delay the proceedings.
+5. Replace anonymous links with the public ones `rss-artifact` cleared.
+6. Submit the rights form the mail names.
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+The standing page does not give a camera-ready page cap. Do not invent one, and do not paste in extra sections because there is no cap.
+
+Author page: https://roboticsconference.org/information/authorinfo
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Fonts still not embedded | The proceedings are blocked | Re-export |
+| Template patched in the final file | Production delay | Rebuild unmodified |
+| A new study after acceptance | The paper changed after review | Remove it |
+| A promised URL that does not resolve | The camera-ready claim is false | Fix it or delete it |
+| Page numbers added out of habit | They violate the author page unless the mail overrides it | Remove them and confirm the mail |
 
 ## Output
 
 ```text
-[RSS camera-ready] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS camera-ready] ready / blocked
+[Names restored] yes/no/not removed in review
+[Fonts embedded] yes/no
+[Template] unmodified / patched
+[Promised edits] <done or missing>
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- The camera-ready deadline.
+- Whether the no-page-number rule still applies to the final PDF.
+- The rights form.
+- https://roboticsconference.org/information/authorinfo

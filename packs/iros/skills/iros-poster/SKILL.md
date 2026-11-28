@@ -1,37 +1,42 @@
 ---
 name: iros-poster
-description: Use when laying out a IROS poster or demo board. Confirms the format before choosing a size.
+description: Use when IROS assigns a poster or an interactive session. Confirms the board before choosing a size, then places the robot, the task, and one result. Does not build the talk.
 ---
 
-# IROS: poster
+# IROS poster
 
-Confirm the official poster or session format. Do not copy a board size from another conference.
+Use this only if the acceptance mail says poster or interactive. A talk uses `iros-oral`.
 
-Five blocks if it is a poster: claim, problem, method, result, follow-up. Do not paste the paper PDF onto a board.
+No board size is stored here. Open the presenter instructions before you choose a size or a logo. Do not reuse a CVPR or ICRA board.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Call for the conference: https://2026.ieee-iros.org/contribute/call-for-papers/
 
-- https://2026.ieee-iros.org/contribute/call-for-papers/
-- https://2026.ieee-iros.org/contribute/call-for-papers/
+## What goes on it
+
+Five blocks: the claim, the platform, the task, the result, and a way to follow up. The claim is readable from about two meters. If the result is simulation, the platform block says the simulator, not "real robot."
+
+A QR code, if the instructions allow one, goes to the public paper, not to a private drive.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Size copied from another conference | It does not fit the board | Rebuild at the confirmed size |
+| The paper PDF scaled onto the board | Unreadable | Use the five blocks |
+| Simulation presented as hardware | The poster overclaims | Use the camera-ready wording |
+| QR code to a review URL | The follow-up leaks or fails | Point at the public paper |
 
 ## Output
 
 ```text
-[IROS poster] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[IROS poster] size confirmed: <dimensions and URL, or unverified>
+[Blocks] claim, platform, task, result, follow-up
+[Setting] robot / simulation
+[QR] none / public paper
 ```
 
 ## Reverify each cycle
 
-- IROS 2026 call: up to 8 pages, US letter, and the count includes references and appendices. There is no paid extra page. This replaced the old 6+2 model.
-- Read the current IEEE RAS review instructions. Do not assume a CVPR one-page PDF.
-- Confirm the official poster or session format. Do not copy a board size from another conference.
+- Whether you even have a poster. Do not print one for an oral.
+- Board size, orientation, and logo.
+- The print deadline.

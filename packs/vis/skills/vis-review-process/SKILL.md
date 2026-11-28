@@ -1,37 +1,44 @@
 ---
 name: vis-review-process
-description: Use when reading IEEE VIS reviews before any rewrite. Does not draft the response.
+description: Use when reading IEEE VIS reviews before any rewrite. Separates a challenge to the encoding from a request for a different visual system. Does not draft the response.
 ---
 
-# IEEE VIS: review process
+# IEEE VIS review process
 
-Separate a factual error, missing evidence, and a preference. A score without a reason does not get a new experiment.
+Use this when the reviews arrive. No rebuttal format is stored. The 2026 guidelines page does not describe one. Open the decision mail and https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines before you write. If there is no response, stop.
 
-Response rule: Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
+## How to read a review
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Mark each comment as:
 
-- https://ieeevis.org/
-- https://ieeevis.org/
+- Factual. They misread the task or the figure.
+- Missing evidence. The claim needs a person, a comparison encoding, or a failure case you do not have.
+- Clarity. They could not see the encoding.
+- Preference. They wanted a different technique.
+
+A request to run a 20-person study you do not have is missing evidence. It is not something you invent in the response. If the paper already said nobody tried the encoding, point at that sentence.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to CHI or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A new user study promised for a response window | The study will not be real | Say what you already have |
+| Ignoring a reviewer who could not find the encoding | The paper failed its first job | Point at the figure, and move it if they are right |
+| Treating "I wanted another system" as a required experiment | The response answers the wrong paper | One sentence |
+| Adding names or a public URL in a double-blind response | Anonymity break | Keep the mode you submitted |
 
 ## Output
 
 ```text
-[IEEE VIS review-process] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[VIS reviews] <count>
+[Response phase] yes/no/not checked
+[Encoding challenges] <ids>
+[Missing evidence] <ids>
+[Next] vis-author-response or stop
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
-- Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
-- VIS short papers and posters are separate calls. Confirm which one you are writing.
+- Whether a response or a revision exists.
+- Length and whether the PDF may change.
+- https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines

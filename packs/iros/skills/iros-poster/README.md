@@ -1,5 +1,11 @@
 # iros-poster
 
-Use when laying out a IROS poster or demo board. Confirms the format before choosing a size.
+Use when IROS assigns a poster or an interactive session. Confirms the board before choosing a size, then places the robot, the task, and one result. Does not build the talk.
 
-Copy this folder so `SKILL.md` is inside `~/.claude/skills/iros-poster/`, `~/.agents/skills/iros-poster/`, or `~/.gemini/config/skills/iros-poster/`.
+Copy this folder so `SKILL.md` is directly inside it.
+
+| Agent | Every project |
+|---|---|
+| Claude Code | `~/.claude/skills/iros-poster/` |
+| Codex | `~/.agents/skills/iros-poster/` |
+| Antigravity | `~/.gemini/config/skills/iros-poster/` |

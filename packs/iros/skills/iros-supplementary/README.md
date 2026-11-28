@@ -1,5 +1,11 @@
 # iros-supplementary
 
-Use when splitting a IROS paper from extra material reviewers may skip.
+Use when deciding whether an IROS paper needs the optional one-minute video. Keeps the claim in the PDF and checks the video size, length, and anonymity.
 
-Copy this folder so `SKILL.md` is inside `~/.claude/skills/iros-supplementary/`, `~/.agents/skills/iros-supplementary/`, or `~/.gemini/config/skills/iros-supplementary/`.
+Copy this folder so `SKILL.md` is directly inside it.
+
+| Agent | Every project |
+|---|---|
+| Claude Code | `~/.claude/skills/iros-supplementary/` |
+| Codex | `~/.agents/skills/iros-supplementary/` |
+| Antigravity | `~/.gemini/config/skills/iros-supplementary/` |

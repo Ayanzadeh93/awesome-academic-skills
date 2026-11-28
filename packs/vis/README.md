@@ -1,25 +1,25 @@
 # IEEE VIS skills
 
-The claim is that a visual encoding helps a person see something. A model with a chart in the appendix is not a VIS paper. Name the task the reader can do with the picture.
+IEEE VIS full-paper skills. The 2026 cap is 9 content pages plus 2 pages for references, links, figure credits, and acknowledgements. Double-blind is recommended. Single-blind is allowed.
 
-Call: https://ieeevis.org/
+Call: https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines
 
 | Skill | What it does |
 |---|---|
-| [vis-topic-selection](skills/vis-topic-selection/) | Use when deciding whether IEEE VIS is the right venue rather than CHI, EuroVis, and a graphics conference if the claim is rendering rather than how a person reads the picture. Stops if the claim belongs somewhere else. |
-| [vis-workflow](skills/vis-workflow/) | Use when ordering a IEEE VIS paper from a frozen claim to the upload. Does not write the sections. |
-| [vis-writing-style](skills/vis-writing-style/) | Use when revising sentences for a IEEE VIS reviewer. Does not check the PDF page count. |
-| [vis-related-work](skills/vis-related-work/) | Use when drafting related work for IEEE VIS. Keeps CHI, EuroVis, and a graphics conference if the claim is rendering rather than how a person reads the picture and third-person self-citation. |
-| [vis-experiments](skills/vis-experiments/) | Use when choosing the evidence for a IEEE VIS claim. Does not fill the submission form. |
-| [vis-reproducibility](skills/vis-reproducibility/) | Use when recording the split, metric, and command behind a IEEE VIS result. |
-| [vis-supplementary](skills/vis-supplementary/) | Use when splitting a IEEE VIS paper from extra material reviewers may skip. |
-| [vis-artifact](skills/vis-artifact/) | Use when preparing an anonymous review artifact and a later public release for IEEE VIS. |
-| [vis-submission](skills/vis-submission/) | Use when auditing a IEEE VIS manuscript before upload. Checks the live call, the template, and anonymity. |
-| [vis-review-process](skills/vis-review-process/) | Use when reading IEEE VIS reviews before any rewrite. Does not draft the response. |
-| [vis-author-response](skills/vis-author-response/) | Use when writing the IEEE VIS author response or revision. Stays inside the live limit and does not add a new claim. |
-| [vis-camera-ready](skills/vis-camera-ready/) | Use after acceptance at IEEE VIS to restore names and apply only the edits the response promised. |
-| [vis-oral](skills/vis-oral/) | Use when cutting an accepted IEEE VIS paper into the assigned talk slot. |
-| [vis-poster](skills/vis-poster/) | Use when laying out a IEEE VIS poster or demo board. Confirms the format before choosing a size. |
+| [vis-artifact](skills/vis-artifact/) | Use when preparing an IEEE VIS figure, data, or code artifact. Keeps the review copy in the chosen blind mode and names a license before promising a release. Does not audit the page cap. |
+| [vis-author-response](skills/vis-author-response/) | Use when IEEE VIS has opened a response or a revision. Answers challenges to the encoding with evidence already in the paper. Does not add a study or assume a one-page CVPR rebuttal. |
+| [vis-camera-ready](skills/vis-camera-ready/) | Use after an IEEE VIS acceptance to produce the VGTC archival file. Restores authors if the review was double-blind, keeps the 9-plus-2 split unless the mail adds pages, and does not add a study. |
+| [vis-experiments](skills/vis-experiments/) | Use when choosing IEEE VIS evidence for one encoding claim. Covers the task, who tried it, and the picture that shows the encoding. Does not treat a model score as a visualization result. |
+| [vis-oral](skills/vis-oral/) | Use when turning an accepted IEEE VIS paper into a talk. Shows the encoding and the task inside the assigned slot, and describes the picture out loud. Does not design a poster. |
+| [vis-poster](skills/vis-poster/) | Use when IEEE VIS assigns a poster. Confirms the board, then places the encoding, the task, and one result. Does not use the full-paper checklist for a poster track. |
+| [vis-related-work](skills/vis-related-work/) | Use when writing IEEE VIS related work. Covers VIS, EuroVis, and CHI visualization papers, and keeps self-citations readable under whichever blind mode you chose. Does not survey all of computer graphics. |
+| [vis-reproducibility](skills/vis-reproducibility/) | Use when recording how an IEEE VIS study or case study was produced. Covers the task script, the encoding parameters, and what will not be released. Does not design the study. |
+| [vis-review-process](skills/vis-review-process/) | Use when reading IEEE VIS reviews before any rewrite. Separates a challenge to the encoding from a request for a different visual system. Does not draft the response. |
+| [vis-submission](skills/vis-submission/) | Use when auditing an IEEE VIS 2026 full paper before upload. Checks the 9-plus-2 page split, the current VGTC template, blind mode, and the stated desk-reject reasons. Does not write the paper. |
+| [vis-supplementary](skills/vis-supplementary/) | Use when splitting an IEEE VIS full paper from extra material. Keeps the encoding figure and the task result in the 9 content pages. Does not hide the claim in the last 2 pages. |
+| [vis-topic-selection](skills/vis-topic-selection/) | Use when deciding whether a paper belongs at IEEE VIS rather than CHI, EuroVis, or a graphics venue. Tests that the claim is about how a person reads a visual encoding. Does not audit the PDF. |
+| [vis-workflow](skills/vis-workflow/) | Use when ordering an IEEE VIS full paper from a frozen encoding claim through the VGTC template and a possible desk reject. Does not write the sections. |
+| [vis-writing-style](skills/vis-writing-style/) | Use when revising IEEE VIS prose. Puts the encoding and the reading task on the first page, and refuses a model paper with a chart added at the end. Does not count pages. |
 
 ```bash
 mkdir -p ~/.claude/skills ~/.agents/skills ~/.gemini/config/skills

@@ -1,5 +1,11 @@
 # rss-workflow
 
-Use when ordering a RSS paper from a frozen claim to the upload. Does not write the sections.
+Use when ordering an RSS paper from a falsifiable claim to the PDF. Does not treat a missing page cap as permission to submit a long, repetitive manuscript.
 
-Copy this folder so `SKILL.md` is inside `~/.claude/skills/rss-workflow/`, `~/.agents/skills/rss-workflow/`, or `~/.gemini/config/skills/rss-workflow/`.
+Copy this folder so `SKILL.md` is directly inside it.
+
+| Agent | Every project |
+|---|---|
+| Claude Code | `~/.claude/skills/rss-workflow/` |
+| Codex | `~/.agents/skills/rss-workflow/` |
+| Antigravity | `~/.gemini/config/skills/rss-workflow/` |

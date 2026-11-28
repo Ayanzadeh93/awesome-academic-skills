@@ -1,35 +1,37 @@
 ---
 name: iros-artifact
-description: Use when preparing an anonymous review artifact and a later public release for IROS.
+description: Use when preparing an IROS code or data file for review and for a later public release. Keeps the review copy anonymous and under the upload cap. Does not audit the paper PDF.
 ---
 
-# IROS: artifact
+# IROS artifact
 
-No public author URL in the review copy unless the call allows it. Name a license before the paper promises a release. Use the shared datasets skill.
+Use this for code and data. The PDF audit is `iros-submission`. Licenses are `skills/shared/datasets/`.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## Two copies
 
-- https://2026.ieee-iros.org/contribute/call-for-papers/
-- https://2026.ieee-iros.org/contribute/call-for-papers/
+Review copy. No author names in the README, file headers, or a URL. If PaperPlaza has no anonymous code field, do not put a public URL in the paper. The 2026 paper cap is 6 MB. Do not hide the code inside the paper PDF to sneak past a missing field.
+
+Public copy. After acceptance, add the real URL and a license. Do not promise logs that include people, private spaces, or a robot site you cannot share.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Public GitHub URL in the review PDF | Anonymity break | Remove it until camera-ready |
+| README names the lab | The zip identifies the authors | Delete the names and re-zip |
+| "Code will be released" with no license | The promise is empty | Name the license or delete the sentence |
+| Code stuffed into the PDF to beat the form | The paper breaks the 6 MB cap and the anonymity rule | Keep it out |
 
 ## Output
 
 ```text
-[IROS artifact] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[IROS artifact] review-copy / public-copy / not releasing
+[URL in the review PDF] yes/no
+[License] <name or missing>
+[Fits the upload] yes/no
 ```
 
 ## Reverify each cycle
 
-- IROS 2026 call: up to 8 pages, US letter, and the count includes references and appendices. There is no paid extra page. This replaced the old 6+2 model.
-- Read the current IEEE RAS review instructions. Do not assume a CVPR one-page PDF.
-- Confirm the official poster or session format. Do not copy a board size from another conference.
+- Whether PaperPlaza accepts a code attachment, and the size cap.
+- The camera-ready date by which a promised link must work.

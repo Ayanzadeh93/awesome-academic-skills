@@ -1,37 +1,44 @@
 ---
 name: rss-workflow
-description: Use when ordering a RSS paper from a frozen claim to the upload. Does not write the sections.
+description: Use when ordering an RSS paper from a falsifiable claim to the PDF. Does not treat a missing page cap as permission to submit a long, repetitive manuscript.
 ---
 
-# RSS: workflow
+# RSS workflow
 
-Freeze the claim with the topic-selection skill. Then the evidence, related work, the submission audit, the response, and camera-ready.
+Use this to sequence the work.
 
-RSS is a small robotics meeting. The claim has to be a scientific result about robots, not a benchmark tour. Demo papers may be shorter when the demo itself is the evidence.
+The standing author page says RSS 2025 had no page-length requirement, that papers are often about 8 pages, and that a 15-page paper is not an automatic reject if the length is necessary. Confirm the year on https://roboticsconference.org/information/authorinfo. Reviewers may still reject a paper for being verbose.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## Order of work
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+1. Freeze the falsifiable claim with `rss-topic-selection`.
+2. Choose the evidence with `rss-experiments`. If it is a demo, decide what the reviewer can actually experience.
+3. Write the ledger in `rss-reproducibility` and the related work in `rss-related-work`.
+4. Run `rss-submission` on an unmodified template, with fonts embedded and no page numbers.
+5. After reviews, run `rss-review-process`. Do not assume a CVPR rebuttal.
+6. After acceptance, run `rss-camera-ready`, then `rss-oral` or the demo session.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Length used as a reason to repeat the method three times | Reviewers are told they may treat that as too long | Cut it |
+| Demo website standing in for the PDF | The submission is incomplete | The PDF states the claim |
+| Template edited to look like IROS | Production delay, which the author page warns about | Rebuild from the RSS template |
+| Response written before you know there is a response phase | Wasted work, and possibly the wrong artifact | Check the live instructions |
 
 ## Output
 
 ```text
-[RSS workflow] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS workflow] <stage>
+[Claim falsifiable] yes/no
+[Kind] paper / demo
+[Template unmodified] yes/no
+[Next skill] rss-<stage>
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- Submission deadline and timezone. They are not stored here.
+- Whether the no-page-cap rule is still in force.
+- https://roboticsconference.org/information/authorinfo

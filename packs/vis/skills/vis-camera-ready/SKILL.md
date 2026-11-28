@@ -1,37 +1,45 @@
 ---
 name: vis-camera-ready
-description: Use after acceptance at IEEE VIS to restore names and apply only the edits the response promised.
+description: Use after an IEEE VIS acceptance to produce the VGTC archival file. Restores authors if the review was double-blind, keeps the 9-plus-2 split unless the mail adds pages, and does not add a study.
 ---
 
-# IEEE VIS: camera ready
+# IEEE VIS camera-ready
 
-Add a page only if this year's instructions give one. Rebuild from an unmodified template.
+Use this only after acceptance. VIS full papers are produced as journal material. Follow the camera-ready mail and https://tc.computer.org/vgtc/publications/journal, not a conference shortcut from another venue.
 
-Stored note: No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
+## The version that will be published
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+1. If the review was double-blind, restore names and affiliations. Add the acknowledgements you removed.
+2. Apply only the response edits you promised. Do not add a study.
+3. Rebuild with the current VGTC template. The 2026 submission cap was 9 content pages plus 2. Do not add pages unless the acceptance mail gives them.
+4. Recheck the last two pages. They hold references, supplemental links, figure credits, and acknowledgements. They do not hold a new result.
+5. Replace anonymous artifact links with the public ones `vis-artifact` cleared.
+6. Complete the rights and production forms the mail names.
 
-- https://ieeevis.org/
-- https://ieeevis.org/
+Guidelines used at submission: https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to CHI or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Anonymous author block still on | The archival PDF has no authors | Restore them and recompile |
+| A new study after acceptance | The paper changed after review | Remove it |
+| Extra pages the mail did not grant | Over the cap you were given | Cut them |
+| Identifying data released without consent | Do not publish the link | Point only at what the datasets skill allows |
+| An old template used because the review PDF compiled | Production will reject it | Use the current kit |
 
 ## Output
 
 ```text
-[IEEE VIS camera-ready] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[VIS camera-ready] ready / blocked
+[Names restored] yes/no/single-blind, nothing to restore
+[Pages] <content> + <trailing> · mail allows more: yes/no
+[Template] current / old
+[Promised edits] <done or missing>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
-- Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
-- VIS short papers and posters are separate calls. Confirm which one you are writing.
+- The production deadline and the rights form.
+- Whether acceptance adds pages.
+- https://tc.computer.org/vgtc/publications/journal

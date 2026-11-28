@@ -1,37 +1,43 @@
 ---
 name: rss-reproducibility
-description: Use when recording the split, metric, and command behind a RSS result.
+description: Use when recording the platform, trial count, and command behind an RSS result. Marks a single demo as a demo. Does not promise a public release the license does not allow.
 ---
 
-# RSS: reproducibility
+# RSS reproducibility
 
-One ledger row for the number in the abstract: data, split, metric, command, and run count. Mark unrun work as planned.
+Use this after `rss-experiments`. The public release is `rss-artifact`.
 
-If people are in the data, use the shared datasets and study-ethics skills.
+## What to record
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+One row for the result in the abstract:
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+- Robot or simulator, with the version.
+- The condition that would count as a failure.
+- Trial count. If it is one demo, write "one demo."
+- The command, gain, or checkpoint.
+- What you will not release.
+
+Planned work stays marked planned.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A mean with no trial count | The table is not interpretable | Add the count or call it a demo |
+| Missing platform version | Nobody can rerun it | Write the version |
+| Planned trials written as done | Fabricated evidence | Delete them |
+| The ledger uploaded inside an anonymous PDF | Identity leak if it names the lab | Keep it out of the review file |
 
 ## Output
 
 ```text
-[RSS reproducibility] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS recipe] complete / gaps
+[Result] <abstract claim>
+[Trials] <count or "one demo">
+[Version] <or missing>
+[Not released] <list>
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- Whether the submission system accepts code, and whether that file must be anonymous.

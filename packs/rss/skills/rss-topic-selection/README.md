@@ -1,5 +1,11 @@
 # rss-topic-selection
 
-Use when deciding whether RSS is the right venue rather than ICRA, IROS, and CoRL. Stops if the claim belongs somewhere else.
+Use when deciding whether a paper belongs at RSS rather than ICRA, IROS, or CoRL. Tests that the claim is a scientific result about robots, not a systems demo with no question. Does not audit the PDF.
 
-Copy this folder so `SKILL.md` is inside `~/.claude/skills/rss-topic-selection/`, `~/.agents/skills/rss-topic-selection/`, or `~/.gemini/config/skills/rss-topic-selection/`.
+Copy this folder so `SKILL.md` is directly inside it.
+
+| Agent | Every project |
+|---|---|
+| Claude Code | `~/.claude/skills/rss-topic-selection/` |
+| Codex | `~/.agents/skills/rss-topic-selection/` |
+| Antigravity | `~/.gemini/config/skills/rss-topic-selection/` |

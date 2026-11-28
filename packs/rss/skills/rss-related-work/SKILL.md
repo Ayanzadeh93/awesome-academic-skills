@@ -1,37 +1,46 @@
 ---
 name: rss-related-work
-description: Use when drafting related work for RSS. Keeps ICRA, IROS, and CoRL and third-person self-citation.
+description: Use when writing RSS related work. Keeps the closest robotic result, including ones that contradict the claim, and does not hide self-citations. Does not survey all of machine learning.
 ---
 
-# RSS: related work
+# RSS related work
 
-Search RSS, then ICRA, IROS, and CoRL. Keep a paper only if you can say what it does not do.
+Use this for the literature section. Start from `skills/shared/literature/` if you do not yet have a reading list.
 
-While the copy is anonymous, cite the authors' own papers in the third person. Use the shared literature skill for the reading list.
+## What to retrieve
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Keep a paper only if you can finish "they do not do this," or "they contradict this." Search in this order:
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+1. RSS, ICRA, and IROS on the same question.
+2. CoRL if the claim is a learned policy.
+3. The paper this work extends, including the authors' own.
+4. The strongest contradictory result. Do not drop it because it is awkward.
+
+An ML citation counts only when the robotics claim depends on it.
+
+## Anonymity
+
+Open https://roboticsconference.org/information/authorinfo and follow that year's review mode. If the review is anonymous, cite your own papers in the third person and do not link a lab page. Do not anonymize the bibliography unless the call says to. If the review is not anonymous, do not strip author names that the call expects to see.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The contradictory paper is missing | The claim looks untested | Add it and say what differs |
+| "We are the first" with no query | Unsupported | Name the search or delete "first" |
+| A lab URL in an anonymous year | Identity leak | Remove it |
+| Bibliography replaced with Anonymous when the call does not ask for that | Reviewers cannot check the prior work | Restore the references |
 
 ## Output
 
 ```text
-[RSS related-work] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS related work] ready / gaps
+[Closest paper] <citation> — does not: <one clause>
+[Contradiction kept] <citation or none found>
+[Unverified] <list or none>
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- The review mode for that year.
+- https://roboticsconference.org/information/authorinfo

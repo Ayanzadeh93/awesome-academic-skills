@@ -1,37 +1,42 @@
 ---
 name: vis-topic-selection
-description: Use when deciding whether IEEE VIS is the right venue rather than CHI, EuroVis, and a graphics conference if the claim is rendering rather than how a person reads the picture. Stops if the claim belongs somewhere else.
+description: Use when deciding whether a paper belongs at IEEE VIS rather than CHI, EuroVis, or a graphics venue. Tests that the claim is about how a person reads a visual encoding. Does not audit the PDF.
 ---
 
-# IEEE VIS: topic selection
+# IEEE VIS topic selection
 
-Claim test: The claim is that a visual encoding helps a person see something. A model with a chart in the appendix is not a VIS paper. Name the task the reader can do with the picture.
+Use this before a draft exists. The PDF audit is `vis-submission`.
 
-If the claim fails, name the other venue and stop. Do not start a template.
+Guidelines: https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+IEEE VIS full papers are about visualization: a visual encoding, a technique, a system for looking at data, or a study of how people read pictures of data. A model with a chart in the appendix is not a VIS paper. A rendering paper whose point is the image, not the reading task, belongs at a graphics venue. A general interface study belongs at CHI.
 
-- https://ieeevis.org/
-- https://ieeevis.org/
+## The claim test
+
+Write one sentence: a person can do task T better, or differently, because of encoding E. Name the person. If nobody tried the encoding, the paper has to say so.
+
+VIS 2026 full papers are the track these skills cover. Short papers and posters have their own calls. Do not use this skill for those until you have opened them.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to CHI or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| No visual encoding and no reading task | Out of scope. The 2026 page lists out-of-scope papers as a desk-reject reason | Move the paper or rewrite the claim |
+| A graphics or vision result with a chart added | The claim is the model, not the visualization | Send it to that venue |
+| The same paper under review at EuroVis or CHI | Dual submission if those calls forbid it | Pick one |
+| "Users" with no task | Reviewers cannot tell what the picture is for | Name the task |
 
 ## Output
 
 ```text
-[IEEE VIS topic-selection] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[VIS topic] submit / move
+[Encoding] <one line or missing>
+[Task] <one line or missing>
+[People] tried it / nobody did, stated / overclaimed
+[Track] full papers / wrong track
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
-- Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
-- VIS short papers and posters are separate calls. Confirm which one you are writing.
+- Full, short, and poster deadlines. They differ.
+- https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines

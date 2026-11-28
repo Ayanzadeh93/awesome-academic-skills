@@ -1,37 +1,46 @@
 ---
 name: iros-review-process
-description: Use when reading IROS reviews before any rewrite. Does not draft the response.
+description: Use when reading IROS reviews before any rewrite. Separates a factual error about the robot from a preference for a different platform. Does not draft a response.
 ---
 
-# IROS: review process
+# IROS review process
 
-Separate a factual error, missing evidence, and a preference. A score without a reason does not get a new experiment.
+Use this when the reviews arrive and before `iros-author-response`.
 
-Response rule: Read the current IEEE RAS review instructions. Do not assume a CVPR one-page PDF.
+Do not assume a one-page CVPR rebuttal. The 2026 call page used here does not state a rebuttal length. Open https://2026.ieee-iros.org/contribute/call-for-papers/ and the year's review instructions before you write anything. If there is no response phase, stop after this skill.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## How to read a review
 
-- https://2026.ieee-iros.org/contribute/call-for-papers/
-- https://2026.ieee-iros.org/contribute/call-for-papers/
+Mark each comment as:
+
+- Factual. They misread the platform, the simulator, or a table.
+- Missing evidence. The claim needs a baseline or a trial count you do not have.
+- Clarity. A figure they could not follow.
+- Preference. They wanted a different robot. Answer only if it is one sentence.
+
+A comment that a simulation must be rewritten as a field study is missing evidence only if your paper claimed the field. If you labeled the simulator, say so and do not invent a deployment.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Starting a new robot campaign because a reviewer asked | The calendar will not allow it | Say what you already ran |
+| Treating a platform preference as a required experiment | The response answers the wrong thing | Leave it, and say why |
+| Ignoring a reviewer who confused simulation with hardware | The error stands | Point at the method |
+| Adding a public video URL to persuade a reviewer | Anonymity break | Keep the response as anonymous as the paper |
 
 ## Output
 
 ```text
-[IROS review-process] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[IROS reviews] <count>
+[Response phase exists] yes/no/not checked
+[Can change the decision] <ids>
+[Leave unanswered] <ids and why>
+[Next skill] iros-author-response or stop
 ```
 
 ## Reverify each cycle
 
-- IROS 2026 call: up to 8 pages, US letter, and the count includes references and appendices. There is no paid extra page. This replaced the old 6+2 model.
-- Read the current IEEE RAS review instructions. Do not assume a CVPR one-page PDF.
-- Confirm the official poster or session format. Do not copy a board size from another conference.
+- Whether a response exists, its length, and the timezone.
+- Whether the PDF may change during the response.
+- https://2026.ieee-iros.org/contribute/call-for-papers/

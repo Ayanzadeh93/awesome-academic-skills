@@ -1,37 +1,45 @@
 ---
 name: rss-review-process
-description: Use when reading RSS reviews before any rewrite. Does not draft the response.
+description: Use when reading RSS reviews before any rewrite. Separates a challenge to the claim from a request for a different paper. Does not draft the response.
 ---
 
-# RSS: review process
+# RSS review process
 
-Separate a factual error, missing evidence, and a preference. A score without a reason does not get a new experiment.
+Use this when the reviews arrive. Do not write the response here.
 
-Response rule: Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
+No rebuttal length is stored. Do not import a CVPR one-page PDF. Open the current RSS instructions. If there is no response, stop.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## How to read a review
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+Mark each comment as:
+
+- Factual. They misread the claim or the platform.
+- A real challenge. They named an observation that would falsify the claim, and you did not run it.
+- Clarity.
+- Preference. They wanted a systems paper or a different robot.
+
+A challenge you cannot answer with a log does not get a promised experiment unless you have already run it.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Promising a new robot study inside a short response window | The study will not be real | Say what you ran |
+| Treating "I wanted IROS" as a required rewrite | The response answers the wrong paper | One sentence, then stop |
+| Missing the review that actually falsifies the claim | The decision follows that review | Answer it first |
+| A public URL added to an anonymous response | Identity leak | Keep the response as anonymous as the paper |
 
 ## Output
 
 ```text
-[RSS review-process] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS reviews] <count>
+[Response phase] yes/no/not checked
+[Claim challenges] <ids>
+[Preferences] <ids>
+[Next] rss-author-response or stop
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- Whether a response exists, the length, and the timezone.
+- https://roboticsconference.org/information/authorinfo

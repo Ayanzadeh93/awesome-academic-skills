@@ -1,37 +1,44 @@
 ---
 name: rss-author-response
-description: Use when writing the RSS author response or revision. Stays inside the live limit and does not add a new claim.
+description: Use when RSS has opened an author response. Answers challenges to the claim with evidence already in hand. Does not add a new result or assume a CVPR page limit.
 ---
 
-# RSS: author response
+# RSS author response
 
-Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
+Use this after `rss-review-process`. If the live instructions have no response, do not write one.
 
-Put the evidence in the response. Stay anonymous. Do not add a contribution the submitted paper did not make.
+No length is stored. Read the year's form before the first sentence. https://roboticsconference.org/information/authorinfo
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+## What goes in the response
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+For each challenge that could falsify the claim:
+
+1. The reviewer and the point.
+2. The evidence you already have.
+3. Where it is in the paper.
+4. The camera-ready sentence you will change, if any.
+
+Do not add a contribution. Stay inside whatever anonymity rule the paper used.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| A new number that is not in a log | Fabricated evidence | Omit it |
+| A one-page PDF when the form is a text box | Wrong artifact | Use the form |
+| Over the posted limit | The response may be unread | Cut to the challenges |
+| Identity added to persuade a reviewer | Anonymity break, if that year is anonymous | Remove it |
 
 ## Output
 
 ```text
-[RSS author-response] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS response] phase exists: yes/no
+[Within the posted limit] yes/no/unchecked
+[Challenges answered] <ids>
+[New numbers] none or <log id>
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- Existence, length, figures, and whether the PDF may change.
+- Deadline and timezone.

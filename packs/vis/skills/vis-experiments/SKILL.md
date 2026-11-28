@@ -1,37 +1,43 @@
 ---
 name: vis-experiments
-description: Use when choosing the evidence for a IEEE VIS claim. Does not fill the submission form.
+description: Use when choosing IEEE VIS evidence for one encoding claim. Covers the task, who tried it, and the picture that shows the encoding. Does not treat a model score as a visualization result.
 ---
 
-# IEEE VIS: experiments
+# IEEE VIS experiments
 
-The task a person can do with the visualization, who tried it or that nobody did, and the picture that shows the encoding.
+Use this to decide the evidence. Consent and pay belong to `skills/shared/study-ethics/`. Extra images belong to `vis-supplementary`.
 
-A number needs a run. Do not type a cell from memory.
+## The evidence the claim needs
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+1. The task, specific enough that another lab could pose it.
+2. Who tried the encoding. If nobody did, the paper says the evidence is a case study, a usage scenario, or an argument, and it does not say "users preferred."
+3. The picture of the encoding. A pipeline diagram is not that picture.
+4. One alternative encoding or representation the reader can compare.
+5. What the encoding fails to show.
 
-- https://ieeevis.org/
-- https://ieeevis.org/
+A quantitative study needs a count you actually ran. A qualitative study needs notes you actually have. Do not invent quotes.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to CHI or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| "Users" and there were no sessions | The claim is false | Relabel the evidence |
+| No picture of the encoding in the first half of the paper | Reviewers cannot see the contribution | Move the figure |
+| A model metric used as the only result | That is not a visualization finding | Add the task evidence or change venues |
+| Quotes that are not in the notes | Fabricated evidence | Delete them |
+| No failure of the encoding | The paper reads as a demo | Include the case you already saw |
 
 ## Output
 
 ```text
-[IEEE VIS experiments] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[VIS evidence] sufficient / missing
+[Task] <one line>
+[Who] <participants and count, or nobody>
+[Encoding figure] <id or missing>
+[Alternative] <name or missing>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
-- Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
-- VIS short papers and posters are separate calls. Confirm which one you are writing.
+- What the full-paper call expects in an evaluation section.
+- https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines

@@ -1,37 +1,35 @@
 ---
 name: rss-oral
-description: Use when cutting an accepted RSS paper into the assigned talk slot.
+description: Use when turning an accepted RSS paper into a talk. States the falsifiable claim and one result inside the assigned slot. Does not design the demo booth.
 ---
 
-# RSS: oral
+# RSS oral
 
-Confirm the minutes. One claim, one figure, one result. Numbers come from the accepted paper.
+Use this after the session type is known. A demo session is not this skill. Confirm the minutes. No slot length is stored here.
 
-Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+The sentence the room should repeat is the claim, including what would have falsified it. Then one result. If it was a simulation, say so. Numbers come from the camera-ready paper.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
-
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+Do not tour related work. Questions go on a backup slide. Do not invent a trial on stage.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Slides past the slot | The result is never shown | Cut to claim and one result |
+| A number that is not in the paper | The talk and the paper disagree | Use the camera-ready cell |
+| Simulation described as hardware | The talk overclaims | Name the simulator out loud |
+| A demo video that was not in the submission | The talk adds a result | Do not play it |
 
 ## Output
 
 ```text
-[RSS oral] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS oral] <minutes> confirmed: yes/no
+[Claim spoken] <one line>
+[Setting said aloud] robot / simulation / demo
+[Slides] <count>
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- Slot length, and whether questions are inside the clock.
+- Slide upload deadline and format.

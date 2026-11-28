@@ -1,41 +1,63 @@
 ---
 name: vis-submission
-description: Use when auditing a IEEE VIS manuscript before upload. Checks the live call, the template, and anonymity.
+description: Use when auditing an IEEE VIS 2026 full paper before upload. Checks the 9-plus-2 page split, the current VGTC template, blind mode, and the stated desk-reject reasons. Does not write the paper.
 ---
 
-# IEEE VIS: submission
+# IEEE VIS submission
 
-The claim is that a visual encoding helps a person see something. A model with a chart in the appendix is not a VIS paper. Name the task the reader can do with the picture.
+Run this on the built full paper. Venue choice is `vis-topic-selection`. Studies with people also need `skills/shared/study-ethics/`.
 
-Format: The template named in that year's kit. It is not the CVPR kit and not the SIGGRAPH kit unless the call says so.
+Guidelines: https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines
+Template: https://tc.computer.org/vgtc/publications/journal
 
-Length: No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
+VIS 2026 snapshot: papers are strictly limited to up to 9 pages of content plus up to 2 pages of further material. Those final two pages include references, links to supplemental material, figure credits, and acknowledgements. The template changed in 2024 and the guidelines say it continues to evolve. Download the current VGTC journal template. Do not use a CVPR, CHI, or pre-2024 VIS file.
 
-Anonymity: Follow the current double-blind rule. Remove names from the PDF and the metadata.
+Both double-blind and single-blind submissions are allowed. Double-blind is recommended. The PDF, the supplement, and the form must use the same mode.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+The guidelines say some papers may be desk-rejected before review if they are clearly out of scope, written so poorly that a reader cannot follow them, formatted wrong, obviously below the venue, or otherwise not appropriate. Formatting is not a camera-ready problem. It is a submission problem.
 
-- https://ieeevis.org/
-- https://ieeevis.org/
+## Mechanical sweep
 
-## Failure table
+```bash
+pdfinfo paper.pdf | grep -E '^Pages:|^Author:' || true
+pdftotext -q paper.pdf - | awk 'END { print NR " text-lines" }'
+pdftotext -q paper.pdf - | grep -nEi \
+  'github\.com|our (previous|prior) (paper|system)|acknowledg' \
+  || true
+```
+
+Count pages in a viewer. Under the 2026 rule, pages 1–9 are content and pages 10–11 may hold only references, supplemental links, figure credits, and acknowledgements. A twelfth page is over the cap. `Author` metadata is a problem in double-blind review. An acknowledgement hit is a problem in double-blind review even though the guidelines place that section in the last two pages. Identifying thanks wait until camera-ready.
+
+## Desk-reject table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to CHI or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| More than 9 content pages, or more than 2 pages after them | Over the 2026 strict limit | Cut. Do not shrink the template |
+| Content hiding in the last two pages | Those pages are not for new results | Move it into the 9 or delete it |
+| Old or non-VGTC template | Formatting desk reject | Rebuild from the current kit |
+| Double-blind PDF with names, a lab URL, or identifying acknowledgements | Anonymity failure | Strip them. Check metadata |
+| Single-blind form and a double-blind PDF, or the reverse | The submission is inconsistent | Pick one mode |
+| No encoding and no task | Out of scope | This is not a full VIS paper |
+| Prose that hides the claim | The guidelines name poor communication as a desk-reject reason | Rewrite the first page. Use `vis-writing-style` |
 
 ## Output
 
 ```text
-[IEEE VIS submission] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[VIS submission] ready / blocked
+[Content pages] <count> of 9
+[Trailing pages] <count> of 2
+[Template] current VGTC / wrong
+[Blind mode] double / single / mixed
+[Sweep] clean / hits
+[Study ethics] not a human study / complete / missing
+[Fix queue] <ordered blockers>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
-- Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
-- VIS short papers and posters are separate calls. Confirm which one you are writing.
+- The 9+2 split.
+- The template revision date.
+- Whether both blind modes are still allowed.
+- The full-paper deadline and timezone.
+- Desk-reject reasons on the live page.
+- https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines

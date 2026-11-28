@@ -1,5 +1,11 @@
 # rss-camera-ready
 
-Use after acceptance at RSS to restore names and apply only the edits the response promised.
+Use after an RSS acceptance to produce the proceedings PDF. Restores author information the review copy removed, keeps the template unmodified, and embeds fonts. Does not add a new result.
 
-Copy this folder so `SKILL.md` is inside `~/.claude/skills/rss-camera-ready/`, `~/.agents/skills/rss-camera-ready/`, or `~/.gemini/config/skills/rss-camera-ready/`.
+Copy this folder so `SKILL.md` is directly inside it.
+
+| Agent | Every project |
+|---|---|
+| Claude Code | `~/.claude/skills/rss-camera-ready/` |
+| Codex | `~/.agents/skills/rss-camera-ready/` |
+| Antigravity | `~/.gemini/config/skills/rss-camera-ready/` |

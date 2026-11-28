@@ -1,37 +1,44 @@
 ---
 name: vis-reproducibility
-description: Use when recording the split, metric, and command behind a IEEE VIS result.
+description: Use when recording how an IEEE VIS study or case study was produced. Covers the task script, the encoding parameters, and what will not be released. Does not design the study.
 ---
 
-# IEEE VIS: reproducibility
+# IEEE VIS reproducibility
 
-One ledger row for the number in the abstract: data, split, metric, command, and run count. Mark unrun work as planned.
+Use this after `vis-experiments`. A public release is `vis-artifact`. People in the data also need `skills/shared/study-ethics/` and `skills/shared/datasets/`.
 
-If people are in the data, use the shared datasets and study-ethics skills.
+## What to record
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+One row for the result the abstract states:
 
-- https://ieeevis.org/
-- https://ieeevis.org/
+- The task script, or the case-study dataset and why it was chosen.
+- Encoding parameters a reader needs to rebuild the picture.
+- Participant count and compensation, if there were participants.
+- The analysis steps.
+- What you will not release. Interview audio is not a default public file.
+
+Planned sessions stay planned.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to CHI or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Abstract claim with no session or case behind it | The result is not auditable | Add the row or remove the claim |
+| Encoding parameters missing | Nobody can rebuild the figure | Write them down |
+| Protocol names the university in a double-blind PDF | Identity leak | Generalize it until camera-ready |
+| Planned interviews written as completed | Fabricated evidence | Delete them |
 
 ## Output
 
 ```text
-[IEEE VIS reproducibility] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[VIS recipe] complete / gaps
+[Evidence type] study / case / scenario
+[Participants] <count or none>
+[Encoding parameters] recorded / missing
+[Not released] <list>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
-- Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
-- VIS short papers and posters are separate calls. Confirm which one you are writing.
+- What an anonymous supplement may contain.
+- Institutional rules on interview data. This skill is not those rules.

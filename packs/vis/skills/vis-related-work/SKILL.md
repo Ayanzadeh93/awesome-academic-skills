@@ -1,37 +1,49 @@
 ---
 name: vis-related-work
-description: Use when drafting related work for IEEE VIS. Keeps CHI, EuroVis, and a graphics conference if the claim is rendering rather than how a person reads the picture and third-person self-citation.
+description: Use when writing IEEE VIS related work. Covers VIS, EuroVis, and CHI visualization papers, and keeps self-citations readable under whichever blind mode you chose. Does not survey all of computer graphics.
 ---
 
-# IEEE VIS: related work
+# IEEE VIS related work
 
-Search IEEE VIS, then CHI, EuroVis, and a graphics conference if the claim is rendering rather than how a person reads the picture. Keep a paper only if you can say what it does not do.
+Use this for the literature section. A reading list can start in `skills/shared/literature/`.
 
-While the copy is anonymous, cite the authors' own papers in the third person. Use the shared literature skill for the reading list.
+## What to retrieve
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Keep a paper only if you can finish "their encoding does not support this task." Search in this order:
 
-- https://ieeevis.org/
-- https://ieeevis.org/
+1. IEEE VIS, about the last five years, on the same task.
+2. EuroVis and CHI papers whose contribution is a visualization, not a general interface.
+3. The technique this encoding extends, including the authors' own.
+4. One foundational encoding paper. Not a history of the field.
+
+A graphics or machine-learning paper counts only when the encoding depends on it.
+
+## Blind mode
+
+VIS 2026 allows double-blind and single-blind. Double-blind is recommended. If you chose double-blind, cite your own papers in the third person and do not write "our VIS 2024 system." Leave the bibliography entries intact unless the guidelines say otherwise. If you chose single-blind, do not strip names the template expects. Pick one mode and use it in the PDF, the supplement, and the form.
+
+Guidelines: https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to CHI or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| No VIS or EuroVis paper on the same task | The section is the wrong field | Search those venues |
+| "Our previous system" in a double-blind PDF | Identity leak | Third person |
+| Names stripped in a single-blind PDF | The paper looks unfinished | Restore them, or switch mode |
+| "We are the first encoding" with no query | Unsupported | Name the search or delete "first" |
 
 ## Output
 
 ```text
-[IEEE VIS related-work] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[VIS related work] ready / gaps
+[Blind mode] double / single / not chosen
+[Closest encoding] <citation> — does not: <one clause>
+[Unverified] <list or none>
 ```
 
 ## Reverify each cycle
 
-- No page limit is stored. Open the current VGTC or IEEE VIS author kit before counting pages.
-- Read the current VIS rebuttal or revision rule. Full papers and short papers are different tracks.
-- VIS short papers and posters are separate calls. Confirm which one you are writing.
+- Whether both blind modes are still allowed.
+- The self-citation rule for the mode you chose.
+- https://ieeevis.org/year/2026/info/call-participation/paper-submission-guidelines

@@ -1,37 +1,45 @@
 ---
 name: iros-reproducibility
-description: Use when recording the split, metric, and command behind a IROS result.
+description: Use when recording how an IROS robot or simulation result was produced. Covers the platform, the seed or the trial count, and what the video does not contain. Does not design the experiment.
 ---
 
-# IROS: reproducibility
+# IROS reproducibility
 
-One ledger row for the number in the abstract: data, split, metric, command, and run count. Mark unrun work as planned.
+Use this after `iros-experiments` has chosen the evidence. A public code release belongs to `iros-artifact`.
 
-If people are in the data, use the shared datasets and study-ethics skills.
+## What to record
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+One row for the number the abstract quotes:
 
-- https://2026.ieee-iros.org/contribute/call-for-papers/
-- https://2026.ieee-iros.org/contribute/call-for-papers/
+- Robot model, or simulator and version.
+- Task and metric.
+- Trial count. A single demo is a demo, not a mean.
+- The command, controller gains, or checkpoint that produced the run.
+- What you will not release, and why.
+
+Mark anything not yet run as planned. A planned trial cannot appear as a result.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Abstract number with no trial behind it | The result is not auditable | Add the row or remove the number |
+| Simulator version missing | Nobody can rerun it | Write the version you used |
+| A mean with no trial count | The table hides the sample | Add the count |
+| Planned runs written as completed | Fabricated evidence | Mark them planned or delete them |
+| The ledger names the lab in a file you will upload | Anonymity break | Keep the ledger out of the review PDF |
 
 ## Output
 
 ```text
-[IROS reproducibility] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[IROS recipe] complete / gaps
+[Result] <what the abstract claims>
+[Trials] <count>
+[Platform version] <or missing>
+[Planned work written as done] <list or none>
 ```
 
 ## Reverify each cycle
 
-- IROS 2026 call: up to 8 pages, US letter, and the count includes references and appendices. There is no paid extra page. This replaced the old 6+2 model.
-- Read the current IEEE RAS review instructions. Do not assume a CVPR one-page PDF.
-- Confirm the official poster or session format. Do not copy a board size from another conference.
+- Whether PaperPlaza allows an anonymous code file, and the size cap.
+- The 6 MB paper cap. A log dump does not go in the PDF.

@@ -1,37 +1,41 @@
 ---
 name: iros-writing-style
-description: Use when revising sentences for a IROS reviewer. Does not check the PDF page count.
+description: Use when revising IROS prose. Puts the robot, the task, and the result on the first page, and refuses a simulation result written as a field result. Does not check the page count.
 ---
 
-# IROS: writing style
+# IROS writing style
 
-Lead with the claim this venue reviews. Say what the robot or the system does. A simulation-only result has to be labeled as simulation. A 1-minute video, at most 10 MB, MPG, MPEG, or MP4, is optional. The 2026 call set the video re-upload at 5 March 2026, 23:59 PST. Confirm the year.
+Use this on the sentences. The page count and the 6 MB cap belong to `iros-submission`.
 
-Do not open with a history of the field. A number in the prose needs a table or a stated source.
+## What the first page has to do
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Name the platform and the task. A reader who stops after the introduction should know what changed for that robot. "We propose a novel framework" is not a result.
 
-- https://2026.ieee-iros.org/contribute/call-for-papers/
-- https://2026.ieee-iros.org/contribute/call-for-papers/
+If the evidence is simulation, say the simulator in the introduction, not in a footnote. If the evidence is a robot, name it. Do not write a field deployment you did not run.
+
+The 2026 call counts references and appendices inside the 8 pages. Extra explanation that does not change the claim comes out. Do not shrink the template.
+
+Call: https://2026.ieee-iros.org/contribute/call-for-papers/
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| The robot appears only in the experiments | Reviewers do not know the setting | Move the platform to the first page |
+| Simulation written as "real-world" | The result is overclaimed | Name the simulator |
+| A related-work tour before the claim | The contribution is late | One paragraph of context, then the claim |
+| A number with no table or section | The sentence is not auditable | Point at the table or delete the number |
 
 ## Output
 
 ```text
-[IROS writing-style] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[IROS writing] ready / revise
+[Platform on page one] <name or missing>
+[Setting] robot / simulation / mixed up
+[Unsupported numbers] <list or none>
 ```
 
 ## Reverify each cycle
 
-- IROS 2026 call: up to 8 pages, US letter, and the count includes references and appendices. There is no paid extra page. This replaced the old 6+2 model.
-- Read the current IEEE RAS review instructions. Do not assume a CVPR one-page PDF.
-- Confirm the official poster or session format. Do not copy a board size from another conference.
+- Whether the page cap still includes references. The 2026 call does.
+- The template's heading style. Do not invent a required "contributions" box unless the kit has one.

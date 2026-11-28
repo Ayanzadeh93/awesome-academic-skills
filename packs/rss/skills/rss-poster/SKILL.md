@@ -1,37 +1,41 @@
 ---
 name: rss-poster
-description: Use when laying out a RSS poster or demo board. Confirms the format before choosing a size.
+description: Use when RSS assigns a poster or a demo station. Confirms the format before printing, and keeps the falsifiable claim readable. Does not build the talk.
 ---
 
-# RSS: poster
+# RSS poster or demo station
 
-Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+Use this only if the acceptance mail says poster or demo. A talk uses `rss-oral`.
 
-Five blocks if it is a poster: claim, problem, method, result, follow-up. Do not paste the paper PDF onto a board.
+No board size is stored. Open the presenter page before you print. Do not reuse an IROS or CVPR board.
 
-Open the current call before acting on a number. If it disagrees with this file, follow the live page.
+Author page: https://roboticsconference.org/information/authorinfo
 
-- https://roboticsconference.org/information/authorinfo
-- https://roboticsconference.org/information/authorinfo
+## What goes on it
+
+Five blocks if it is a poster: the claim, what would falsify it, the platform, the result, and a way to follow up. A demo station needs the same claim on a sheet the visitor can read without the screen.
+
+A QR code, if allowed, goes to the public paper.
 
 ## Failure table
 
 | Finding | Result | Fix |
 |---|---|---|
-| Using another venue's template or a stored cap from the wrong year | Desk reject or a wasted cycle | Rebuild from the call above |
-| A claim this venue does not review | Early reject | Move it to ICRA or the venue named in the topic test |
-| Identity left in a review file the call says must be anonymous | Anonymity failure | Strip names, grants, and identifying URLs |
+| Size copied from another conference | It does not fit | Rebuild at the confirmed size |
+| The PDF scaled onto the board | Unreadable | Use the five blocks |
+| A demo with no claim card | Visitors see a robot and not a result | Print the sentence |
+| QR code to a private URL | The follow-up fails | Point at the public paper |
 
 ## Output
 
 ```text
-[RSS poster] ready / blocked / not this stage
-[Checked URL] <url or not opened>
-[Blocker] <one line or none>
+[RSS poster] format confirmed: poster / demo / unverified
+[Size] <dimensions or unverified>
+[Claim visible without the screen] yes/no
+[QR] none / public paper
 ```
 
 ## Reverify each cycle
 
-- The standing RSS author page says RSS 2025 had no page-length requirement. Papers have often been about 8 pages. A 15-page paper is not an automatic reject, but the length has to be necessary. Confirm the current year. Do not treat 8 as a cap.
-- Read the current RSS rebuttal or discussion rule. Do not import a CVPR PDF.
-- Demos are a track, not a poster pasted from the paper. Confirm the current demo format.
+- Poster versus demo, and the setup rules.
+- Print or shipping deadline.
