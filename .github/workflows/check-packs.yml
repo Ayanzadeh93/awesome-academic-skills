@@ -1,0 +1,17 @@
+name: Check packs
+
+on:
+  pull_request:
+  push:
+    branches: [main, draft]
+
+permissions:
+  contents: read
+
+jobs:
+  packs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check pack layout
+        run: python3 .github/scripts/check_packs.py
