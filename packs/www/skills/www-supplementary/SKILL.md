@@ -7,7 +7,7 @@ description: Use when splitting a paper for The Web Conference from material rev
 
 Use this to decide what leaves the main file. Do not use it to hide a weak result.
 
-The main file has to carry The Web Conference claim. A supplement is not a way around a cap you have not even opened.
+The main file has to carry the Web claim. A supplement is not a way around a cap you have not even opened.
 
 Stored rule: No The Web Conference page limit is stored. Open the current call. Do not reuse a number from The Web Conference's sibling venues. Template and anonymity are whatever the current call for The Web Conference names. Sibling conferences in this list are SIGIR, KDD, or WWW's own tracks.
 

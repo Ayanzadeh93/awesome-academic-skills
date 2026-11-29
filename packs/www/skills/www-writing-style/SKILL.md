@@ -7,7 +7,7 @@ description: Use when revising sentences for a reviewer at The Web Conference. P
 
 Use this on prose. The page count belongs to `www-submission`. Anonymity belongs there too.
 
-Lead with The Web Conference claim. Do not open with a history of the field. Do not leave another conference's template language in the introduction.
+Lead with the Web claim. Do not open with a history of the field. Do not leave another conference's template language in the introduction.
 
 ## What the first page has to do
 
