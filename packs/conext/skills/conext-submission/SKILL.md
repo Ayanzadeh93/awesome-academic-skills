@@ -34,7 +34,7 @@ for t in pdfinfo pdftotext pdffonts; do command -v $t >/dev/null || { echo "STOP
 pdfinfo "$F" | grep -E '^(Pages|Page size|Author|Title):'
 echo "pages where main parts start:"
 n=$(pdfinfo "$F" | awk '/^Pages/{print $2}')
-for p in $(seq 1 "$n"); do pdftotext -f $p -l $p "$F" - | grep -nE '^(References|REFERENCES|A +[A-Z]|Ethic|ETHIC)' | sed "s/^/p$p: /"; done
+for p in $(seq 1 "$n"); do pdftotext -f $p -l $p "$F" - | grep -nE '^(References|REFERENCES|A$|A +[A-Z]|Ethic|ETHIC)' | sed "s/^/p$p: /"; done
 pdftotext "$F" - | grep -niE 'ethic' || echo "NO ETHICS STATEMENT"
 pdftotext "$F" - | grep -nEi 'acknowledg|funded by|grant no|github|gitlab|\.edu\b|AS ?[0-9]{2,6}\b|our (previous|prior|earlier)' || true
 grep -nEi 'github|technical report|thesis|to appear|submitted|personal' "$B" || true
