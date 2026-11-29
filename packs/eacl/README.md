@@ -12,17 +12,17 @@ Call: https://aclrollingreview.org/cfp
 | [eacl-workflow](skills/eacl-workflow/) | Use when ordering work toward EACL. Hands off to the stage skill instead of writing the paper. |
 | [eacl-writing-style](skills/eacl-writing-style/) | Use when revising prose for EACL. Does not check the PDF page count. |
 | [eacl-related-work](skills/eacl-related-work/) | Use when drafting related work for EACL. Keeps the sibling venues and third-person self-citation. |
-| [eacl-experiments](skills/eacl-experiments/) | Use when choosing evidence for a EACL claim. Does not fill the submission form. |
-| [eacl-reproducibility](skills/eacl-reproducibility/) | Use when recording the split, metric, and command behind a EACL result. |
-| [eacl-supplementary](skills/eacl-supplementary/) | Use when splitting a EACL paper between the main file and extra material. |
+| [eacl-experiments](skills/eacl-experiments/) | Use when choosing evidence for an EACL claim. Does not fill the submission form. |
+| [eacl-reproducibility](skills/eacl-reproducibility/) | Use when recording the split, metric, and command behind an EACL result. |
+| [eacl-supplementary](skills/eacl-supplementary/) | Use when splitting an EACL paper between the main file and extra material. |
 | [eacl-artifact](skills/eacl-artifact/) | Use when preparing an anonymous review artifact and a later public release for EACL. |
-| [eacl-submission](skills/eacl-submission/) | Use when auditing a EACL manuscript before upload. Checks the live call, the template, and anonymity. |
+| [eacl-submission](skills/eacl-submission/) | Use when auditing an EACL manuscript before upload. Checks the live call, the template, and anonymity. |
 | [eacl-commitment](skills/eacl-commitment/) | Use when committing an already reviewed ARR paper to EACL. Checks the commitment form. Does not replace arr-submission. |
 | [eacl-review-process](skills/eacl-review-process/) | Use when reading EACL reviews before any rewrite. Does not draft the response. |
 | [eacl-author-response](skills/eacl-author-response/) | Use when writing the EACL author response or revision. Stays inside the live limit and does not add a new claim. |
 | [eacl-camera-ready](skills/eacl-camera-ready/) | Use after acceptance at EACL to restore names and apply only the edits the response promised. |
 | [eacl-oral](skills/eacl-oral/) | Use when cutting an accepted EACL paper into the assigned talk slot. |
-| [eacl-poster](skills/eacl-poster/) | Use when laying out a EACL poster. Confirms the board before choosing a size. |
+| [eacl-poster](skills/eacl-poster/) | Use when laying out an EACL poster. Confirms the board before choosing a size. |
 
 ## Install
 
