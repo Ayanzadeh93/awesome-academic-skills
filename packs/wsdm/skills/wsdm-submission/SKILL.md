@@ -33,6 +33,9 @@ for p in $(seq 1 "$n"); do t=$(pdftotext -f $p -l $p "$F" -)
 echo "ethics starts on page ${eth:-MISSING}; references on page ${ref:-MISSING}"
 [ -n "$eth" ] && [ -n "$ref" ] && [ "$eth" -gt "$ref" ] && echo "ETHICS IS AFTER REFERENCES"
 pdftotext "$F" - | grep -nEi 'acknowledg|our (company|platform|team|lab|previous|prior|earlier)|we (previously|recently) (proposed|published)|github\.com|huggingface\.co' || echo "no identity phrase"
+# Lines that already occur before the references are running heads, not appendix headings.
+pdftotext -l 2 "$F" - | tr '\f' '\n' | grep . > heads.tmp
+[ -n "$ref" ] && pdftotext -f "$ref" "$F" - | tr '\f' '\n' | grep -vxFf heads.tmp | grep -nE '^(APPENDIX|Appendix)|^[A-C]$|^[A-C] +[A-Z][A-Za-z-]+( [A-Za-z-]+){0,4}$' && echo "LOOK: a heading after the references. Appendices count toward the nine pages"
 pdffonts "$F" | awk 'NR>2 && $(NF-4)!="yes"{print "not embedded: "$1}'
 grep -RnE 'documentclass' --include='*.tex' . | grep -v 'sigconf,anonymous,review' || true
 ```

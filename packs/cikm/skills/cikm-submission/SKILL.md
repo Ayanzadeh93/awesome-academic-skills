@@ -33,7 +33,9 @@ echo "disclosure page ${g:-MISSING}, references page ${r:-MISSING}, total $n, li
 [ -n "$g" ] && [ -n "$r" ] && [ "$g" -gt "$r" ] && echo "DISCLOSURE MUST COME BEFORE REFERENCES"
 [ -n "$g" ] && [ "$g" -gt $((L+1)) ] && echo "BODY IS OVER THE LIMIT"
 [ -n "$r" ] && [ $((n-r+1)) -gt 3 ] && echo "REFERENCES MAY EXCEED 2 PAGES"
-[ -n "$r" ] && pdftotext -f "$r" "$F" - | tr '\f' '\n' | grep -nE '^(APPENDIX|Appendix|A +[A-Z]{2,})' && echo "APPENDIX AFTER REFERENCES: move it inside the $L pages"
+# Lines that already occur before the references are running heads, not appendix headings.
+pdftotext -l 2 "$F" - | tr '\f' '\n' | grep . > heads.tmp
+[ -n "$r" ] && pdftotext -f "$r" "$F" - | tr '\f' '\n' | grep -vxFf heads.tmp | grep -nE '^(APPENDIX|Appendix)|^[A-C]$|^[A-C] +[A-Z][A-Za-z-]+( [A-Za-z-]+){0,4}$' && echo "LOOK: a heading after the references. An appendix belongs inside the $L pages"
 pdfinfo "$F" | grep -E '^Author: +[^ ]' && echo "AUTHOR IN METADATA"
 pdftotext "$F" - | grep -nEi 'acknowledg|our (company|platform|previous|prior|earlier)|supported by|grant|github\.com|huggingface\.co' || echo "no identity phrase"
 pdffonts "$F" | awk 'NR>2 && $(NF-4)!="yes"{print "not embedded: "$1}'

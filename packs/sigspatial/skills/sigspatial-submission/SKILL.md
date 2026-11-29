@@ -31,9 +31,10 @@ n=$(pdfinfo "$F" | awk '/^Pages/{print $2}'); r=""; a=""
 for p in $(seq 1 "$n"); do t=$(pdftotext -f $p -l $p "$F" -)
   [ -z "$r" ] && echo "$t" | grep -qE '^(REFERENCES|References)$' && r=$p
   # "A Proofs" counts only after the references: before them it may be a sentence or a title.
-  pat='^(APPENDIX|Appendix|APPENDICES|Appendices)'; [ -n "$r" ] && pat="$pat|^A +[A-Z][A-Za-z ]+\$"
+  pat='^(APPENDIX|Appendix|APPENDICES|Appendices)'; [ -n "$r" ] && pat="$pat|^A\$|^A +[A-Z][A-Za-z-]+( [A-Za-z-]+){0,4}\$"
   [ -z "$a" ] && [ "$p" -gt 1 ] && echo "$t" | grep -qE "$pat" && a=$p; done
 echo "references on page ${r:-NOT FOUND} (body limit 10), appendix on page ${a:-none}, total $n"
+[ -n "$r" ] && [ "$r" -gt 11 ] && echo "OVER 10 PAGES BEFORE THE REFERENCES"
 [ -n "$a" ] && [ -n "$r" ] && [ "$a" -lt "$r" ] && echo "APPENDIX IS BEFORE REFERENCES: it counts as body"
 [ -n "$a" ] && [ $((n-a+1)) -gt 3 ] && echo "APPENDIX MAY EXCEED 2 PAGES"
 pdftotext "$F" - | grep -nEi 'chatgpt|language model|generative|copilot|claude|gemini' || echo "no AI statement: correct only if no tool created content"
