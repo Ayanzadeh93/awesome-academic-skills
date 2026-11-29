@@ -18,7 +18,7 @@ A reviewer who stops at the first page should know the claim, the reason it is a
 3. The result is a theorem, a table, or a named failure. It is not "we show improvements."
 4. Cut any sentence that would still be true if you submitted the paper somewhere else unchanged.
 
-Write the contribution as a security or privacy result. The pack id is sp. A cryptographic proof with no system belongs at CRYPTO or Eurocrypt. Do not reuse a USENIX Security page cap.
+Write the contribution as a security or privacy result. A cryptographic proof with no system belongs at CRYPTO or Eurocrypt. Do not reuse a USENIX Security page cap.
 
 A number in the prose needs a table, a theorem, or a stated source. Do not type it from memory.
 
