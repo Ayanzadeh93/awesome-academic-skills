@@ -29,6 +29,9 @@ n=$(pdfinfo "$F" | awk '/^Pages/{print $2}'); ref=""
 for p in $(seq 1 "$n"); do pdftotext -f $p -l $p "$F" - | grep -qE '^(REFERENCES|References)$' && { ref=$p; break; }; done
 [ -n "$ref" ] && echo "references begin on page $ref (limit $LIMIT)" || echo "NO REFERENCES HEADING FOUND"
 [ -n "$ref" ] && [ "$ref" -gt $((LIMIT+1)) ] && echo "OVER THE LIMIT"
+# Lines that already occur before the references are running heads, not appendix headings.
+pdftotext -l 2 "$F" - | tr '\f' '\n' | grep . > heads.tmp
+[ -n "$ref" ] && pdftotext -f "$ref" "$F" - | tr '\f' '\n' | grep -vxFf heads.tmp | grep -nE '^(APPENDIX|Appendix)|^[A-C]$|^[A-C] +[A-Z][A-Za-z-]+( [A-Za-z-]+){0,4}$' && echo "LOOK: a heading after the references. The call describes no appendix"
 pdftotext "$F" - | grep -nEi 'acknowledg|grant|award no|contract|DARPA|NSF [A-Z0-9-]+|distribution statement|approved for public release' || echo "no funding text"
 pdftotext "$F" - | grep -nEi 'github\.com|gitlab\.com|bitbucket|our (previous|prior|earlier)|we (previously|earlier) ' || echo "no repository or self text"
 pdftotext "$F" - | grep -nE 'Removed for blind review' || true

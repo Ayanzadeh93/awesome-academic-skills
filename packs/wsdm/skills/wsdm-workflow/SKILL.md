@@ -25,7 +25,7 @@ Call: https://www.wsdm-conference.org/2027/cffp.html · Registration: https://ww
 
 The row people miss is author registration. It is earlier than Early Bird, it is not on the call, and a paper with no valid registration risks exclusion from the proceedings.
 
-Nothing can be submitted to this edition any more. For the next one, keep the shape: abstract in mid-August, paper a week later, decision in early November. Dates for 2028 were not published.
+The calls for full papers, short papers, demos, the doctoral consortium, Industry Day, workshop proposals, tutorials, and the Cup were closed when this was read. Two doors were still open, both until 30 November 2026: papers for the accepted workshops (latest date, organizers decide: https://www.wsdm-conference.org/2027/accepted-workshops.html) and WSDM Day, a 2-page single-blind abstract on agents that may also be under review elsewhere (https://www.wsdm-conference.org/2027/cfp.html). For the next edition, keep the shape: abstract in mid-August, paper a week later, decision in early November. Dates for 2028 were not published.
 
 ## Summer plan
 

@@ -31,14 +31,17 @@ n=$(pdfinfo "$F" | awk '/^Pages/{print $2}'); r=""
 for p in $(seq 1 "$n"); do pdftotext -f $p -l $p "$F" - | grep -qE '^(REFERENCES|References)$' && { r=$p; break; }; done
 echo "references start on page ${r:-NOT FOUND}, limit 11, total $n"
 [ -n "$r" ] && [ "$r" -gt 12 ] && echo "OVER 11 PAGES"
-pdftotext "$F" - | tr '\f' '\n' | grep -nE '^(APPENDIX|Appendix|A +APPENDIX)' && echo "APPENDIX: not allowed"
+pdftotext "$F" - | tr '\f' '\n' | grep -nE '^(APPENDIX|Appendix)' && echo "APPENDIX: not allowed"
+# Lines that already occur before the references are running heads, not appendix headings.
+pdftotext -l 2 "$F" - | tr '\f' '\n' | grep . > heads.tmp
+[ -n "$r" ] && pdftotext -f "$r" "$F" - | tr '\f' '\n' | grep -vxFf heads.tmp | grep -nE '^[A-C]$|^[A-C] +[A-Z][A-Za-z-]+( [A-Za-z-]+){0,4}$' && echo "LOOK: a lettered heading after the references. Appendices are not allowed"
 pdftotext "$F" - | grep -nEi 'removed for (blind|double)|anonymi[sz]ed for|\[?(citation|reference) (omitted|removed)|blinded (citation|reference)' && echo "ICS FORBIDS OMITTED OR ANONYMIZED REFERENCES"
 pdftotext "$F" - | grep -nEi 'acknowledg|grant|our (previous|prior|earlier)|we (previously|earlier)|github\.com|gitlab' || echo "no identity phrase"
 pdffonts "$F" | awk 'NR>2 && $(NF-4)!="yes"{print "not embedded: "$1}'
 grep -RnE 'documentclass|geometry|enlargethispage|setlength|vspace\*?\{-|titlespacing|\\(tiny|scriptsize)|baselinestretch' --include='*.tex' --include='*.sty' . || true
 ```
 
-Read each hit of the last line. `geometry` and `setlength` are template changes. A negative `vspace` is one too, under a rule that says "in any way".
+The letter check looks after the references, where acmart prints appendix headings such as "A Proofs". An appendix placed before them shows up only to your eyes. Read each hit of the last line. `geometry` and `setlength` are template changes. A negative `vspace` is one too, under a rule that says "in any way".
 
 ## Read yourself
 

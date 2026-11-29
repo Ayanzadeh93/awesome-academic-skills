@@ -33,7 +33,9 @@ for p in $(seq 1 "$n"); do pdftotext -f $p -l $p "$F" - | grep -qE '^(REFERENCES
 if [ -z "$r" ]; then echo "NO REFERENCES HEADING"; else
   echo "references start on page $r, limit $L"
   [ "$r" -gt $((L+1)) ] && echo "CONTENT PAST THE LIMIT"
-  pdftotext -f "$r" "$F" - | tr '\f' '\n' | grep -nE '^(A|B|C|APPENDIX|Appendix|ACKNOWLEDG|Acknowledg)' && echo "CONTENT AFTER REFERENCES: not allowed past the limit"
+  # Lines that already occur before the references are running heads, not appendix headings.
+  pdftotext -l 2 "$F" - | tr '\f' '\n' | grep . > heads.tmp
+  pdftotext -f "$r" "$F" - | tr '\f' '\n' | grep -vxFf heads.tmp | grep -nE '^(APPENDIX|Appendix|ACKNOWLEDG|Acknowledg)|^[A-C]$|^[A-C] +[A-Z][A-Za-z-]+( [A-Za-z-]+){0,4}$' && echo "LOOK: a heading after the references. Content past the limit is not allowed"
 fi
 pdfinfo "$F" | grep -E '^Author: +[^ ]' && echo "AUTHOR IN METADATA"
 pdftotext "$F" - | grep -nEi 'our (company|platform|app|service|users|previous|prior|earlier)|funded by|grant|thank' || echo "no identity wording"
