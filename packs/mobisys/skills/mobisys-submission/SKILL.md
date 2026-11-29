@@ -31,7 +31,7 @@ pdftotext -l 1 "$F" - | head -25                                     # names mus
 pdftotext -l 1 "$F" - | grep -nEi 'anonymous|paper ?#|paper id|redacted|double.?blind' && echo "REMOVE"
 grep -RnE 'documentclass.*(anonymous|review|sigplan|9pt)' --include='*.tex' . && echo "CHECK class options"
 n=$(pdfinfo "$F" | awk '/^Pages/{print $2}')
-for p in $(seq 1 "$n"); do pdftotext -f $p -l $p "$F" - | grep -nE '^(REFERENCES|References|A +[A-Z])' | sed "s/^/page $p: /"; done
+for p in $(seq 1 "$n"); do pdftotext -f $p -l $p "$F" - | grep -nE '^(REFERENCES|References|A$|A +[A-Z])' | sed "s/^/page $p: /"; done
 # Text a person cannot see. Read what prints; do not only count it.
 pdftotext -layout "$F" - | grep -nEi 'ignore (all|previous)|as a reviewer|language model|positive review' || true
 grep -RnE 'textcolor\{white\}|color\{white\}|fontsize\{[0-3]' --include='*.tex' . || true
