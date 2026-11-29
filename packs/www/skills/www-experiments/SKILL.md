@@ -7,7 +7,7 @@ description: Use when choosing the evidence for one The Web Conference claim. Do
 
 Use this to decide what goes in the main paper. Reproduction details belong to `www-reproducibility`. Extra proofs and grids belong to `www-supplementary`.
 
-Put the evidence for The Web Conference claim in the pages the call counts. A number needs a run, a theorem needs a proof, and a study needs the method. Do not type a cell from memory. Reviewers are not required to open a supplement unless the call says they are.
+Put the evidence for the Web claim in the pages the call counts. A number needs a run, a theorem needs a proof, and a study needs the method. Do not type a cell from memory. Reviewers are not required to open a supplement unless the call says they are.
 
 Stored length, so you know what "main paper" means: No The Web Conference page limit is stored. Open the current call. Do not reuse a number from The Web Conference's sibling venues. Template and anonymity are whatever the current call for The Web Conference names. Sibling conferences in this list are SIGIR, KDD, or WWW's own tracks.
 
