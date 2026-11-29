@@ -53,7 +53,7 @@ The shorter checklists under `skills/` are the previous draft. The packs are the
 These remain in the repo. The shared skills above are the current versions.
 
 - [academic-slides](skills/presentations/academic-slides/)
-- [cvpr-poster](skills/presentations/cvpr-poster/)
+- [conference-poster-draft](skills/presentations/cvpr-poster/)
 
 ## Packs this repo does not copy
 
