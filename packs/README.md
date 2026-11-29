@@ -98,5 +98,12 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | High-performance distributed computing | HPDC | [packs/hpdc](hpdc/) | 14 |
 | Networking | CoNEXT | [packs/conext](conext/) | 14 |
 | Mobile systems | MobiSys | [packs/mobisys](mobisys/) | 14 |
+| Reconfigurable computing | FPGA | [packs/fpga](fpga/) | 14 |
+| Web search and data mining | WSDM | [packs/wsdm](wsdm/) | 14 |
+| Multimedia systems | MMSys | [packs/mmsys](mmsys/) | 14 |
+| Recommender systems | RecSys | [packs/recsys](recsys/) | 14 |
+| Geographic information systems | SIGSPATIAL | [packs/sigspatial](sigspatial/) | 14 |
+| High-performance computing | ICS | [packs/ics](ics/) | 14 |
+| Information and knowledge management | CIKM | [packs/cikm](cikm/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.
