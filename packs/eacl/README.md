@@ -17,6 +17,7 @@ Call: https://aclrollingreview.org/cfp
 | [eacl-supplementary](skills/eacl-supplementary/) | Use when splitting a EACL paper between the main file and extra material. |
 | [eacl-artifact](skills/eacl-artifact/) | Use when preparing an anonymous review artifact and a later public release for EACL. |
 | [eacl-submission](skills/eacl-submission/) | Use when auditing a EACL manuscript before upload. Checks the live call, the template, and anonymity. |
+| [eacl-commitment](skills/eacl-commitment/) | Use when committing an already reviewed ARR paper to EACL. Checks the commitment form. Does not replace arr-submission. |
 | [eacl-review-process](skills/eacl-review-process/) | Use when reading EACL reviews before any rewrite. Does not draft the response. |
 | [eacl-author-response](skills/eacl-author-response/) | Use when writing the EACL author response or revision. Stays inside the live limit and does not add a new claim. |
 | [eacl-camera-ready](skills/eacl-camera-ready/) | Use after acceptance at EACL to restore names and apply only the edits the response promised. |
