@@ -1,6 +1,6 @@
 ---
 name: eacl-submission
-description: Use when auditing a EACL manuscript before upload. Checks the live call, the template, and anonymity.
+description: Use when auditing an EACL manuscript before upload. Checks the live call, the template, and anonymity.
 ---
 
 # EACL: submission
