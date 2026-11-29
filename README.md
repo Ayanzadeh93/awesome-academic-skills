@@ -1,6 +1,6 @@
 # Awesome Academic Skills
 
-AI agent skills for computer science conferences. The current layout is a **pack per venue**. Each pack has 14 skills. Each skill has `SKILL.md`, `README.md`, and `references/sources.md`, plus install steps for Claude Code, Codex, and Antigravity.
+AI agent skills for computer science conferences. The current layout is a **pack per venue**. Most packs have 14 skills. ACL, EACL, EMNLP, and NAACL have 15, and ARR has 2. Each skill has `SKILL.md`, `README.md`, and `references/sources.md`, plus install steps for Claude Code, Codex, and Antigravity.
 
 This shape follows venue packs such as [Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills): a pack README, one folder per stage, and a plugin manifest. The text is written here. Their skill files are not copied.
 
