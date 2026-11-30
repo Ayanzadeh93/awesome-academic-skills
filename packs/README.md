@@ -95,5 +95,8 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Data management | VLDB | [packs/vldb](vldb/) | 14 |
 | Virtual reality | IEEE VR | [packs/vr](vr/) | 14 |
 | The Web | The Web Conference | [packs/www](www/) | 14 |
+| High-performance distributed computing | HPDC | [packs/hpdc](hpdc/) | 14 |
+| Networking | CoNEXT | [packs/conext](conext/) | 14 |
+| Mobile systems | MobiSys | [packs/mobisys](mobisys/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.
