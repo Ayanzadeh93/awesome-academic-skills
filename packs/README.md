@@ -80,6 +80,7 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Distributed computing | PODC | [packs/podc](podc/) | 14 |
 | Database theory | PODS | [packs/pods](pods/) | 14 |
 | Programming languages | POPL | [packs/popl](popl/) | 14 |
+| Programming languages | OOPSLA | [packs/oopsla](oopsla/) | 14 |
 | Computer networks | SIGCOMM | [packs/sigcomm](sigcomm/) | 14 |
 | Information retrieval | SIGIR | [packs/sigir](sigir/) | 14 |
 | Performance | SIGMETRICS | [packs/sigmetrics](sigmetrics/) | 14 |
