@@ -7,6 +7,8 @@ description: Use when auditing a RecSys paper and EasyChair form. Checks content
 
 Run this on the uploaded PDF. The policy lists concrete desk rejection examples. This file follows that list.
 
+Length, RecSys 2026: 8 content pages for a long paper and 4 pages for a short or past, present, and future paper. Figures, tables, appendices, and acknowledgements count. References do not.
+
 Call and policies, 2026: https://recsys.acm.org/recsys26/call/
 
 ## The list, turned into checks

@@ -105,5 +105,8 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Geographic information systems | SIGSPATIAL | [packs/sigspatial](sigspatial/) | 14 |
 | High-performance computing | ICS | [packs/ics](ics/) | 14 |
 | Information and knowledge management | CIKM | [packs/cikm](cikm/) | 14 |
+| File and storage systems | FAST | [packs/fast](fast/) | 14 |
+| Middleware and distributed systems | Middleware | [packs/middleware](middleware/) | 14 |
+| Innovative data systems | CIDR | [packs/cidr](cidr/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

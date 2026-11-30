@@ -81,17 +81,20 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 |---|---|
 | ASSETS | [assets](../assets/) |
 | BMVC | [bmvc](../bmvc/) |
+| CIDR | [cidr](../cidr/) |
 | CIKM | [cikm](../cikm/) |
 | CoNEXT | [conext](../conext/) |
 | CSCW | [cscw](../cscw/) |
 | DIS | [dis](../dis/) |
 | EACL | [eacl](../eacl/) |
+| FAST | [fast](../fast/) |
 | FPGA | [fpga](../fpga/) |
 | HPDC | [hpdc](../hpdc/) |
 | ICS | [ics](../ics/) |
 | IROS | [iros](../iros/) |
 | IUI | [iui](../iui/) |
 | MICCAI | [miccai](../miccai/) |
+| Middleware | [middleware](../middleware/) |
 | MMSys | [mmsys](../mmsys/) |
 | MobiSys | [mobisys](../mobisys/) |
 | NAACL | [naacl](../naacl/) |
