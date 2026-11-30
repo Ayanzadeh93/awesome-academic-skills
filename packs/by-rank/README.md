@@ -81,12 +81,15 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 |---|---|
 | ASSETS | [assets](../assets/) |
 | BMVC | [bmvc](../bmvc/) |
+| CoNEXT | [conext](../conext/) |
 | CSCW | [cscw](../cscw/) |
 | DIS | [dis](../dis/) |
 | EACL | [eacl](../eacl/) |
+| HPDC | [hpdc](../hpdc/) |
 | IROS | [iros](../iros/) |
 | IUI | [iui](../iui/) |
 | MICCAI | [miccai](../miccai/) |
+| MobiSys | [mobisys](../mobisys/) |
 | NAACL | [naacl](../naacl/) |
 | OOPSLA | [oopsla](../oopsla/) |
 | IEEE VIS | [vis](../vis/) |
