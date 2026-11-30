@@ -40,7 +40,7 @@ if [ -z "$r" ]; then echo "NO REFERENCES HEADING"; else
   pdftotext -f "$r" "$F" - | tr '\f' '\n' | grep -vxFf heads.tmp | grep -nE '^(APPENDIX|Appendix|ACKNOWLEDG|Acknowledg)|^[A-C]$|^[A-C] +[A-Z][A-Za-z-]+( [A-Za-z-]+){0,4}$' && echo "LOOK: a heading after the references. Content past the limit is not allowed"
 fi
 pdfinfo "$F" | grep -E '^Author: +[^ ]' && echo "AUTHOR IN METADATA"
-pdftotext "$F" - | grep -nEi 'our (company|platform|app|service|users|previous|prior|earlier)|funded by|grant|thank' || echo "no identity wording"
+pdftotext "$F" - | grep -nEi 'our (company|platform|app|service|users|previous|prior|earlier)|funded by|\bgrants?\b|thank' || echo "no identity wording"
 pdftotext "$F" - | grep -oE 'https?://[^ )]+' | sort -u
 pdftotext "$F" - | grep -nEi 'institutional review|IRB|ethics (board|committee|approval|review)|informed consent' || echo "no ethics statement: correct only without human subjects"
 grep -RnE 'documentclass' --include='*.tex' . | grep -v 'sigconf,anonymous' || true

@@ -79,12 +79,15 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 
 | Venue | Pack |
 |---|---|
+| ACSAC | [acsac](../acsac/) |
+| AsiaCCS | [asiaccs](../asiaccs/) |
 | ASSETS | [assets](../assets/) |
 | BMVC | [bmvc](../bmvc/) |
 | CIDR | [cidr](../cidr/) |
 | CIKM | [cikm](../cikm/) |
 | CoNEXT | [conext](../conext/) |
 | CSCW | [cscw](../cscw/) |
+| DATE | [date](../date/) |
 | DIS | [dis](../dis/) |
 | EACL | [eacl](../eacl/) |
 | FAST | [fast](../fast/) |
@@ -102,6 +105,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | IEEE VIS | [vis](../vis/) |
 | RecSys | [recsys](../recsys/) |
 | SIGSPATIAL | [sigspatial](../sigspatial/) |
+| UAI | [uai](../uai/) |
 | WACV | [wacv](../wacv/) |
 | WSDM | [wsdm](../wsdm/) |
 

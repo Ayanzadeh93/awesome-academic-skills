@@ -40,7 +40,7 @@ for s in 'Ethical Considerations' 'Generative AI Usage'; do
   w=$(for p in $(seq 1 "$n"); do pdftotext -f $p -l $p "$F" - | grep -qiE "^([0-9A-Z]+ +)?$s\$" && { echo $p; break; }; done)
   echo "$s: ${w:-not present}"; [ -n "$w" ] && [ -n "$r" ] && [ "$w" -lt "$r" ] && echo "MOVE AFTER THE REFERENCES: $s"; done
 pdftotext "$F" - | grep -nEi 'user (data|prompt|study)|participant|human|production (trace|user)|vulnerab|scan(ned|ning)' | head -5 | grep . && echo "LOOK: these may require an Ethical Considerations section"
-pdftotext "$F" - | grep -nEi 'funded|grant|supported by|github\.com|gitlab|our (previous|prior|earlier)|arxiv\.org' || echo "no identity phrase"
+pdftotext "$F" - | grep -nEi 'funded|\bgrants?\b|supported by|github\.com|gitlab|our (previous|prior|earlier)|arxiv\.org' || echo "no identity phrase"
 pdffonts "$F" | awk 'NR>2 && $(NF-4)!="yes"{print "not embedded: "$1}'
 grep -RnE 'documentclass' --include='*.tex' . | grep -v '9pt' && echo "CHECK: 9pt is required"
 ```

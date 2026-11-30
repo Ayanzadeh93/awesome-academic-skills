@@ -28,7 +28,7 @@ echo "title block:"; pdftotext -l 1 "$F" - | head -4
 pdftotext -l 1 "$F" - | head -4 | grep -nE 'Short Paper:|Deployed System:' || echo "no prefix: correct only for a long, not deployed paper"
 [ "$L" = 6 ] && { pdftotext -l 1 "$F" - | head -4 | grep -q 'Short Paper:' || echo "SHORT LIMIT BUT NO 'Short Paper:' PREFIX"; }
 pdftotext "$F" - | grep -nEi 'removed for (blind|anonym)|omitted for (blind|review)' && echo "THE CALL FORBIDS THIS WORDING"
-pdftotext "$F" - | grep -nEi 'acknowledg|our (previous|prior|earlier)|we (previously|earlier) |github\.com|funded|grant' || echo "no identity phrase"
+pdftotext "$F" - | grep -nEi 'acknowledg|our (previous|prior|earlier)|we (previously|earlier) |github\.com|funded|\bgrants?\b' || echo "no identity phrase"
 pdffonts "$F" | awk 'NR>2 && $(NF-4)!="yes"{print "not embedded: "$1}'
 grep -RnE 'small|footnotesize|scriptsize|bibfont|vspace\*?\{-|enlargethispage' --include='*.tex' --include='*.sty' . | grep -vE '^\S+:\s*%' | head -20
 ```
