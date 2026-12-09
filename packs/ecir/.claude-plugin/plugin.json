@@ -1,0 +1,21 @@
+{
+  "name": "ecir-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ECIR.",
+  "skills": [
+    "./skills/ecir-topic-selection",
+    "./skills/ecir-workflow",
+    "./skills/ecir-writing-style",
+    "./skills/ecir-related-work",
+    "./skills/ecir-experiments",
+    "./skills/ecir-reproducibility",
+    "./skills/ecir-supplementary",
+    "./skills/ecir-artifact",
+    "./skills/ecir-submission",
+    "./skills/ecir-review-process",
+    "./skills/ecir-author-response",
+    "./skills/ecir-camera-ready",
+    "./skills/ecir-oral",
+    "./skills/ecir-poster"
+  ]
+}

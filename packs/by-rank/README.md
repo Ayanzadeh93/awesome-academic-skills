@@ -81,6 +81,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 |---|---|
 | AAMAS | [aamas](../aamas/) |
 | ACSAC | [acsac](../acsac/) |
+| AIED | [aied](../aied/) |
 | AISTATS | [aistats](../aistats/) |
 | APPROX/RANDOM | [approx-random](../approx-random/) |
 | AsiaCCS | [asiaccs](../asiaccs/) |
@@ -98,6 +99,9 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | DIS | [dis](../dis/) |
 | EACL | [eacl](../eacl/) |
 | EASE | [ease](../ease/) |
+| ECAI | [ecai](../ecai/) |
+| ECIR | [ecir](../ecir/) |
+| ECML PKDD | [ecml-pkdd](../ecml-pkdd/) |
 | ECOOP | [ecoop](../ecoop/) |
 | ESA | [esa](../esa/) |
 | ESOP | [esop](../esop/) |
