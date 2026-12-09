@@ -1,0 +1,21 @@
+{
+  "name": "ecml-pkdd-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ECML PKDD.",
+  "skills": [
+    "./skills/ecml-pkdd-topic-selection",
+    "./skills/ecml-pkdd-workflow",
+    "./skills/ecml-pkdd-writing-style",
+    "./skills/ecml-pkdd-related-work",
+    "./skills/ecml-pkdd-experiments",
+    "./skills/ecml-pkdd-reproducibility",
+    "./skills/ecml-pkdd-supplementary",
+    "./skills/ecml-pkdd-artifact",
+    "./skills/ecml-pkdd-submission",
+    "./skills/ecml-pkdd-review-process",
+    "./skills/ecml-pkdd-author-response",
+    "./skills/ecml-pkdd-camera-ready",
+    "./skills/ecml-pkdd-oral",
+    "./skills/ecml-pkdd-poster"
+  ]
+}

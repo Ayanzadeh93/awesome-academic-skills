@@ -1,0 +1,21 @@
+{
+  "name": "aied-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for AIED.",
+  "skills": [
+    "./skills/aied-topic-selection",
+    "./skills/aied-workflow",
+    "./skills/aied-writing-style",
+    "./skills/aied-related-work",
+    "./skills/aied-experiments",
+    "./skills/aied-reproducibility",
+    "./skills/aied-supplementary",
+    "./skills/aied-artifact",
+    "./skills/aied-submission",
+    "./skills/aied-review-process",
+    "./skills/aied-author-response",
+    "./skills/aied-camera-ready",
+    "./skills/aied-oral",
+    "./skills/aied-poster"
+  ]
+}
