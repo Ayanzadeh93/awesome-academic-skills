@@ -150,5 +150,13 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Algorithms | ESA | [packs/esa](esa/) | 14 |
 | Approximation and randomization | APPROX/RANDOM | [packs/approx-random](approx-random/) | 14 |
 | Electronic design automation | ICCAD | [packs/iccad](iccad/) | 14 |
+| Machine learning and knowledge discovery | ECML PKDD | [packs/ecml-pkdd](ecml-pkdd/) | 14 |
+| Artificial intelligence | ECAI | [packs/ecai](ecai/) | 14 |
+| Information retrieval | ECIR | [packs/ecir](ecir/) | 14 |
+| Artificial intelligence in education | AIED | [packs/aied](aied/) | 14 |
+| Computing education research | ICER | [packs/icer](icer/) | 14 |
+| Software testing, verification and validation | ICST | [packs/icst](icst/) | 14 |
+| Software architecture | ICSA | [packs/icsa](icsa/) | 14 |
+| Self-adaptive and self-managing systems | SEAMS | [packs/seams](seams/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

@@ -81,6 +81,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 |---|---|
 | AAMAS | [aamas](../aamas/) |
 | ACSAC | [acsac](../acsac/) |
+| AIED | [aied](../aied/) |
 | AISTATS | [aistats](../aistats/) |
 | APPROX/RANDOM | [approx-random](../approx-random/) |
 | AsiaCCS | [asiaccs](../asiaccs/) |
@@ -98,6 +99,9 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | DIS | [dis](../dis/) |
 | EACL | [eacl](../eacl/) |
 | EASE | [ease](../ease/) |
+| ECAI | [ecai](../ecai/) |
+| ECIR | [ecir](../ecir/) |
+| ECML PKDD | [ecml-pkdd](../ecml-pkdd/) |
 | ECOOP | [ecoop](../ecoop/) |
 | ESA | [esa](../esa/) |
 | ESOP | [esop](../esop/) |
@@ -111,11 +115,14 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | HPDC | [hpdc](../hpdc/) |
 | ICCAD | [iccad](../iccad/) |
 | ICDAR | [icdar](../icdar/) |
+| ICER | [icer](../icer/) |
 | ICFP | [icfp](../icfp/) |
 | ICME | [icme](../icme/) |
 | ICPC | [icpc](../icpc/) |
 | ICS | [ics](../ics/) |
+| ICSA | [icsa](../icsa/) |
 | ICSME | [icsme](../icsme/) |
+| ICST | [icst](../icst/) |
 | ICWSM | [icwsm](../icwsm/) |
 | IMC | [imc](../imc/) |
 | Interspeech | [interspeech](../interspeech/) |
@@ -139,6 +146,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | RecSys | [recsys](../recsys/) |
 | SANER | [saner](../saner/) |
 | SC | [sc](../sc/) |
+| SEAMS | [seams](../seams/) |
 | SIGCSE | [sigcse](../sigcse/) |
 | SIGSPATIAL | [sigspatial](../sigspatial/) |
 | STACS | [stacs](../stacs/) |
