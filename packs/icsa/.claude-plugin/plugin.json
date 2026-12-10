@@ -1,0 +1,21 @@
+{
+  "name": "icsa-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ICSA.",
+  "skills": [
+    "./skills/icsa-topic-selection",
+    "./skills/icsa-workflow",
+    "./skills/icsa-writing-style",
+    "./skills/icsa-related-work",
+    "./skills/icsa-experiments",
+    "./skills/icsa-reproducibility",
+    "./skills/icsa-supplementary",
+    "./skills/icsa-artifact",
+    "./skills/icsa-submission",
+    "./skills/icsa-review-process",
+    "./skills/icsa-author-response",
+    "./skills/icsa-camera-ready",
+    "./skills/icsa-oral",
+    "./skills/icsa-poster"
+  ]
+}
