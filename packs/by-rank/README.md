@@ -115,11 +115,14 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | HPDC | [hpdc](../hpdc/) |
 | ICCAD | [iccad](../iccad/) |
 | ICDAR | [icdar](../icdar/) |
+| ICER | [icer](../icer/) |
 | ICFP | [icfp](../icfp/) |
 | ICME | [icme](../icme/) |
 | ICPC | [icpc](../icpc/) |
 | ICS | [ics](../ics/) |
+| ICSA | [icsa](../icsa/) |
 | ICSME | [icsme](../icsme/) |
+| ICST | [icst](../icst/) |
 | ICWSM | [icwsm](../icwsm/) |
 | IMC | [imc](../imc/) |
 | Interspeech | [interspeech](../interspeech/) |
@@ -143,6 +146,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | RecSys | [recsys](../recsys/) |
 | SANER | [saner](../saner/) |
 | SC | [sc](../sc/) |
+| SEAMS | [seams](../seams/) |
 | SIGCSE | [sigcse](../sigcse/) |
 | SIGSPATIAL | [sigspatial](../sigspatial/) |
 | STACS | [stacs](../stacs/) |

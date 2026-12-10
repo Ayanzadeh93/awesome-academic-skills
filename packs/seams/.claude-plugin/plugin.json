@@ -1,0 +1,21 @@
+{
+  "name": "seams-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for SEAMS.",
+  "skills": [
+    "./skills/seams-topic-selection",
+    "./skills/seams-workflow",
+    "./skills/seams-writing-style",
+    "./skills/seams-related-work",
+    "./skills/seams-experiments",
+    "./skills/seams-reproducibility",
+    "./skills/seams-supplementary",
+    "./skills/seams-artifact",
+    "./skills/seams-submission",
+    "./skills/seams-review-process",
+    "./skills/seams-author-response",
+    "./skills/seams-camera-ready",
+    "./skills/seams-oral",
+    "./skills/seams-poster"
+  ]
+}

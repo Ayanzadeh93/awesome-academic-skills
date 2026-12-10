@@ -1,0 +1,21 @@
+{
+  "name": "icst-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ICST.",
+  "skills": [
+    "./skills/icst-topic-selection",
+    "./skills/icst-workflow",
+    "./skills/icst-writing-style",
+    "./skills/icst-related-work",
+    "./skills/icst-experiments",
+    "./skills/icst-reproducibility",
+    "./skills/icst-supplementary",
+    "./skills/icst-artifact",
+    "./skills/icst-submission",
+    "./skills/icst-review-process",
+    "./skills/icst-author-response",
+    "./skills/icst-camera-ready",
+    "./skills/icst-oral",
+    "./skills/icst-poster"
+  ]
+}

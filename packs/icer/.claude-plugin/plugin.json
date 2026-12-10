@@ -1,0 +1,21 @@
+{
+  "name": "icer-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ICER.",
+  "skills": [
+    "./skills/icer-topic-selection",
+    "./skills/icer-workflow",
+    "./skills/icer-writing-style",
+    "./skills/icer-related-work",
+    "./skills/icer-experiments",
+    "./skills/icer-reproducibility",
+    "./skills/icer-supplementary",
+    "./skills/icer-artifact",
+    "./skills/icer-submission",
+    "./skills/icer-review-process",
+    "./skills/icer-author-response",
+    "./skills/icer-camera-ready",
+    "./skills/icer-oral",
+    "./skills/icer-poster"
+  ]
+}
