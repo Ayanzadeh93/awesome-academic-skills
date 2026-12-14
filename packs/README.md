@@ -158,5 +158,6 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Software testing, verification and validation | ICST | [packs/icst](icst/) | 14 |
 | Software architecture | ICSA | [packs/icsa](icsa/) | 14 |
 | Self-adaptive and self-managing systems | SEAMS | [packs/seams](seams/) | 14 |
+| Empirical software engineering and measurement | ESEM | [packs/esem](esem/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

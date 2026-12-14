@@ -104,6 +104,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | ECML PKDD | [ecml-pkdd](../ecml-pkdd/) |
 | ECOOP | [ecoop](../ecoop/) |
 | ESA | [esa](../esa/) |
+| ESEM | [esem](../esem/) |
 | ESOP | [esop](../esop/) |
 | EuroS&P | [eurosp](../eurosp/) |
 | EuroSys | [eurosys](../eurosys/) |

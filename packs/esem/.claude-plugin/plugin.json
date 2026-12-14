@@ -1,0 +1,21 @@
+{
+  "name": "esem-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ESEM.",
+  "skills": [
+    "./skills/esem-topic-selection",
+    "./skills/esem-workflow",
+    "./skills/esem-writing-style",
+    "./skills/esem-related-work",
+    "./skills/esem-experiments",
+    "./skills/esem-reproducibility",
+    "./skills/esem-supplementary",
+    "./skills/esem-artifact",
+    "./skills/esem-submission",
+    "./skills/esem-review-process",
+    "./skills/esem-author-response",
+    "./skills/esem-camera-ready",
+    "./skills/esem-oral",
+    "./skills/esem-poster"
+  ]
+}
