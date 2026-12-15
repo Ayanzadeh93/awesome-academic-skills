@@ -1,0 +1,21 @@
+{
+  "name": "ijcar-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for IJCAR.",
+  "skills": [
+    "./skills/ijcar-topic-selection",
+    "./skills/ijcar-workflow",
+    "./skills/ijcar-writing-style",
+    "./skills/ijcar-related-work",
+    "./skills/ijcar-experiments",
+    "./skills/ijcar-reproducibility",
+    "./skills/ijcar-supplementary",
+    "./skills/ijcar-artifact",
+    "./skills/ijcar-submission",
+    "./skills/ijcar-review-process",
+    "./skills/ijcar-author-response",
+    "./skills/ijcar-camera-ready",
+    "./skills/ijcar-oral",
+    "./skills/ijcar-poster"
+  ]
+}

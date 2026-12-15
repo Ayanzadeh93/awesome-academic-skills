@@ -140,6 +140,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | ICST | [icst](../icst/) |
 | ICWS | [icws](../icws/) |
 | ICWSM | [icwsm](../icwsm/) |
+| IJCAR | [ijcar](../ijcar/) |
 | IMC | [imc](../imc/) |
 | Interspeech | [interspeech](../interspeech/) |
 | IPDPS | [ipdps](../ipdps/) |

@@ -187,5 +187,6 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Computer security and privacy | ESORICS | [packs/esorics](esorics/) | 14 |
 | Data mining | SDM | [packs/sdm](sdm/) | 14 |
 | Semantic Web and knowledge graphs | ISWC | [packs/iswc](iswc/) | 14 |
+| Automated reasoning | IJCAR | [packs/ijcar](ijcar/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.
