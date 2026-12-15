@@ -1,0 +1,21 @@
+{
+  "name": "icdcs-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ICDCS.",
+  "skills": [
+    "./skills/icdcs-topic-selection",
+    "./skills/icdcs-workflow",
+    "./skills/icdcs-writing-style",
+    "./skills/icdcs-related-work",
+    "./skills/icdcs-experiments",
+    "./skills/icdcs-reproducibility",
+    "./skills/icdcs-supplementary",
+    "./skills/icdcs-artifact",
+    "./skills/icdcs-submission",
+    "./skills/icdcs-review-process",
+    "./skills/icdcs-author-response",
+    "./skills/icdcs-camera-ready",
+    "./skills/icdcs-oral",
+    "./skills/icdcs-poster"
+  ]
+}
