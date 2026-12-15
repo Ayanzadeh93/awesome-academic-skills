@@ -1,0 +1,21 @@
+{
+  "name": "sdm-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for SDM.",
+  "skills": [
+    "./skills/sdm-topic-selection",
+    "./skills/sdm-workflow",
+    "./skills/sdm-writing-style",
+    "./skills/sdm-related-work",
+    "./skills/sdm-experiments",
+    "./skills/sdm-reproducibility",
+    "./skills/sdm-supplementary",
+    "./skills/sdm-artifact",
+    "./skills/sdm-submission",
+    "./skills/sdm-review-process",
+    "./skills/sdm-author-response",
+    "./skills/sdm-camera-ready",
+    "./skills/sdm-oral",
+    "./skills/sdm-poster"
+  ]
+}

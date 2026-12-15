@@ -170,6 +170,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | SANER | [saner](../saner/) |
 | SAT | [sat](../sat/) |
 | SC | [sc](../sc/) |
+| SDM | [sdm](../sdm/) |
 | SEAMS | [seams](../seams/) |
 | SIGCSE | [sigcse](../sigcse/) |
 | SIGSPATIAL | [sigspatial](../sigspatial/) |
