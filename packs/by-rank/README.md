@@ -101,6 +101,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | CSF | [csf](../csf/) |
 | DATE | [date](../date/) |
 | DIS | [dis](../dis/) |
+| DISC | [disc](../disc/) |
 | EACL | [eacl](../eacl/) |
 | EASE | [ease](../ease/) |
 | ECAI | [ecai](../ecai/) |
@@ -115,6 +116,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | FAST | [fast](../fast/) |
 | Financial Cryptography | [fc](../fc/) |
 | FPGA | [fpga](../fpga/) |
+| GD | [gd](../gd/) |
 | GECCO | [gecco](../gecco/) |
 | HotOS | [hotos](../hotos/) |
 | HPDC | [hpdc](../hpdc/) |

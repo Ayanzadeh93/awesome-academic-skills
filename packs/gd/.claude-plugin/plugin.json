@@ -1,0 +1,21 @@
+{
+  "name": "gd-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for GD.",
+  "skills": [
+    "./skills/gd-topic-selection",
+    "./skills/gd-workflow",
+    "./skills/gd-writing-style",
+    "./skills/gd-related-work",
+    "./skills/gd-experiments",
+    "./skills/gd-reproducibility",
+    "./skills/gd-supplementary",
+    "./skills/gd-artifact",
+    "./skills/gd-submission",
+    "./skills/gd-review-process",
+    "./skills/gd-author-response",
+    "./skills/gd-camera-ready",
+    "./skills/gd-oral",
+    "./skills/gd-poster"
+  ]
+}
