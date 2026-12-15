@@ -177,5 +177,6 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Web and service computing | ICWS | [packs/icws](icws/) | 14 |
 | Low power electronics and design | ISLPED | [packs/islped](islped/) | 14 |
 | Electronic test | ITC | [packs/itc](itc/) | 14 |
+| Usable privacy and security | SOUPS | [packs/soups](soups/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

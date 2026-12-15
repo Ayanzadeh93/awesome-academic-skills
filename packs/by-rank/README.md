@@ -167,6 +167,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | SEAMS | [seams](../seams/) |
 | SIGCSE | [sigcse](../sigcse/) |
 | SIGSPATIAL | [sigspatial](../sigspatial/) |
+| SOUPS | [soups](../soups/) |
 | STACS | [stacs](../stacs/) |
 | TACAS | [tacas](../tacas/) |
 | UAI | [uai](../uai/) |
