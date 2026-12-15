@@ -1,0 +1,21 @@
+{
+  "name": "icws-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ICWS.",
+  "skills": [
+    "./skills/icws-topic-selection",
+    "./skills/icws-workflow",
+    "./skills/icws-writing-style",
+    "./skills/icws-related-work",
+    "./skills/icws-experiments",
+    "./skills/icws-reproducibility",
+    "./skills/icws-supplementary",
+    "./skills/icws-artifact",
+    "./skills/icws-submission",
+    "./skills/icws-review-process",
+    "./skills/icws-author-response",
+    "./skills/icws-camera-ready",
+    "./skills/icws-oral",
+    "./skills/icws-poster"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "islped-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ISLPED.",
+  "skills": [
+    "./skills/islped-topic-selection",
+    "./skills/islped-workflow",
+    "./skills/islped-writing-style",
+    "./skills/islped-related-work",
+    "./skills/islped-experiments",
+    "./skills/islped-reproducibility",
+    "./skills/islped-supplementary",
+    "./skills/islped-artifact",
+    "./skills/islped-submission",
+    "./skills/islped-review-process",
+    "./skills/islped-author-response",
+    "./skills/islped-camera-ready",
+    "./skills/islped-oral",
+    "./skills/islped-poster"
+  ]
+}

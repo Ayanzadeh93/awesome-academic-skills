@@ -134,11 +134,13 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | ICSME | [icsme](../icsme/) |
 | ICSOC | [icsoc](../icsoc/) |
 | ICST | [icst](../icst/) |
+| ICWS | [icws](../icws/) |
 | ICWSM | [icwsm](../icwsm/) |
 | IMC | [imc](../imc/) |
 | Interspeech | [interspeech](../interspeech/) |
 | IPDPS | [ipdps](../ipdps/) |
 | IROS | [iros](../iros/) |
+| ISLPED | [islped](../islped/) |
 | ISMB | [ismb](../ismb/) |
 | ISSTA | [issta](../issta/) |
 | ITCS | [itcs](../itcs/) |
