@@ -1,0 +1,21 @@
+{
+  "name": "dsn-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for DSN.",
+  "skills": [
+    "./skills/dsn-topic-selection",
+    "./skills/dsn-workflow",
+    "./skills/dsn-writing-style",
+    "./skills/dsn-related-work",
+    "./skills/dsn-experiments",
+    "./skills/dsn-reproducibility",
+    "./skills/dsn-supplementary",
+    "./skills/dsn-artifact",
+    "./skills/dsn-submission",
+    "./skills/dsn-review-process",
+    "./skills/dsn-author-response",
+    "./skills/dsn-camera-ready",
+    "./skills/dsn-oral",
+    "./skills/dsn-poster"
+  ]
+}

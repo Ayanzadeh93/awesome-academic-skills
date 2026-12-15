@@ -1,0 +1,21 @@
+{
+  "name": "asiacrypt-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ASIACRYPT.",
+  "skills": [
+    "./skills/asiacrypt-topic-selection",
+    "./skills/asiacrypt-workflow",
+    "./skills/asiacrypt-writing-style",
+    "./skills/asiacrypt-related-work",
+    "./skills/asiacrypt-experiments",
+    "./skills/asiacrypt-reproducibility",
+    "./skills/asiacrypt-supplementary",
+    "./skills/asiacrypt-artifact",
+    "./skills/asiacrypt-submission",
+    "./skills/asiacrypt-review-process",
+    "./skills/asiacrypt-author-response",
+    "./skills/asiacrypt-camera-ready",
+    "./skills/asiacrypt-oral",
+    "./skills/asiacrypt-poster"
+  ]
+}

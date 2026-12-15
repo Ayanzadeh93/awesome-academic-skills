@@ -85,6 +85,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | AISTATS | [aistats](../aistats/) |
 | APPROX/RANDOM | [approx-random](../approx-random/) |
 | AsiaCCS | [asiaccs](../asiaccs/) |
+| ASIACRYPT | [asiacrypt](../asiacrypt/) |
 | ASSETS | [assets](../assets/) |
 | BMVC | [bmvc](../bmvc/) |
 | BPM | [bpm](../bpm/) |
@@ -102,12 +103,14 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | DATE | [date](../date/) |
 | DIS | [dis](../dis/) |
 | DISC | [disc](../disc/) |
+| DSN | [dsn](../dsn/) |
 | EACL | [eacl](../eacl/) |
 | EASE | [ease](../ease/) |
 | ECAI | [ecai](../ecai/) |
 | ECIR | [ecir](../ecir/) |
 | ECML PKDD | [ecml-pkdd](../ecml-pkdd/) |
 | ECOOP | [ecoop](../ecoop/) |
+| ER | [er](../er/) |
 | ESA | [esa](../esa/) |
 | ESEM | [esem](../esem/) |
 | ESOP | [esop](../esop/) |

@@ -170,5 +170,8 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Graph drawing and network visualization | GD | [packs/gd](gd/) | 14 |
 | Real-time and embedded systems | RTAS | [packs/rtas](rtas/) | 14 |
 | Theoretical computer science | ITCS | [packs/itcs](itcs/) | 14 |
+| Cryptography | ASIACRYPT | [packs/asiacrypt](asiacrypt/) | 14 |
+| Dependable and secure systems | DSN | [packs/dsn](dsn/) | 14 |
+| Conceptual modeling | ER | [packs/er](er/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

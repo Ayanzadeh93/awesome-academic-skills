@@ -1,0 +1,21 @@
+{
+  "name": "er-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ER.",
+  "skills": [
+    "./skills/er-topic-selection",
+    "./skills/er-workflow",
+    "./skills/er-writing-style",
+    "./skills/er-related-work",
+    "./skills/er-experiments",
+    "./skills/er-reproducibility",
+    "./skills/er-supplementary",
+    "./skills/er-artifact",
+    "./skills/er-submission",
+    "./skills/er-review-process",
+    "./skills/er-author-response",
+    "./skills/er-camera-ready",
+    "./skills/er-oral",
+    "./skills/er-poster"
+  ]
+}
