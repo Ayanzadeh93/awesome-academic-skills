@@ -181,5 +181,6 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Algorithm engineering | ALENEX | [packs/alenex](alenex/) | 14 |
 | Evolutionary computation theory | FOGA | [packs/foga](foga/) | 14 |
 | Wireless and mobile systems | MSWiM | [packs/mswim](mswim/) | 14 |
+| Computer systems | USENIX ATC | [packs/usenix-atc](usenix-atc/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

@@ -175,6 +175,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | TACAS | [tacas](../tacas/) |
 | UAI | [uai](../uai/) |
 | UMAP | [umap](../umap/) |
+| USENIX ATC | [usenix-atc](../usenix-atc/) |
 | WACV | [wacv](../wacv/) |
 | WSDM | [wsdm](../wsdm/) |
 
