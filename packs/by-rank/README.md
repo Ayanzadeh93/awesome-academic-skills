@@ -83,6 +83,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | ACSAC | [acsac](../acsac/) |
 | AIED | [aied](../aied/) |
 | AISTATS | [aistats](../aistats/) |
+| ALENEX | [alenex](../alenex/) |
 | APPROX/RANDOM | [approx-random](../approx-random/) |
 | AsiaCCS | [asiaccs](../asiaccs/) |
 | ASIACRYPT | [asiacrypt](../asiacrypt/) |
