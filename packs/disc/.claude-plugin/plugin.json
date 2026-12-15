@@ -1,0 +1,21 @@
+{
+  "name": "disc-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for DISC.",
+  "skills": [
+    "./skills/disc-topic-selection",
+    "./skills/disc-workflow",
+    "./skills/disc-writing-style",
+    "./skills/disc-related-work",
+    "./skills/disc-experiments",
+    "./skills/disc-reproducibility",
+    "./skills/disc-supplementary",
+    "./skills/disc-artifact",
+    "./skills/disc-submission",
+    "./skills/disc-review-process",
+    "./skills/disc-author-response",
+    "./skills/disc-camera-ready",
+    "./skills/disc-oral",
+    "./skills/disc-poster"
+  ]
+}

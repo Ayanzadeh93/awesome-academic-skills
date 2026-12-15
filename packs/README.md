@@ -150,5 +150,44 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Algorithms | ESA | [packs/esa](esa/) | 14 |
 | Approximation and randomization | APPROX/RANDOM | [packs/approx-random](approx-random/) | 14 |
 | Electronic design automation | ICCAD | [packs/iccad](iccad/) | 14 |
+| Machine learning and knowledge discovery | ECML PKDD | [packs/ecml-pkdd](ecml-pkdd/) | 14 |
+| Artificial intelligence | ECAI | [packs/ecai](ecai/) | 14 |
+| Information retrieval | ECIR | [packs/ecir](ecir/) | 14 |
+| Artificial intelligence in education | AIED | [packs/aied](aied/) | 14 |
+| Computing education research | ICER | [packs/icer](icer/) | 14 |
+| Software testing, verification and validation | ICST | [packs/icst](icst/) | 14 |
+| Software architecture | ICSA | [packs/icsa](icsa/) | 14 |
+| Self-adaptive and self-managing systems | SEAMS | [packs/seams](seams/) | 14 |
+| Empirical software engineering and measurement | ESEM | [packs/esem](esem/) | 14 |
+| Verification and analysis tools | TACAS | [packs/tacas](tacas/) | 14 |
+| Satisfiability | SAT | [packs/sat](sat/) | 14 |
+| Constraint programming | CP | [packs/cp](cp/) | 14 |
+| Business process management | BPM | [packs/bpm](bpm/) | 14 |
+| Information systems engineering | CAiSE | [packs/caise](caise/) | 14 |
+| Code generation and optimization | CGO | [packs/cgo](cgo/) | 14 |
+| Evolutionary computation | PPSN | [packs/ppsn](ppsn/) | 14 |
+| Distributed computing | DISC | [packs/disc](disc/) | 14 |
+| Graph drawing and network visualization | GD | [packs/gd](gd/) | 14 |
+| Real-time and embedded systems | RTAS | [packs/rtas](rtas/) | 14 |
+| Theoretical computer science | ITCS | [packs/itcs](itcs/) | 14 |
+| Cryptography | ASIACRYPT | [packs/asiacrypt](asiacrypt/) | 14 |
+| Dependable and secure systems | DSN | [packs/dsn](dsn/) | 14 |
+| Conceptual modeling | ER | [packs/er](er/) | 14 |
+| Service-oriented computing | ICSOC | [packs/icsoc](icsoc/) | 14 |
+| Web and service computing | ICWS | [packs/icws](icws/) | 14 |
+| Low power electronics and design | ISLPED | [packs/islped](islped/) | 14 |
+| Electronic test | ITC | [packs/itc](itc/) | 14 |
+| Usable privacy and security | SOUPS | [packs/soups](soups/) | 14 |
+| Algorithm engineering | ALENEX | [packs/alenex](alenex/) | 14 |
+| Evolutionary computation theory | FOGA | [packs/foga](foga/) | 14 |
+| Wireless and mobile systems | MSWiM | [packs/mswim](mswim/) | 14 |
+| Computer systems | USENIX ATC | [packs/usenix-atc](usenix-atc/) | 14 |
+| Software reliability engineering | ISSRE | [packs/issre](issre/) | 14 |
+| Database theory | ICDT | [packs/icdt](icdt/) | 14 |
+| Computer security and privacy | ESORICS | [packs/esorics](esorics/) | 14 |
+| Data mining | SDM | [packs/sdm](sdm/) | 14 |
+| Semantic Web and knowledge graphs | ISWC | [packs/iswc](iswc/) | 14 |
+| Automated reasoning | IJCAR | [packs/ijcar](ijcar/) | 14 |
+| Distributed computing | ICDCS | [packs/icdcs](icdcs/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

@@ -1,0 +1,21 @@
+{
+  "name": "cp-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for CP.",
+  "skills": [
+    "./skills/cp-topic-selection",
+    "./skills/cp-workflow",
+    "./skills/cp-writing-style",
+    "./skills/cp-related-work",
+    "./skills/cp-experiments",
+    "./skills/cp-reproducibility",
+    "./skills/cp-supplementary",
+    "./skills/cp-artifact",
+    "./skills/cp-submission",
+    "./skills/cp-review-process",
+    "./skills/cp-author-response",
+    "./skills/cp-camera-ready",
+    "./skills/cp-oral",
+    "./skills/cp-poster"
+  ]
+}

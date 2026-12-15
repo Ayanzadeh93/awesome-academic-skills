@@ -1,0 +1,21 @@
+{
+  "name": "sat-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for SAT.",
+  "skills": [
+    "./skills/sat-topic-selection",
+    "./skills/sat-workflow",
+    "./skills/sat-writing-style",
+    "./skills/sat-related-work",
+    "./skills/sat-experiments",
+    "./skills/sat-reproducibility",
+    "./skills/sat-supplementary",
+    "./skills/sat-artifact",
+    "./skills/sat-submission",
+    "./skills/sat-review-process",
+    "./skills/sat-author-response",
+    "./skills/sat-camera-ready",
+    "./skills/sat-oral",
+    "./skills/sat-poster"
+  ]
+}

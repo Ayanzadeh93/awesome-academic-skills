@@ -1,0 +1,21 @@
+{
+  "name": "alenex-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ALENEX.",
+  "skills": [
+    "./skills/alenex-topic-selection",
+    "./skills/alenex-workflow",
+    "./skills/alenex-writing-style",
+    "./skills/alenex-related-work",
+    "./skills/alenex-experiments",
+    "./skills/alenex-reproducibility",
+    "./skills/alenex-supplementary",
+    "./skills/alenex-artifact",
+    "./skills/alenex-submission",
+    "./skills/alenex-review-process",
+    "./skills/alenex-author-response",
+    "./skills/alenex-camera-ready",
+    "./skills/alenex-oral",
+    "./skills/alenex-poster"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "foga-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for FOGA.",
+  "skills": [
+    "./skills/foga-topic-selection",
+    "./skills/foga-workflow",
+    "./skills/foga-writing-style",
+    "./skills/foga-related-work",
+    "./skills/foga-experiments",
+    "./skills/foga-reproducibility",
+    "./skills/foga-supplementary",
+    "./skills/foga-artifact",
+    "./skills/foga-submission",
+    "./skills/foga-review-process",
+    "./skills/foga-author-response",
+    "./skills/foga-camera-ready",
+    "./skills/foga-oral",
+    "./skills/foga-poster"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "icdt-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ICDT.",
+  "skills": [
+    "./skills/icdt-topic-selection",
+    "./skills/icdt-workflow",
+    "./skills/icdt-writing-style",
+    "./skills/icdt-related-work",
+    "./skills/icdt-experiments",
+    "./skills/icdt-reproducibility",
+    "./skills/icdt-supplementary",
+    "./skills/icdt-artifact",
+    "./skills/icdt-submission",
+    "./skills/icdt-review-process",
+    "./skills/icdt-author-response",
+    "./skills/icdt-camera-ready",
+    "./skills/icdt-oral",
+    "./skills/icdt-poster"
+  ]
+}

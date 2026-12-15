@@ -1,0 +1,21 @@
+{
+  "name": "caise-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for CAiSE.",
+  "skills": [
+    "./skills/caise-topic-selection",
+    "./skills/caise-workflow",
+    "./skills/caise-writing-style",
+    "./skills/caise-related-work",
+    "./skills/caise-experiments",
+    "./skills/caise-reproducibility",
+    "./skills/caise-supplementary",
+    "./skills/caise-artifact",
+    "./skills/caise-submission",
+    "./skills/caise-review-process",
+    "./skills/caise-author-response",
+    "./skills/caise-camera-ready",
+    "./skills/caise-oral",
+    "./skills/caise-poster"
+  ]
+}

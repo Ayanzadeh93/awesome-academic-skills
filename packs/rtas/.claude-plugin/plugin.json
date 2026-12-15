@@ -1,0 +1,21 @@
+{
+  "name": "rtas-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for RTAS.",
+  "skills": [
+    "./skills/rtas-topic-selection",
+    "./skills/rtas-workflow",
+    "./skills/rtas-writing-style",
+    "./skills/rtas-related-work",
+    "./skills/rtas-experiments",
+    "./skills/rtas-reproducibility",
+    "./skills/rtas-supplementary",
+    "./skills/rtas-artifact",
+    "./skills/rtas-submission",
+    "./skills/rtas-review-process",
+    "./skills/rtas-author-response",
+    "./skills/rtas-camera-ready",
+    "./skills/rtas-oral",
+    "./skills/rtas-poster"
+  ]
+}

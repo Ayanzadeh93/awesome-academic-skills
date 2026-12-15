@@ -1,0 +1,21 @@
+{
+  "name": "soups-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for SOUPS.",
+  "skills": [
+    "./skills/soups-topic-selection",
+    "./skills/soups-workflow",
+    "./skills/soups-writing-style",
+    "./skills/soups-related-work",
+    "./skills/soups-experiments",
+    "./skills/soups-reproducibility",
+    "./skills/soups-supplementary",
+    "./skills/soups-artifact",
+    "./skills/soups-submission",
+    "./skills/soups-review-process",
+    "./skills/soups-author-response",
+    "./skills/soups-camera-ready",
+    "./skills/soups-oral",
+    "./skills/soups-poster"
+  ]
+}

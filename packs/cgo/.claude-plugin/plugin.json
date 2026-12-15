@@ -1,0 +1,21 @@
+{
+  "name": "cgo-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for CGO.",
+  "skills": [
+    "./skills/cgo-topic-selection",
+    "./skills/cgo-workflow",
+    "./skills/cgo-writing-style",
+    "./skills/cgo-related-work",
+    "./skills/cgo-experiments",
+    "./skills/cgo-reproducibility",
+    "./skills/cgo-supplementary",
+    "./skills/cgo-artifact",
+    "./skills/cgo-submission",
+    "./skills/cgo-review-process",
+    "./skills/cgo-author-response",
+    "./skills/cgo-camera-ready",
+    "./skills/cgo-oral",
+    "./skills/cgo-poster"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "usenix-atc-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for USENIX ATC.",
+  "skills": [
+    "./skills/usenix-atc-topic-selection",
+    "./skills/usenix-atc-workflow",
+    "./skills/usenix-atc-writing-style",
+    "./skills/usenix-atc-related-work",
+    "./skills/usenix-atc-experiments",
+    "./skills/usenix-atc-reproducibility",
+    "./skills/usenix-atc-supplementary",
+    "./skills/usenix-atc-artifact",
+    "./skills/usenix-atc-submission",
+    "./skills/usenix-atc-review-process",
+    "./skills/usenix-atc-author-response",
+    "./skills/usenix-atc-camera-ready",
+    "./skills/usenix-atc-oral",
+    "./skills/usenix-atc-poster"
+  ]
+}

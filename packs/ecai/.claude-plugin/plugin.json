@@ -1,0 +1,21 @@
+{
+  "name": "ecai-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ECAI.",
+  "skills": [
+    "./skills/ecai-topic-selection",
+    "./skills/ecai-workflow",
+    "./skills/ecai-writing-style",
+    "./skills/ecai-related-work",
+    "./skills/ecai-experiments",
+    "./skills/ecai-reproducibility",
+    "./skills/ecai-supplementary",
+    "./skills/ecai-artifact",
+    "./skills/ecai-submission",
+    "./skills/ecai-review-process",
+    "./skills/ecai-author-response",
+    "./skills/ecai-camera-ready",
+    "./skills/ecai-oral",
+    "./skills/ecai-poster"
+  ]
+}

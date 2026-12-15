@@ -1,0 +1,21 @@
+{
+  "name": "itc-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ITC.",
+  "skills": [
+    "./skills/itc-topic-selection",
+    "./skills/itc-workflow",
+    "./skills/itc-writing-style",
+    "./skills/itc-related-work",
+    "./skills/itc-experiments",
+    "./skills/itc-reproducibility",
+    "./skills/itc-supplementary",
+    "./skills/itc-artifact",
+    "./skills/itc-submission",
+    "./skills/itc-review-process",
+    "./skills/itc-author-response",
+    "./skills/itc-camera-ready",
+    "./skills/itc-oral",
+    "./skills/itc-poster"
+  ]
+}

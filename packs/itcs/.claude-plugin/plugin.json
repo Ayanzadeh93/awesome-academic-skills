@@ -1,0 +1,21 @@
+{
+  "name": "itcs-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ITCS.",
+  "skills": [
+    "./skills/itcs-topic-selection",
+    "./skills/itcs-workflow",
+    "./skills/itcs-writing-style",
+    "./skills/itcs-related-work",
+    "./skills/itcs-experiments",
+    "./skills/itcs-reproducibility",
+    "./skills/itcs-supplementary",
+    "./skills/itcs-artifact",
+    "./skills/itcs-submission",
+    "./skills/itcs-review-process",
+    "./skills/itcs-author-response",
+    "./skills/itcs-camera-ready",
+    "./skills/itcs-oral",
+    "./skills/itcs-poster"
+  ]
+}

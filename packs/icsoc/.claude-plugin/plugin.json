@@ -1,0 +1,21 @@
+{
+  "name": "icsoc-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ICSOC.",
+  "skills": [
+    "./skills/icsoc-topic-selection",
+    "./skills/icsoc-workflow",
+    "./skills/icsoc-writing-style",
+    "./skills/icsoc-related-work",
+    "./skills/icsoc-experiments",
+    "./skills/icsoc-reproducibility",
+    "./skills/icsoc-supplementary",
+    "./skills/icsoc-artifact",
+    "./skills/icsoc-submission",
+    "./skills/icsoc-review-process",
+    "./skills/icsoc-author-response",
+    "./skills/icsoc-camera-ready",
+    "./skills/icsoc-oral",
+    "./skills/icsoc-poster"
+  ]
+}
