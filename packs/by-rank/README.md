@@ -127,6 +127,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | HPDC | [hpdc](../hpdc/) |
 | ICCAD | [iccad](../iccad/) |
 | ICDAR | [icdar](../icdar/) |
+| ICDT | [icdt](../icdt/) |
 | ICER | [icer](../icer/) |
 | ICFP | [icfp](../icfp/) |
 | ICME | [icme](../icme/) |
