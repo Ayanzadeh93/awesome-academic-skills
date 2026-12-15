@@ -1,0 +1,21 @@
+{
+  "name": "tacas-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for TACAS.",
+  "skills": [
+    "./skills/tacas-topic-selection",
+    "./skills/tacas-workflow",
+    "./skills/tacas-writing-style",
+    "./skills/tacas-related-work",
+    "./skills/tacas-experiments",
+    "./skills/tacas-reproducibility",
+    "./skills/tacas-supplementary",
+    "./skills/tacas-artifact",
+    "./skills/tacas-submission",
+    "./skills/tacas-review-process",
+    "./skills/tacas-author-response",
+    "./skills/tacas-camera-ready",
+    "./skills/tacas-oral",
+    "./skills/tacas-poster"
+  ]
+}

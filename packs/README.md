@@ -159,5 +159,8 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Software architecture | ICSA | [packs/icsa](icsa/) | 14 |
 | Self-adaptive and self-managing systems | SEAMS | [packs/seams](seams/) | 14 |
 | Empirical software engineering and measurement | ESEM | [packs/esem](esem/) | 14 |
+| Verification and analysis tools | TACAS | [packs/tacas](tacas/) | 14 |
+| Satisfiability | SAT | [packs/sat](sat/) | 14 |
+| Constraint programming | CP | [packs/cp](cp/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

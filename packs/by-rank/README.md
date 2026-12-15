@@ -93,6 +93,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | CIDR | [cidr](../cidr/) |
 | CIKM | [cikm](../cikm/) |
 | CoNEXT | [conext](../conext/) |
+| CP | [cp](../cp/) |
 | CSCW | [cscw](../cscw/) |
 | CSF | [csf](../csf/) |
 | DATE | [date](../date/) |
@@ -146,11 +147,13 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | RE | [re](../re/) |
 | RecSys | [recsys](../recsys/) |
 | SANER | [saner](../saner/) |
+| SAT | [sat](../sat/) |
 | SC | [sc](../sc/) |
 | SEAMS | [seams](../seams/) |
 | SIGCSE | [sigcse](../sigcse/) |
 | SIGSPATIAL | [sigspatial](../sigspatial/) |
 | STACS | [stacs](../stacs/) |
+| TACAS | [tacas](../tacas/) |
 | UAI | [uai](../uai/) |
 | UMAP | [umap](../umap/) |
 | WACV | [wacv](../wacv/) |
