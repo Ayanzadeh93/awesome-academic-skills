@@ -132,6 +132,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | ICS | [ics](../ics/) |
 | ICSA | [icsa](../icsa/) |
 | ICSME | [icsme](../icsme/) |
+| ICSOC | [icsoc](../icsoc/) |
 | ICST | [icst](../icst/) |
 | ICWSM | [icwsm](../icwsm/) |
 | IMC | [imc](../imc/) |
