@@ -119,6 +119,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | EuroSys | [eurosys](../eurosys/) |
 | FAST | [fast](../fast/) |
 | Financial Cryptography | [fc](../fc/) |
+| FOGA | [foga](../foga/) |
 | FPGA | [fpga](../fpga/) |
 | GD | [gd](../gd/) |
 | GECCO | [gecco](../gecco/) |

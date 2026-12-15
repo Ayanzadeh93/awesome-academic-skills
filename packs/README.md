@@ -179,5 +179,6 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Electronic test | ITC | [packs/itc](itc/) | 14 |
 | Usable privacy and security | SOUPS | [packs/soups](soups/) | 14 |
 | Algorithm engineering | ALENEX | [packs/alenex](alenex/) | 14 |
+| Evolutionary computation theory | FOGA | [packs/foga](foga/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.
