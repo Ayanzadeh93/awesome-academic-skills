@@ -154,6 +154,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | MobiSys | [mobisys](../mobisys/) |
 | MODELS | [models](../models/) |
 | MSR | [msr](../msr/) |
+| MSWiM | [mswim](../mswim/) |
 | NAACL | [naacl](../naacl/) |
 | OOPSLA | [oopsla](../oopsla/) |
 | IEEE VIS | [vis](../vis/) |

@@ -1,0 +1,21 @@
+{
+  "name": "mswim-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for MSWiM.",
+  "skills": [
+    "./skills/mswim-topic-selection",
+    "./skills/mswim-workflow",
+    "./skills/mswim-writing-style",
+    "./skills/mswim-related-work",
+    "./skills/mswim-experiments",
+    "./skills/mswim-reproducibility",
+    "./skills/mswim-supplementary",
+    "./skills/mswim-artifact",
+    "./skills/mswim-submission",
+    "./skills/mswim-review-process",
+    "./skills/mswim-author-response",
+    "./skills/mswim-camera-ready",
+    "./skills/mswim-oral",
+    "./skills/mswim-poster"
+  ]
+}
