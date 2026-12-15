@@ -148,6 +148,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | ISMB | [ismb](../ismb/) |
 | ISSRE | [issre](../issre/) |
 | ISSTA | [issta](../issta/) |
+| ISWC | [iswc](../iswc/) |
 | ITC | [itc](../itc/) |
 | ITCS | [itcs](../itcs/) |
 | IUI | [iui](../iui/) |

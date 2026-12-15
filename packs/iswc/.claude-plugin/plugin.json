@@ -1,0 +1,21 @@
+{
+  "name": "iswc-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ISWC.",
+  "skills": [
+    "./skills/iswc-topic-selection",
+    "./skills/iswc-workflow",
+    "./skills/iswc-writing-style",
+    "./skills/iswc-related-work",
+    "./skills/iswc-experiments",
+    "./skills/iswc-reproducibility",
+    "./skills/iswc-supplementary",
+    "./skills/iswc-artifact",
+    "./skills/iswc-submission",
+    "./skills/iswc-review-process",
+    "./skills/iswc-author-response",
+    "./skills/iswc-camera-ready",
+    "./skills/iswc-oral",
+    "./skills/iswc-poster"
+  ]
+}
