@@ -144,6 +144,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | IROS | [iros](../iros/) |
 | ISLPED | [islped](../islped/) |
 | ISMB | [ismb](../ismb/) |
+| ISSRE | [issre](../issre/) |
 | ISSTA | [issta](../issta/) |
 | ITC | [itc](../itc/) |
 | ITCS | [itcs](../itcs/) |

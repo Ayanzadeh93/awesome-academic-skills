@@ -1,0 +1,21 @@
+{
+  "name": "issre-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ISSRE.",
+  "skills": [
+    "./skills/issre-topic-selection",
+    "./skills/issre-workflow",
+    "./skills/issre-writing-style",
+    "./skills/issre-related-work",
+    "./skills/issre-experiments",
+    "./skills/issre-reproducibility",
+    "./skills/issre-supplementary",
+    "./skills/issre-artifact",
+    "./skills/issre-submission",
+    "./skills/issre-review-process",
+    "./skills/issre-author-response",
+    "./skills/issre-camera-ready",
+    "./skills/issre-oral",
+    "./skills/issre-poster"
+  ]
+}
