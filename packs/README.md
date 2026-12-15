@@ -162,5 +162,9 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Verification and analysis tools | TACAS | [packs/tacas](tacas/) | 14 |
 | Satisfiability | SAT | [packs/sat](sat/) | 14 |
 | Constraint programming | CP | [packs/cp](cp/) | 14 |
+| Business process management | BPM | [packs/bpm](bpm/) | 14 |
+| Information systems engineering | CAiSE | [packs/caise](caise/) | 14 |
+| Code generation and optimization | CGO | [packs/cgo](cgo/) | 14 |
+| Evolutionary computation | PPSN | [packs/ppsn](ppsn/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

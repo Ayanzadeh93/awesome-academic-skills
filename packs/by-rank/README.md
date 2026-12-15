@@ -87,8 +87,11 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | AsiaCCS | [asiaccs](../asiaccs/) |
 | ASSETS | [assets](../assets/) |
 | BMVC | [bmvc](../bmvc/) |
+| BPM | [bpm](../bpm/) |
 | CADE | [cade](../cade/) |
+| CAISE | [caise](../caise/) |
 | CCC | [ccc](../ccc/) |
+| CGO | [cgo](../cgo/) |
 | CHES | [ches](../ches/) |
 | CIDR | [cidr](../cidr/) |
 | CIKM | [cikm](../cikm/) |
@@ -143,6 +146,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | OOPSLA | [oopsla](../oopsla/) |
 | IEEE VIS | [vis](../vis/) |
 | PETS | [pets](../pets/) |
+| PPSN | [ppsn](../ppsn/) |
 | RAID | [raid](../raid/) |
 | RE | [re](../re/) |
 | RecSys | [recsys](../recsys/) |

@@ -1,0 +1,21 @@
+{
+  "name": "ppsn-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for PPSN.",
+  "skills": [
+    "./skills/ppsn-topic-selection",
+    "./skills/ppsn-workflow",
+    "./skills/ppsn-writing-style",
+    "./skills/ppsn-related-work",
+    "./skills/ppsn-experiments",
+    "./skills/ppsn-reproducibility",
+    "./skills/ppsn-supplementary",
+    "./skills/ppsn-artifact",
+    "./skills/ppsn-submission",
+    "./skills/ppsn-review-process",
+    "./skills/ppsn-author-response",
+    "./skills/ppsn-camera-ready",
+    "./skills/ppsn-oral",
+    "./skills/ppsn-poster"
+  ]
+}

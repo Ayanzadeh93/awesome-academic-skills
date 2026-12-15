@@ -1,0 +1,21 @@
+{
+  "name": "bpm-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for BPM.",
+  "skills": [
+    "./skills/bpm-topic-selection",
+    "./skills/bpm-workflow",
+    "./skills/bpm-writing-style",
+    "./skills/bpm-related-work",
+    "./skills/bpm-experiments",
+    "./skills/bpm-reproducibility",
+    "./skills/bpm-supplementary",
+    "./skills/bpm-artifact",
+    "./skills/bpm-submission",
+    "./skills/bpm-review-process",
+    "./skills/bpm-author-response",
+    "./skills/bpm-camera-ready",
+    "./skills/bpm-oral",
+    "./skills/bpm-poster"
+  ]
+}
