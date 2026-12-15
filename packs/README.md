@@ -184,5 +184,6 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Computer systems | USENIX ATC | [packs/usenix-atc](usenix-atc/) | 14 |
 | Software reliability engineering | ISSRE | [packs/issre](issre/) | 14 |
 | Database theory | ICDT | [packs/icdt](icdt/) | 14 |
+| Computer security and privacy | ESORICS | [packs/esorics](esorics/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

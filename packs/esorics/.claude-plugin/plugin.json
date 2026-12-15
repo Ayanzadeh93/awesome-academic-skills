@@ -1,0 +1,21 @@
+{
+  "name": "esorics-conference-skills",
+  "version": "0.1.0",
+  "description": "Conference skills for ESORICS.",
+  "skills": [
+    "./skills/esorics-topic-selection",
+    "./skills/esorics-workflow",
+    "./skills/esorics-writing-style",
+    "./skills/esorics-related-work",
+    "./skills/esorics-experiments",
+    "./skills/esorics-reproducibility",
+    "./skills/esorics-supplementary",
+    "./skills/esorics-artifact",
+    "./skills/esorics-submission",
+    "./skills/esorics-review-process",
+    "./skills/esorics-author-response",
+    "./skills/esorics-camera-ready",
+    "./skills/esorics-oral",
+    "./skills/esorics-poster"
+  ]
+}

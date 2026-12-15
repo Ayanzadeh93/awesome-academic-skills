@@ -115,6 +115,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | ESA | [esa](../esa/) |
 | ESEM | [esem](../esem/) |
 | ESOP | [esop](../esop/) |
+| ESORICS | [esorics](../esorics/) |
 | EuroS&P | [eurosp](../eurosp/) |
 | EuroSys | [eurosys](../eurosys/) |
 | FAST | [fast](../fast/) |
