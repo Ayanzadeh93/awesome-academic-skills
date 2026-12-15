@@ -168,5 +168,7 @@ These packs are the unit we will publish later. They are not a marketplace packa
 | Evolutionary computation | PPSN | [packs/ppsn](ppsn/) | 14 |
 | Distributed computing | DISC | [packs/disc](disc/) | 14 |
 | Graph drawing and network visualization | GD | [packs/gd](gd/) | 14 |
+| Real-time and embedded systems | RTAS | [packs/rtas](rtas/) | 14 |
+| Theoretical computer science | ITCS | [packs/itcs](itcs/) | 14 |
 
 ARR is the upload for ACL, EMNLP, NAACL, and EACL. Those conference packs do not replace it.

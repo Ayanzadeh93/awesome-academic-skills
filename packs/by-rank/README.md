@@ -137,6 +137,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | IROS | [iros](../iros/) |
 | ISMB | [ismb](../ismb/) |
 | ISSTA | [issta](../issta/) |
+| ITCS | [itcs](../itcs/) |
 | IUI | [iui](../iui/) |
 | MICCAI | [miccai](../miccai/) |
 | Middleware | [middleware](../middleware/) |
@@ -152,6 +153,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | RAID | [raid](../raid/) |
 | RE | [re](../re/) |
 | RecSys | [recsys](../recsys/) |
+| RTAS | [rtas](../rtas/) |
 | SANER | [saner](../saner/) |
 | SAT | [sat](../sat/) |
 | SC | [sc](../sc/) |
