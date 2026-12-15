@@ -143,6 +143,7 @@ No pack in this repository is CORE B yet. The B list is large, and it is not sta
 | ISLPED | [islped](../islped/) |
 | ISMB | [ismb](../ismb/) |
 | ISSTA | [issta](../issta/) |
+| ITC | [itc](../itc/) |
 | ITCS | [itcs](../itcs/) |
 | IUI | [iui](../iui/) |
 | MICCAI | [miccai](../miccai/) |
